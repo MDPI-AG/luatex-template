@@ -23,7 +23,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %% IDENTIFICATION
-\def\mdpidate{2026-11-21}
+\def\mdpidate{2026-11-28}
 \def\mdpiversion{v6.5f}
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{Definitions/mdpi}[\mdpidate\ \mdpiversion\ MDPI paper class for pdflatex]
@@ -34,7 +34,7 @@
 \RequirePackage[utf8]{inputenc}
 \RequirePackage{calc}
 \RequirePackage{indentfirst}
-\RequirePackage{fancyhdr}
+\RequirePackage[nocheck]{fancyhdr}
 \RequirePackage{graphicx}
 \RequirePackage{lastpage}
 \RequirePackage{ifthen}
@@ -51,6 +51,7 @@
 \RequirePackage{tabto} % To use tab for alignment on first page
 \RequirePackage{xcolor, colortbl} % To provide color for soul (for english editing), for adding cell color of table
 \RequirePackage{soul} % To highlight text
+\IfFileExists{soulutf8.sty}{\RequirePackage{soulutf8}}{} % TL2020 inputenc: \hl + U+2019 at \begin{document}
 \newcommand{\highlighting}[1]{\colorbox{yellow}{#1}}
 \newcommand{\highlighted}[2][yellow]{\mathchoice%
   {\colorbox{#1}{$\displaystyle#2$}}%
@@ -73,6 +74,7 @@
 \reversemarginpar % To have the left column on the left side
 \RequirePackage{marginfix} % For command \clearmargin for manually moving the left column to the next page
 \RequirePackage{enotez} % For endnotes
+\@ifundefined{NewDocumentCommand}{\RequirePackage{xparse}}{}
 \RequirePackage{xstring} % For citation in left column
 \RequirePackage[labelformat=simple]{subfig} % Support to add subfigures
 \renewcommand\thesubfigure{\normalfont(\textbf{\alph{subfigure}})} % Change subfigure label format
@@ -687,13 +689,13 @@
 \DeclareHookRule{begindocument}{hyperref}{before}{mdpi}
 	\AddToHook{begindocument/before}{
 		\hyperrefpackage
-		\pdfstringdefDisableCommands{\def\hl#1{#1}}
+		\pdfstringdefDisableCommands{\def\hl#1{#1}\def\authormark#1{}\def\affiliation#1#2{#2}\let\orcidA\relax\let\orcidB\relax\let\orcidC\relax\let\orcidD\relax\let\orcidE\relax\let\orcidF\relax\let\orcidG\relax\let\orcidH\relax\let\orcidI\relax\let\orcidJ\relax}
              \crefnameDefinitions
              \crefAppendixFix
 		}
 	}{
 	     \hyperrefpackage
-	     \pdfstringdefDisableCommands{\def\hl#1{#1}}
+	     \pdfstringdefDisableCommands{\def\hl#1{#1}\def\authormark#1{}\def\affiliation#1#2{#2}\let\orcidA\relax\let\orcidB\relax\let\orcidC\relax\let\orcidD\relax\let\orcidE\relax\let\orcidF\relax\let\orcidG\relax\let\orcidH\relax\let\orcidI\relax\let\orcidJ\relax}
            \crefnameDefinitions
            \crefAppendixFix
 }
@@ -907,7 +909,7 @@
 	\fi
 	\mdpi@fn@prepare
 }
-\newcommand{\authormark}[1]{%
+\DeclareRobustCommand{\authormark}[1]{%
 	\leavevmode
 	\unskip\nobreakspace
 	\@for\mdpi@am@item:=#1\do{%
@@ -1067,7 +1069,6 @@
 \newcommand{\journalname}{\@journalshort}
 
 %%%% Header and footer on first page
-%% The plain page style needs to be redefined because with \maketitle in the article class, LaTeX applies the the plain page style automatically to the first page.
 \ifthenelse{\equal{\@journal}{preprints} %
 		\OR \equal{\@journal}{preprintschicago}
 		\OR \equal{\@journal}{preprintsapa}
@@ -1356,6 +1357,7 @@
      }
 }
 
+% Placing on the left column
 \newlength{\MyLen} % For length of the left column content
 \newsavebox{\MyBox} % A box is needed to measure the length (= height) of the left column content
 
@@ -1948,7 +1950,7 @@
 	}
 }
 
-%% Preprints / Supfile have no left column: keep \begin{adjustwidth}{-\extralength} and \tabularx{\fulllength}.
+%% Preprints / Supfile have no left column
 \isPreprints{%
 	\setlength{\extralength}{0pt}%
 	\setlength{\fulllength}{\textwidth}%
@@ -1967,6 +1969,15 @@
 
 %%%% Commands for landscape page
 \newcommand{\startlandscape}{%
+ \ifdefined\SetWatermarkFontSize
+   \xdef\mdpi@wm@fs{\the\dimexpr0.25\paperwidth\relax}%
+   \xdef\mdpi@wm@hpos{\the\dimexpr0.5\paperheight\relax}%
+   \xdef\mdpi@wm@vpos{\the\dimexpr0.5\paperwidth\relax}%
+   \clearpage
+   \SetWatermarkFontSize{\mdpi@wm@fs}%
+   \SetWatermarkHorCenter{\mdpi@wm@hpos}%
+   \SetWatermarkVerCenter{\mdpi@wm@vpos}%
+ \fi
 \isPreprints{%
 	\clearpage
 	\paperwidth=\pdfpageheight
@@ -1997,6 +2008,14 @@
 	\restoregeometry
 	\fancyheadoffset[L]{\extralength}
 	\captionsetup{margin={0cm,0cm}}
+ \ifdefined\SetWatermarkFontSize
+   \xdef\mdpi@wm@fs{\the\dimexpr0.25\paperwidth\relax}%
+   \xdef\mdpi@wm@hpos{\the\dimexpr0.5\paperwidth\relax}%
+   \xdef\mdpi@wm@vpos{\the\dimexpr0.5\paperheight\relax}%
+   \SetWatermarkFontSize{\mdpi@wm@fs}%
+   \SetWatermarkHorCenter{\mdpi@wm@hpos}%
+   \SetWatermarkVerCenter{\mdpi@wm@vpos}%
+ \fi
 }
 
 %%%% Figures and tables
@@ -2070,22 +2089,41 @@
   \parfillskip=\z@ \@plus 1fil\relax
 }
 \newcommand{\mdpi@install@wide@floatcenter}{%
-  \AddToHook{cmd/@floatboxreset/after}{\centering}%
-  \AddToHook{env/figure/after}{\mdpi@restore@justify}%
-  \AddToHook{env/figure*/after}{\mdpi@restore@justify}%
-  \AddToHook{env/table/after}{\mdpi@restore@justify}%
-  \AddToHook{env/table*/after}{\mdpi@restore@justify}%
-  \AddToHook{env/listing/after}{\mdpi@restore@justify}%
-  \AddToHook{env/listing*/after}{\mdpi@restore@justify}%
-  \AddToHook{env/scheme/after}{\mdpi@restore@justify}%
-  \AddToHook{env/scheme*/after}{\mdpi@restore@justify}%
-  \AddToHook{env/chart/after}{\mdpi@restore@justify}%
-  \AddToHook{env/chart*/after}{\mdpi@restore@justify}%
-  \AddToHook{env/graph/after}{\mdpi@restore@justify}%
-  \AddToHook{env/graph*/after}{\mdpi@restore@justify}%
-  \AddToHook{env/boxenv/after}{\mdpi@restore@justify}%
-  \AddToHook{env/boxenv*/after}{\mdpi@restore@justify}%
-  \AddToHook{env/longfigurecaption/after}{\mdpi@restore@justify}%
+  \ifdef{\AddToHook}{%
+    \AddToHook{cmd/@floatboxreset/after}{\centering}%
+    \AddToHook{env/figure/after}{\mdpi@restore@justify}%
+    \AddToHook{env/figure*/after}{\mdpi@restore@justify}%
+    \AddToHook{env/table/after}{\mdpi@restore@justify}%
+    \AddToHook{env/table*/after}{\mdpi@restore@justify}%
+    \AddToHook{env/listing/after}{\mdpi@restore@justify}%
+    \AddToHook{env/listing*/after}{\mdpi@restore@justify}%
+    \AddToHook{env/scheme/after}{\mdpi@restore@justify}%
+    \AddToHook{env/scheme*/after}{\mdpi@restore@justify}%
+    \AddToHook{env/chart/after}{\mdpi@restore@justify}%
+    \AddToHook{env/chart*/after}{\mdpi@restore@justify}%
+    \AddToHook{env/graph/after}{\mdpi@restore@justify}%
+    \AddToHook{env/graph*/after}{\mdpi@restore@justify}%
+    \AddToHook{env/boxenv/after}{\mdpi@restore@justify}%
+    \AddToHook{env/boxenv*/after}{\mdpi@restore@justify}%
+    \AddToHook{env/longfigurecaption/after}{\mdpi@restore@justify}%
+  }{%
+    \appto\@floatboxreset{\centering}%
+    \AfterEndEnvironment{figure}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{figure*}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{table}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{table*}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{listing}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{listing*}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{scheme}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{scheme*}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{chart}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{chart*}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{graph}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{graph*}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{boxenv}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{boxenv*}{\mdpi@restore@justify}%
+    \AfterEndEnvironment{longfigurecaption}{\mdpi@restore@justify}%
+  }%
 }
 \isPreprints{\mdpi@install@wide@floatcenter}{\isSupfile{\mdpi@install@wide@floatcenter}{}}
 
@@ -2111,9 +2149,7 @@
   \AddToHook{para/begin}{\global\mdpi@floatskipfalse}%
 }{}
 
-%% Non-floating figure block with a long caption (\captionof{figure}{...}).
-%% caption.sty already provides \captionof. Bind the image to the caption
-%% skip (caption.sty may \let\@makecaption, so patch \caption@aboveskip).
+%% Longfigurecaption environment
 \newif\ifmdpi@lfc
 \renewcommand*\caption@aboveskip{%
   \ifmdpi@lfc
@@ -2146,17 +2182,11 @@
 \ifdim \wd \@justcentbox >\hsize #1
 \else \centerline{#1} \fi
 }
-%% Journal: always justified in the narrow column (same as table captions),
-%% even inside adjustwidth. Preprints: one line centered, wrapped justified,
-%% width = \textwidth (same as the table body).
+%% Table footer
 \newsavebox{\mdpi@tablefooter@box}
 \newcommand{\mdpi@tablefooter@journal}[1]{%
   \parfillskip=\z@ plus 1fil
-  \ifdim\linewidth>\textwidth
-    \parshape 1 \dimexpr\linewidth-\textwidth\relax\textwidth
-  \fi
   \noindent #1\par
-  \parshape 0
 }
 \newcommand{\mdpi@tablefooter@preprint}[1]{%
   \sbox{\mdpi@tablefooter@box}{#1}%
@@ -2302,6 +2332,12 @@
 	\RequirePackage{draftwatermark}
 	\SetWatermarkText{RETRACTED}
 	\SetWatermarkScale{0.8}
+	\@ifpackagelater{draftwatermark}{2020/10/01}
+	 {% v3.x draws in shipout/background
+	  \RemoveFromHook{shipout/background}[draftwatermark]%
+	  \AddToHook{shipout/foreground}{\draftwatermark@print{\draftwatermark@markcmd}}%
+	 }
+	 {}%
 	\fancypagestyle{plain}{
 	\fancyhf{}
 	\fancyfoot[L]{
