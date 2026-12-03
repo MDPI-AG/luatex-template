@@ -3473,7 +3473,8 @@ end
     { \cs_set_eq:NN \mdpi@caption@make\mdpi@caption@singlelinecheck@true },
    singlelinecheck /off .code:n =
     { \cs_set_eq:NN \mdpi@caption@make\mdpi@caption@singlelinecheck@false },
-   singlelinecheck .default:n = on 
+   singlelinecheck .default:n = on,
+   singlelinecheck .initial:n = off 
  } 
 \ExplSyntaxOff 
 \captionsetup
@@ -3503,15 +3504,12 @@ end
 %    \end{macrocode}
 % \end{macro}
 %
-% Why this??
+% In some cases singlelinecheck should be activated:
 %    \begin{macrocode}
-\mdpi@isPreprintsTF
- {
-  \captionsetup{singlelinecheck=on}
- }
- {
-  \captionsetup{singlelinecheck=off}
- }
+\mdpi@isPreprintsT
+ { \captionsetup{singlelinecheck=on} }
+\mdpi@isSupfileT 
+ { \captionsetup{singlelinecheck=on} }
 %    \end{macrocode}
 % A minimal, first adjustment of captions with tagging.
 % This should be replaced by templates once there are implemented in LaTeX.
@@ -3544,6 +3542,10 @@ end
 %    \begin{macrocode}
      %
      \mdpi@caption@make
+%    \end{macrocode}
+% TODO: check if width changes are needed, and if yes, if some indent is needed.
+%    \begin{macrocode}
+      %[\dimeval{\linewidth-\mdpi@len@caption@leftmargin-\mdpi@len@caption@rightmargin}]
       {%
         \UseTaggingSocket{caption/label/begin}%
         \noindent\textbf{#1. }%

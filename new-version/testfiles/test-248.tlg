@@ -1,0 +1,4604 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+Package lipsum Warning: Unknown language 'latin'. Hyphenation patterns for 'english' will be used instead.
+(lipsum)                
+(lipsum)                With LuaTeX, lipsum requires babel to get proper hyphenation (you can use \usepackage[base]{babel}).
+Package hyperref Info: bookmark level for unknown chart defaults to 0 on input line ....
+Package hyperref Info: bookmark level for unknown scheme defaults to 0 on input line ....
+Completed box being shipped out [1]
+\vbox(742.04784+0.0)x489.10277, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+..\kern-72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
+...\kern-72.26999
+...\pdfliteral direct <lua data reference ...>
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
+...\hbox(0.0+0.0)x0.0, direction TLT
+....\hbox(0.0+0.0)x0.0, glue set 72.26999fil, shifted 72.26999, direction TLT
+.....\kern-72.26999
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\vbox(0.0+0.0)x0.0, glue set 37.13861fil, direction TLT
+..\kern0.0
+..\kern-36.13487
+..\kern-1.00374
+..\hbox(0.0+0.0)x0.0, glue set 37.13861fil, direction TLT
+...\kern0.0
+...\kern-36.13487
+...\kern-1.00374
+...\pdfdest name{page.1} xyz
+...\pdfdest name{page.1} xyz
+...\penalty 10000
+...\glue 0.0 plus 1.0fil minus 1.0fil
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\lineskip) 0.0
+.\vbox(742.04784+0.0)x489.10277, direction TLT
+..\glue -36.13487
+..\vbox(778.18271+0.0)x525.23764, shifted -36.13487, direction TLT
+...\vbox(12.0+0.0)x525.23764, direction TLT
+....\glue 0.0 plus 1.0fil
+....\pdflinkstate 1
+....\hbox(12.0+0.0)x525.23764, direction TLT
+.....\hbox(12.0+0.0)x525.23764, direction TLT
+......\glue 0.0 plus 1.0fil minus 1.0fil
+......\hbox(12.0+0.0)x525.23764, direction TLT
+.......\vbox(12.0+0.0)x525.23764, direction TLT
+........\hbox(7.33946+3.14552)x525.23764, direction TLT
+.........\hbox(7.33946+3.14552)x0.0, glue set - 525.23767fil, direction TLT
+..........\vbox(7.33946+3.14552)x525.23764, direction TLT
+...........\hbox(7.33946+3.14552)x525.23764, glue set 166.71481fil, direction TLT
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\rule(7.33946+3.14552)x0.0
+............\TU/tg-pagella/m/n/8 V
+............\kern-0.72 (font)
+............\TU/tg-pagella/m/n/8 e
+............\TU/tg-pagella/m/n/8 r
+............\discretionary (penalty 50)
+.............< \kern-0.24 (font)
+.............< \TU/tg-pagella/m/n/8 -
+............\TU/tg-pagella/m/n/8 s
+............\TU/tg-pagella/m/n/8 i
+............\TU/tg-pagella/m/n/8 o
+............\TU/tg-pagella/m/n/8 n
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 M
+............\TU/tg-pagella/m/n/8 a
+............\kern-0.32 (font)
+............\TU/tg-pagella/m/n/8 y
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 2
+............\TU/tg-pagella/m/n/8 0
+............\TU/tg-pagella/m/n/8 ,
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.25 minus 0.53333
+............\TU/tg-pagella/m/n/8 2
+............\TU/tg-pagella/m/n/8 0
+............\TU/tg-pagella/m/n/8 1
+............\TU/tg-pagella/m/n/8 6
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 s
+............\TU/tg-pagella/m/n/8 u
+............\TU/tg-pagella/m/n/8 b
+............\discretionary (penalty 50)
+.............< \TU/tg-pagella/m/n/8 -
+............\TU/tg-pagella/m/n/8 m
+............\TU/tg-pagella/m/n/8 i
+............\TU/tg-pagella/m/n/8 t
+............\discretionary (penalty 50)
+.............< \TU/tg-pagella/m/n/8 -
+............\TU/tg-pagella/m/n/8 t
+............\TU/tg-pagella/m/n/8 e
+............\TU/tg-pagella/m/n/8 d
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 t
+............\kern-0.08 (font)
+............\TU/tg-pagella/m/n/8 o
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/it/8 J
+............\TU/tg-pagella/m/it/8 o
+............\TU/tg-pagella/m/it/8 u
+............\TU/tg-pagella/m/it/8 r
+............\discretionary (penalty 50)
+.............< \kern-0.4 (font)
+.............< \TU/tg-pagella/m/it/8 -
+............\TU/tg-pagella/m/it/8 n
+............\TU/tg-pagella/m/it/8 a
+............\TU/tg-pagella/m/it/8 l
+............\TU/tg-pagella/m/it/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/it/8 N
+............\kern-0.2 (font)
+............\TU/tg-pagella/m/it/8 o
+............\kern-0.12 (font)
+............\TU/tg-pagella/m/it/8 t
+............\TU/tg-pagella/m/it/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/it/8 S
+............\TU/tg-pagella/m/it/8 p
+............\TU/tg-pagella/m/it/8 e
+............\TU/tg-pagella/m/it/8 c
+............\discretionary (penalty 50)
+.............< \TU/tg-pagella/m/it/8 -
+............\TU/tg-pagella/m/it/8 i
+............\discretionary (penalty 50)
+.............< \TU/tg-pagella/m/it/8 -
+............\TU/tg-pagella/m/it/8 ﬁ
+............\TU/tg-pagella/m/it/8 e
+............\TU/tg-pagella/m/it/8 d
+............\kern0.024 (italic)
+............\rule(7.33946+3.14552)x0.0
+............\penalty 10000
+............\glue(\parfillskip) 0.0 plus 1.0fil
+............\glue(\rightskip) 0.0 plus 1.0fil
+..........\glue 0.0 plus 1.0fil minus 1.0fil
+.........\glue 0.0 plus 1.0fill
+.........\vbox(0.0+0.0)x525.23764, direction TLT
+..........\hbox(0.0+0.0)x525.23764, glue set 262.61884fil, direction TLT
+...........\glue(\leftskip) 0.0 plus 1.0fil
+...........\localpar
+............\localinterlinepenalty=0
+............\localbrokenpenalty=0
+............\localleftbox=null
+............\localrightbox=null
+...........\hbox(0.0+0.0)x0.0, direction TLT
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0
+...........\glue(\rightskip) 0.0 plus 1.0fil
+.........\glue 0.0 plus 1.0fill
+.........\hbox(7.33946+3.14552)x0.0, glue set - 525.23767fil, direction TLT
+..........\glue 0.0 plus 1.0fil minus 1.0fil
+..........\vbox(7.33946+3.14552)x525.23764, direction TLT
+...........\hbox(7.33946+3.14552)x525.23764, glue set 497.80566fil, direction TLT
+............\glue(\leftskip) 0.0 plus 1.0fil
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\rule(7.33946+3.14552)x0.0
+............\TU/tg-pagella/m/n/8 S
+............\TU/tg-pagella/m/n/8 1
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 o
+............\TU/tg-pagella/m/n/8 f
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 S
+............\TU/tg-pagella/m/n/8 2
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\rule(7.33946+3.14552)x0.0
+............\penalty 10000
+............\glue(\parfillskip) 0.0
+............\glue(\rightskip) 0.0
+........\glue 8.0
+........\rule(0.4+0.0)x525.23764
+........\glue -0.4
+....\pdfliteral page <lua data reference ...>
+....\pdfliteral page <lua data reference ...>
+....\pdflinkstate 0
+...\glue 24.0
+...\glue(\lineskip) 0.0
+...\vbox(706.18271+0.0)x525.23764, glue set 421.86868fil, direction TLT
+....\vbox(0.0+0.0)x0.0, direction TLT
+.....\hbox(0.0+0.0)x0.0, direction TLT
+......\hbox(0.0+0.0)x0.0, glue set - 11.0fil, direction TLT
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+.......\vbox(0.0+0.0)x0.0, direction TLT
+........\glue 0.0
+........\glue 0.0
+........\glue 0.0
+.......\glue 11.0
+....\write-{}
+....\pdfcolorstack 0 push {0 g 0 G}
+....\pdfdest name{Doc-Start} xyz
+....\pdfdest name{Doc-Start} xyz
+....\glue(\topskip) 0.0
+....\hbox(12.96+4.788)x525.23764, glue set 125.54582fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\TU/tg-pagella/b/n/18 S
+.....\TU/tg-pagella/b/n/18 u
+.....\TU/tg-pagella/b/n/18 p
+.....\discretionary (penalty 10000)
+......< \TU/tg-pagella/b/n/18 -
+.....\TU/tg-pagella/b/n/18 p
+.....\TU/tg-pagella/b/n/18 l
+.....\TU/tg-pagella/b/n/18 e
+.....\discretionary (penalty 10000)
+......< \TU/tg-pagella/b/n/18 -
+.....\TU/tg-pagella/b/n/18 m
+.....\TU/tg-pagella/b/n/18 e
+.....\TU/tg-pagella/b/n/18 n
+.....\discretionary (penalty 10000)
+......< \TU/tg-pagella/b/n/18 -
+.....\TU/tg-pagella/b/n/18 t
+.....\kern0.18 (font)
+.....\TU/tg-pagella/b/n/18 a
+.....\TU/tg-pagella/b/n/18 r
+.....\kern0.63 (font)
+.....\TU/tg-pagella/b/n/18 y
+.....\TU/tg-pagella/b/n/18  
+.....\glue(\spaceskip) 0.0 plus 2.25 minus 1.5
+.....\TU/tg-pagella/b/n/18 M
+.....\TU/tg-pagella/b/n/18 a
+.....\discretionary (penalty 10000)
+......< \TU/tg-pagella/b/n/18 -
+.....\TU/tg-pagella/b/n/18 t
+.....\TU/tg-pagella/b/n/18 e
+.....\discretionary (penalty 10000)
+......< \TU/tg-pagella/b/n/18 -
+.....\TU/tg-pagella/b/n/18 r
+.....\kern0.36 (font)
+.....\TU/tg-pagella/b/n/18 i
+.....\discretionary (penalty 10000)
+......< \TU/tg-pagella/b/n/18 -
+.....\TU/tg-pagella/b/n/18 a
+.....\TU/tg-pagella/b/n/18 l
+.....\TU/tg-pagella/b/n/18 s
+.....\TU/tg-pagella/b/n/18 :
+.....\TU/tg-pagella/b/n/18  
+.....\glue(\spaceskip) 1.5 plus 4.5 minus 0.75
+.....\TU/tg-pagella/b/n/18 T
+.....\TU/tg-pagella/b/n/18 I
+.....\discretionary (penalty 10000)
+......< \TU/tg-pagella/b/n/18 -
+.....\TU/tg-pagella/b/n/18 T
+.....\TU/tg-pagella/b/n/18 L
+.....\TU/tg-pagella/b/n/18 E
+.....\kern0.0 (italic)
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0 plus 1.0fil
+....\glue 12.0
+....\glue 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.242
+....\hbox(6.95+0.17)x525.23764, glue set 239.98383fil, direction TLT
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\kern-0.39 (left margin)
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\TU/tg-pagella/b/n/10 A
+.....\kern-0.45 (font)
+.....\TU/tg-pagella/b/n/10 U
+.....\discretionary (penalty 10000)
+......< \TU/tg-pagella/b/n/10 -
+.....\TU/tg-pagella/b/n/10 T
+.....\TU/tg-pagella/b/n/10 H
+.....\TU/tg-pagella/b/n/10 O
+.....\TU/tg-pagella/b/n/10 R
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0 plus 1.0fil
+....\penalty -51
+....\glue 10.0 plus 3.0 minus 5.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 9.12
+....\hbox(4.69+0.03)x525.23764, glue set 488.67807fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x21.33955, direction TLT
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\TU/tg-pagella/m/n/10 x
+.....\TU/tg-pagella/m/n/10 x
+.....\TU/tg-pagella/m/n/10 x
+.....\penalty 10000
+.....\kern-0.26 (right margin)
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+.....\hbox(3.47+0.015)x10.50003, direction TLT
+......\kern8.00003
+......\pdfliteral page <lua data reference ...>
+......\pdfliteral page <lua data reference ...>
+......\TU/tg-pagella/m/n/5 1
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue(\lineskip) 1.0
+....\vbox(34.469+0.0)x525.23764, direction TLT
+.....\vbox(34.469+0.0)x525.23764, direction TLT
+......\hbox(7.26+0.2)x525.23764, glue set 255.13382fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 c
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+.......\hbox(3.445+0.015)x10.50003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 2
+......\pdfdest name{figure.1} xyz
+......\pdfdest name{figure.1} xyz
+......\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {S1}{\ignorespaces blub}}{\thepage }{figure.1}\protected@file@percent }}
+......\glue 6.0
+......\glue(\baselineskip) 6.08101
+......\vbox(6.534+2.394)x525.23764, direction TLT
+.......\hbox(6.534+2.394)x525.23764, glue set 463.23364fil, direction TLT
+........\kern231.61682
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/b/n/9 F
+........\TU/tg-pagella/b/n/9 i
+........\TU/tg-pagella/b/n/9 g
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/b/n/9 -
+........\TU/tg-pagella/b/n/9 u
+........\TU/tg-pagella/b/n/9 r
+........\TU/tg-pagella/b/n/9 e
+........\penalty 10000
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/b/n/9 S
+........\TU/tg-pagella/b/n/9 1
+........\TU/tg-pagella/b/n/9 .
+........\kern0.0 (italic)
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/9 b
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 b
+........\penalty 10000
+........\glue(\parfillskip) 0.0 plus 0.5fil
+........\glue(\rightskip) 0.0
+........\hbox(3.445+0.1)x10.50003, direction TLT
+.........\kern8.00003
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\TU/tg-pagella/m/n/5 3
+......\glue 6.0
+......\glue 0.0
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue(\lineskip) 1.0
+....\vbox(42.374+0.0)x525.23764, direction TLT
+.....\vbox(42.374+0.0)x525.23764, direction TLT
+......\hbox(7.26+0.2)x525.23764, glue set 255.13382fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 c
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+.......\hbox(3.47+0.015)x10.50003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 4
+......\pdfdest name{figure.2} xyz
+......\pdfdest name{figure.2} xyz
+......\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {S2}{\ignorespaces \lipsum [1][1-3]}}{\thepage }{figure.2}\protected@file@percent }}
+......\glue 6.0
+......\glue(\lineskip) 1.0
+......\vbox(19.367+2.547)x525.23764, direction TLT
+.......\hbox(6.552+2.547)x525.23764, glue set - 0.00275, direction TLT
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/b/n/9 F
+........\TU/tg-pagella/b/n/9 i
+........\TU/tg-pagella/b/n/9 g
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/b/n/9 -
+........\TU/tg-pagella/b/n/9 u
+........\TU/tg-pagella/b/n/9 r
+........\TU/tg-pagella/b/n/9 e
+........\penalty 10000
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/b/n/9 S
+........\TU/tg-pagella/b/n/9 2
+........\TU/tg-pagella/b/n/9 .
+........\kern0.0 (italic)
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/9 L
+........\TU/tg-pagella/m/n/9 o
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 p
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 o
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 o
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 c
+........\TU/tg-pagella/m/n/9 o
+........\TU/tg-pagella/m/n/9 n
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 c
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 p
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 c
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 n
+........\TU/tg-pagella/m/n/9 g
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 .
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\TU/tg-pagella/m/n/9 U
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 p
+........\TU/tg-pagella/m/n/9 u
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 r
+........\kern0.09 (font)
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 v
+........\kern-0.36 (font)
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 s
+........\kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 b
+........\TU/tg-pagella/m/n/9 u
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 p
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 c
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 r
+........\kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 c
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 p
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 c
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 n
+........\TU/tg-pagella/m/n/9 g
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 v
+........\TU/tg-pagella/m/n/9 i
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 f
+........\kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 e
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 .
+........\kern-1.575 (right margin)
+........\TU/tg-pagella/m/n/9  
+........\glue(\rightskip) -2.25
+........\hbox(3.445+0.1)x10.50003, direction TLT
+.........\kern8.00003
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\TU/tg-pagella/m/n/5 5
+.......\penalty 20000
+.......\glue(\baselineskip) 3.73401
+.......\hbox(6.534+2.547)x525.23764, glue set 391.98367fil, direction TLT
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/9 C
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 r
+........\discretionary (penalty 50)
+.........< \kern-0.27 (font)
+.........< \TU/tg-pagella/m/n/9 -
+.........= \kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 b
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 c
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 g
+........\kern0.135 (font)
+........\TU/tg-pagella/m/n/9 r
+........\kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 a
+........\kern-0.315 (font)
+........\TU/tg-pagella/m/n/9 v
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 u
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 .
+........\penalty 10000
+........\kern-1.575 (right margin)
+........\glue(\parfillskip) 0.0 plus 1.0fil
+........\glue(\rightskip) 0.0
+........\hbox(3.445+0.1)x10.50003, direction TLT
+.........\kern8.00003
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\TU/tg-pagella/m/n/5 6
+......\glue 6.0
+......\glue 0.0
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 9.29
+....\hbox(4.69+0.03)x525.23764, glue set 488.67807fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x21.33955, direction TLT
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\TU/tg-pagella/m/n/10 x
+.....\TU/tg-pagella/m/n/10 x
+.....\TU/tg-pagella/m/n/10 x
+.....\penalty 10000
+.....\kern-0.26 (right margin)
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+.....\hbox(3.445+0.015)x10.50003, direction TLT
+......\kern8.00003
+......\pdfliteral page <lua data reference ...>
+......\pdfliteral page <lua data reference ...>
+......\TU/tg-pagella/m/n/5 7
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue(\lineskip) 1.0
+....\vbox(32.228+0.0)x525.23764, direction TLT
+.....\vbox(32.228+0.0)x525.23764, direction TLT
+......\hbox(7.26+0.2)x525.23764, glue set 255.13382fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 c
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+.......\hbox(3.445+0.1)x10.50003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 8
+......\pdfdest name{chart.1} xyz
+......\pdfdest name{chart.1} xyz
+......\write1{\@writefile{lochart}{\protect \contentsline {chart}{\protect \numberline {1}{\ignorespaces blub}}{\thepage }{chart.1}\protected@file@percent }}
+......\glue 6.0
+......\glue(\baselineskip) 6.08101
+......\vbox(6.534+0.153)x525.23764, direction TLT
+.......\hbox(6.534+0.153)x525.23764, glue set 472.01764fil, direction TLT
+........\kern236.00882
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/b/n/9 C
+........\TU/tg-pagella/b/n/9 h
+........\TU/tg-pagella/b/n/9 a
+........\TU/tg-pagella/b/n/9 r
+........\kern0.225 (font)
+........\TU/tg-pagella/b/n/9 t
+........\penalty 10000
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/b/n/9 1
+........\TU/tg-pagella/b/n/9 .
+........\kern0.0 (italic)
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/9 b
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 b
+........\penalty 10000
+........\glue(\parfillskip) 0.0 plus 0.5fil
+........\glue(\rightskip) 0.0
+........\hbox(3.445+0.1)x10.50003, direction TLT
+.........\kern8.00003
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\TU/tg-pagella/m/n/5 9
+......\glue 6.0
+......\glue 0.0
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 9.29
+....\hbox(4.69+0.03)x525.23764, glue set 488.67807fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x21.33955, direction TLT
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\TU/tg-pagella/m/n/10 x
+.....\TU/tg-pagella/m/n/10 x
+.....\TU/tg-pagella/m/n/10 x
+.....\penalty 10000
+.....\kern-0.26 (right margin)
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+.....\hbox(3.47+0.1)x13.00003, direction TLT
+......\kern8.00003
+......\pdfliteral page <lua data reference ...>
+......\pdfliteral page <lua data reference ...>
+......\TU/tg-pagella/m/n/5 1
+......\TU/tg-pagella/m/n/5 0
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue(\lineskip) 1.0
+....\vbox(32.228+0.0)x525.23764, direction TLT
+.....\vbox(32.228+0.0)x525.23764, direction TLT
+......\hbox(7.26+0.2)x525.23764, glue set 255.13382fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 c
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+.......\hbox(3.47+0.015)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 1
+........\TU/tg-pagella/m/n/5 1
+......\pdfdest name{scheme.1} xyz
+......\pdfdest name{scheme.1} xyz
+......\write1{\@writefile{loscheme}{\protect \contentsline {scheme}{\protect \numberline {1}{\ignorespaces blub}}{\thepage }{scheme.1}\protected@file@percent }}
+......\glue 6.0
+......\glue(\baselineskip) 6.08101
+......\vbox(6.534+0.153)x525.23764, direction TLT
+.......\hbox(6.534+0.153)x525.23764, glue set 463.24261fil, direction TLT
+........\kern231.6213
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/b/n/9 S
+........\TU/tg-pagella/b/n/9 c
+........\TU/tg-pagella/b/n/9 h
+........\TU/tg-pagella/b/n/9 e
+........\TU/tg-pagella/b/n/9 m
+........\TU/tg-pagella/b/n/9 e
+........\penalty 10000
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/b/n/9 1
+........\TU/tg-pagella/b/n/9 .
+........\kern0.0 (italic)
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/9 b
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 b
+........\penalty 10000
+........\glue(\parfillskip) 0.0 plus 0.5fil
+........\glue(\rightskip) 0.0
+........\hbox(3.47+0.015)x13.00003, direction TLT
+.........\kern8.00003
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\TU/tg-pagella/m/n/5 1
+.........\TU/tg-pagella/m/n/5 2
+......\glue 6.0
+......\glue 0.0
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue 0.0 plus 1.0fil
+....\glue 0.0
+....\glue 0.0 plus 0.0001fil
+...\pdflinkstate 1
+...\glue(\baselineskip) 31.80597
+...\hbox(4.19403+0.0)x525.23764, direction TLT
+....\hbox(4.19403+0.0)x525.23764, direction TLT
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+.....\hbox(4.19403+0.0)x525.23764, direction TLT
+......\vbox(4.19403+0.0)x525.23764, direction TLT
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\rule(0.0+0.0)x525.23764
+.......\glue 4.19403
+.......\hbox(0.0+0.0)x525.23764, direction TLT
+........\hbox(0.0+0.0)x0.0, glue set - 525.23767fil, direction TLT
+.........\vbox(0.0+0.0)x525.23764, direction TLT
+..........\hbox(0.0+0.0)x525.23764, glue set 262.61884fil, direction TLT
+...........\localpar
+............\localinterlinepenalty=0
+............\localbrokenpenalty=0
+............\localleftbox=null
+............\localrightbox=null
+...........\hbox(0.0+0.0)x0.0, direction TLT
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0 plus 1.0fil
+...........\glue(\rightskip) 0.0 plus 1.0fil
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fill
+........\vbox(0.0+0.0)x525.23764, direction TLT
+.........\hbox(0.0+0.0)x525.23764, glue set 262.61884fil, direction TLT
+..........\glue(\leftskip) 0.0 plus 1.0fil
+..........\localpar
+...........\localinterlinepenalty=0
+...........\localbrokenpenalty=0
+...........\localleftbox=null
+...........\localrightbox=null
+..........\hbox(0.0+0.0)x0.0, direction TLT
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0
+..........\glue(\rightskip) 0.0 plus 1.0fil
+........\glue 0.0 plus 1.0fill
+........\hbox(0.0+0.0)x0.0, glue set - 525.23767fil, direction TLT
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+.........\vbox(0.0+0.0)x525.23764, direction TLT
+..........\hbox(0.0+0.0)x525.23764, glue set 525.23767fil, direction TLT
+...........\glue(\leftskip) 0.0 plus 1.0fil
+...........\localpar
+............\localinterlinepenalty=0
+............\localbrokenpenalty=0
+............\localleftbox=null
+............\localrightbox=null
+...........\hbox(0.0+0.0)x0.0, direction TLT
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0
+...........\glue(\rightskip) 0.0
+...\pdfliteral page <lua data reference ...>
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate 0
+.\kern0.0
+.\kern0.0
+.\pdfliteral page <lua data reference ...>
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: luatex
+* paper: <default>
+* layout: <custom>
+* layout(width,height): (845.04684pt,597.50787pt)
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: includehead includefoot 
+* h-part:(L,W,R)=(36.13512pt, 772.77661pt, 36.13512pt)
+* v-part:(T,H,B)=(36.13512pt, 530.64374pt, 30.72902pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=772.77661pt
+* \textheight=458.64374pt
+* \oddsidemargin=-36.13487pt
+* \evensidemargin=-36.13487pt
+* \topmargin=-36.13487pt
+* \headheight=12.0pt
+* \headsep=24.0pt
+* \topskip=10.0pt
+* \footskip=36.0pt
+* \marginparwidth=57.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=17.07182pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemargintrue
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+! Undefined control sequence.
+l. ...\stoplandscape
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+============================================================
+TEST 1: Show PDF Tags
+============================================================
+-------- test-248.xml (start) ---------
+<PDF version="2.0">
+ <StructTreeRoot>
+  <Document xmlns="http://iso.org/pdf2/ssn"
+     id="ID.002"
+    >
+   <title-block xmlns="https://www.latex-project.org/ns/dflt"
+      id="ID.011"
+      xmlns:ARIA-1.1="http://iso.org/pdf/ssn/ARIA-1.1"
+      ARIA-1.1:role="banner"
+      rolemaps-to="Div"
+     >
+    <title-text xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.012"
+       xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+       Layout:TextAlign="Start"
+       rolemaps-to="Title"
+      >
+     <?MarkedContent page="1" ?>Supplementary Materials: TITLE
+    </title-text>
+    <title-author xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.013"
+       xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+       Layout:TextAlign="Start"
+       rolemaps-to="P"
+      >
+     <?MarkedContent page="1" ?>AUTHOR
+    </title-author>
+   </title-block>
+   <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+      id="ID.014"
+      rolemaps-to="Part"
+     >
+    <text-block xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.015"
+       xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+       Layout:TextAlign="Justify"
+       rolemaps-to="P"
+      >
+     <?MarkedContent page="1" ?>xxx
+    </text-block>
+    <float xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.016"
+       rolemaps-to="Aside"
+      >
+     <Caption xmlns="http://iso.org/pdf2/ssn"
+        id="ID.019"
+       >
+      <Lbl xmlns="http://iso.org/pdf2/ssn"
+         id="ID.020"
+        >
+       <?MarkedContent page="1" ?>Figure S1. 
+      </Lbl>
+      <text-block xmlns="https://www.latex-project.org/ns/dflt"
+         id="ID.021"
+         xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+         Layout:TextAlign="Center"
+         rolemaps-to="P"
+        >
+       <?MarkedContent page="1" ?>blub
+      </text-block>
+     </Caption>
+     <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.017"
+        rolemaps-to="Part"
+       >
+      <text-block xmlns="https://www.latex-project.org/ns/dflt"
+         id="ID.018"
+         xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+         Layout:TextAlign="Center"
+         rolemaps-to="P"
+        >
+       <?MarkedContent page="1" ?>abc
+      </text-block>
+     </semantic-para>
+    </float>
+    <text-block xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.022"
+       rolemaps-to="P"
+      >
+    </text-block>
+   </semantic-para>
+   <float xmlns="https://www.latex-project.org/ns/dflt"
+      id="ID.023"
+      rolemaps-to="Aside"
+     >
+    <Caption xmlns="http://iso.org/pdf2/ssn"
+       id="ID.026"
+      >
+     <Lbl xmlns="http://iso.org/pdf2/ssn"
+        id="ID.027"
+       >
+      <?MarkedContent page="1" ?>Figure S2. 
+     </Lbl>
+     <text-block xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.028"
+        xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+        Layout:TextAlign="Center"
+        rolemaps-to="P"
+       >
+      <?MarkedContent page="1" ?>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. 
+      <?MarkedContent page="1" ?>Curabitur dictum gravida mauris.
+     </text-block>
+    </Caption>
+    <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.024"
+       rolemaps-to="Part"
+      >
+     <text-block xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.025"
+        xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+        Layout:TextAlign="Center"
+        rolemaps-to="P"
+       >
+      <?MarkedContent page="1" ?>abc
+     </text-block>
+    </semantic-para>
+   </float>
+   <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+      id="ID.029"
+      rolemaps-to="Part"
+     >
+    <text-block xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.030"
+       xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+       Layout:TextAlign="Justify"
+       rolemaps-to="P"
+      >
+     <?MarkedContent page="1" ?>xxx
+    </text-block>
+   </semantic-para>
+   <float xmlns="https://www.latex-project.org/ns/dflt"
+      id="ID.031"
+      rolemaps-to="Aside"
+     >
+    <Caption xmlns="http://iso.org/pdf2/ssn"
+       id="ID.034"
+      >
+     <Lbl xmlns="http://iso.org/pdf2/ssn"
+        id="ID.035"
+       >
+      <?MarkedContent page="1" ?>Chart 1. 
+     </Lbl>
+     <text-block xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.036"
+        xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+        Layout:TextAlign="Center"
+        rolemaps-to="P"
+       >
+      <?MarkedContent page="1" ?>blub
+     </text-block>
+    </Caption>
+    <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.032"
+       rolemaps-to="Part"
+      >
+     <text-block xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.033"
+        xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+        Layout:TextAlign="Center"
+        rolemaps-to="P"
+       >
+      <?MarkedContent page="1" ?>abc
+     </text-block>
+    </semantic-para>
+   </float>
+   <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+      id="ID.037"
+      rolemaps-to="Part"
+     >
+    <text-block xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.038"
+       xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+       Layout:TextAlign="Justify"
+       rolemaps-to="P"
+      >
+     <?MarkedContent page="1" ?>xxx
+    </text-block>
+    <float xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.039"
+       rolemaps-to="Aside"
+      >
+     <Caption xmlns="http://iso.org/pdf2/ssn"
+        id="ID.042"
+       >
+      <Lbl xmlns="http://iso.org/pdf2/ssn"
+         id="ID.043"
+        >
+       <?MarkedContent page="1" ?>Scheme 1. 
+      </Lbl>
+      <text-block xmlns="https://www.latex-project.org/ns/dflt"
+         id="ID.044"
+         xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+         Layout:TextAlign="Center"
+         rolemaps-to="P"
+        >
+       <?MarkedContent page="1" ?>blub
+      </text-block>
+     </Caption>
+     <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.040"
+        rolemaps-to="Part"
+       >
+      <text-block xmlns="https://www.latex-project.org/ns/dflt"
+         id="ID.041"
+         xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+         Layout:TextAlign="Center"
+         rolemaps-to="P"
+        >
+       <?MarkedContent page="1" ?>abc
+      </text-block>
+     </semantic-para>
+    </float>
+    <text-block xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.045"
+       rolemaps-to="P"
+      >
+    </text-block>
+   </semantic-para>
+   <float xmlns="https://www.latex-project.org/ns/dflt"
+      id="ID.046"
+      rolemaps-to="Aside"
+     >
+    <Caption xmlns="http://iso.org/pdf2/ssn"
+       id="ID.049"
+      >
+     <Lbl xmlns="http://iso.org/pdf2/ssn"
+        id="ID.050"
+       >
+      <?MarkedContent page="2" ?>Figure S3. 
+     </Lbl>
+     <text-block xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.051"
+        xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+        Layout:TextAlign="Center"
+        rolemaps-to="P"
+       >
+      <?MarkedContent page="2" ?>blub
+     </text-block>
+    </Caption>
+    <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.047"
+       rolemaps-to="Part"
+      >
+     <text-block xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.048"
+        xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+        Layout:TextAlign="Center"
+        rolemaps-to="P"
+       >
+      <?MarkedContent page="2" ?>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero, 
+      <?MarkedContent page="2" ?>nonummy eget, consectetuer id, vulputate a, magna. Donec vehicula augue eu neque. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. 
+      <?MarkedContent page="2" ?>Mauris ut leo. Cras viverra metus rhoncus sem. Nulla et lectus vestibulum urna fringilla ultrices. Phasellus eu tellus sit amet tortor gravida placerat. Integer sapien est, iaculis in, 
+      <?MarkedContent page="2" ?>pretium quis, viverra ac, nunc. Praesent eget sem vel leo ultrices bibendum. Aenean faucibus. Morbi dolor nulla, malesuada eu, pulvinar at, mollis ac, nulla. Curabitur auctor 
+      <?MarkedContent page="2" ?>semper nulla. Donec varius orci eget risus. Duis nibh mi, congue eu, accumsan eleifend, sagittis quis, diam. Duis eget orci sit amet orci dignissim rutrum.
+     </text-block>
+    </semantic-para>
+   </float>
+   <float xmlns="https://www.latex-project.org/ns/dflt"
+      id="ID.052"
+      rolemaps-to="Aside"
+     >
+    <Caption xmlns="http://iso.org/pdf2/ssn"
+       id="ID.055"
+      >
+     <Lbl xmlns="http://iso.org/pdf2/ssn"
+        id="ID.056"
+       >
+      <?MarkedContent page="2" ?>Figure S4. 
+     </Lbl>
+     <text-block xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.057"
+        xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+        Layout:TextAlign="Center"
+        rolemaps-to="P"
+       >
+      <?MarkedContent page="2" ?>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero, nonummy 
+      <?MarkedContent page="2" ?>eget, consectetuer id, vulputate a, magna.
+     </text-block>
+    </Caption>
+    <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.053"
+       rolemaps-to="Part"
+      >
+     <text-block xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.054"
+        xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+        Layout:TextAlign="Center"
+        rolemaps-to="P"
+       >
+      <?MarkedContent page="2" ?>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero, 
+      <?MarkedContent page="2" ?>nonummy eget, consectetuer id, vulputate a, magna. Donec vehicula augue eu neque. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. 
+      <?MarkedContent page="2" ?>Mauris ut leo. Cras viverra metus rhoncus sem. Nulla et lectus vestibulum urna fringilla ultrices. Phasellus eu tellus sit amet tortor gravida placerat. Integer sapien est, iaculis in, 
+      <?MarkedContent page="2" ?>pretium quis, viverra ac, nunc. Praesent eget sem vel leo ultrices bibendum. Aenean faucibus. Morbi dolor nulla, malesuada eu, pulvinar at, mollis ac, nulla. Curabitur auctor 
+      <?MarkedContent page="2" ?>semper nulla. Donec varius orci eget risus. Duis nibh mi, congue eu, accumsan eleifend, sagittis quis, diam. Duis eget orci sit amet orci dignissim rutrum.
+     </text-block>
+    </semantic-para>
+   </float>
+   <Artifact xmlns="http://iso.org/pdf2/ssn"
+      id="ID.058"
+      title="Ignored link annotations"
+     >
+    <Link xmlns="http://iso.org/pdf2/ssn"
+       id="ID.003"
+      >
+     <?ReferencedObject type="Annot" page="2" ?>
+    </Link>
+   </Artifact>
+  </Document>
+ </StructTreeRoot>
+</PDF>
+-------- test-248.xml (end) -----------
+============================================================
+LaTeX Font Info:    Font shape `TU/tg-pagella-math/b/n' will be
+(Font)              scaled to size 7.43994pt on input line ....
+LaTeX Font Info:    Font shape `TU/tg-pagella-math-sf/b/n' will be
+(Font)              scaled to size 5.57996pt on input line ....
+tagpdf: Info: some Link annotation(s) are not in Link or Reference structure elements
+tagpdf:       moved into a container at the end of the structure tree
+Completed box being shipped out [2]
+\vbox(494.50887+3.14552)x736.64174, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+..\kern-72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil, direction TLT
+...\kern-72.26999
+...\pdfliteral direct <lua data reference ...>
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate -3
+...\hbox(0.0+0.0)x0.0, direction TLT
+....\hbox(0.0+0.0)x0.0, glue set 72.26999fil, shifted 72.26999, direction TLT
+.....\kern-72.26999
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\latelua0{ltx.__pdf.backend_ThisPage_gpush(tex.count["g_shipout_readonly_int"])}
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\vbox(0.0+0.0)x0.0, glue set 37.13861fil, direction TLT
+..\kern0.0
+..\kern-36.13487
+..\kern-1.00374
+..\hbox(0.0+0.0)x0.0, glue set 37.13861fil, direction TLT
+...\kern0.0
+...\kern-36.13487
+...\kern-1.00374
+...\pdfdest name{page.2} xyz
+...\pdfdest name{page.2} xyz
+...\penalty 10000
+...\glue 0.0 plus 1.0fil minus 1.0fil
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\lineskip) 0.0
+.\vbox(494.50887+3.14552)x736.64174, direction TLT
+..\glue -36.13487
+..\vbox(530.64374+3.14552)x772.77661, shifted -36.13487, direction TLT
+...\vbox(12.0+0.0)x772.77661, direction TLT
+....\glue 0.0 plus 1.0fil
+....\pdflinkstate 1
+....\hbox(12.0+0.0)x772.77661, direction TLT
+.....\hbox(12.0+0.0)x772.77661, direction TLT
+......\glue 0.0
+......\hbox(12.0+0.0)x772.77661, direction TLT
+.......\vbox(12.0+0.0)x772.77661, direction TLT
+........\hbox(7.33946+3.14552)x772.77661, direction TLT
+.........\hbox(7.33946+3.14552)x0.0, glue set - 772.77661fil, direction TLT
+..........\vbox(7.33946+3.14552)x772.77661, direction TLT
+...........\hbox(7.33946+3.14552)x772.77661, glue set 290.48431fil, direction TLT
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\pdfliteral page <lua data reference ...>
+............\pdfliteral page <lua data reference ...>
+............\rule(7.33946+3.14552)x0.0
+............\TU/tg-pagella/m/n/8 V
+............\kern-0.72 (font)
+............\TU/tg-pagella/m/n/8 e
+............\TU/tg-pagella/m/n/8 r
+............\discretionary (penalty 50)
+.............< \kern-0.24 (font)
+.............< \TU/tg-pagella/m/n/8 -
+............\TU/tg-pagella/m/n/8 s
+............\TU/tg-pagella/m/n/8 i
+............\TU/tg-pagella/m/n/8 o
+............\TU/tg-pagella/m/n/8 n
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 M
+............\TU/tg-pagella/m/n/8 a
+............\kern-0.32 (font)
+............\TU/tg-pagella/m/n/8 y
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 2
+............\TU/tg-pagella/m/n/8 0
+............\TU/tg-pagella/m/n/8 ,
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.25 minus 0.53333
+............\TU/tg-pagella/m/n/8 2
+............\TU/tg-pagella/m/n/8 0
+............\TU/tg-pagella/m/n/8 1
+............\TU/tg-pagella/m/n/8 6
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 s
+............\TU/tg-pagella/m/n/8 u
+............\TU/tg-pagella/m/n/8 b
+............\discretionary (penalty 50)
+.............< \TU/tg-pagella/m/n/8 -
+............\TU/tg-pagella/m/n/8 m
+............\TU/tg-pagella/m/n/8 i
+............\TU/tg-pagella/m/n/8 t
+............\discretionary (penalty 50)
+.............< \TU/tg-pagella/m/n/8 -
+............\TU/tg-pagella/m/n/8 t
+............\TU/tg-pagella/m/n/8 e
+............\TU/tg-pagella/m/n/8 d
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 t
+............\kern-0.08 (font)
+............\TU/tg-pagella/m/n/8 o
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/it/8 J
+............\TU/tg-pagella/m/it/8 o
+............\TU/tg-pagella/m/it/8 u
+............\TU/tg-pagella/m/it/8 r
+............\discretionary (penalty 50)
+.............< \kern-0.4 (font)
+.............< \TU/tg-pagella/m/it/8 -
+............\TU/tg-pagella/m/it/8 n
+............\TU/tg-pagella/m/it/8 a
+............\TU/tg-pagella/m/it/8 l
+............\TU/tg-pagella/m/it/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/it/8 N
+............\kern-0.2 (font)
+............\TU/tg-pagella/m/it/8 o
+............\kern-0.12 (font)
+............\TU/tg-pagella/m/it/8 t
+............\TU/tg-pagella/m/it/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/it/8 S
+............\TU/tg-pagella/m/it/8 p
+............\TU/tg-pagella/m/it/8 e
+............\TU/tg-pagella/m/it/8 c
+............\discretionary (penalty 50)
+.............< \TU/tg-pagella/m/it/8 -
+............\TU/tg-pagella/m/it/8 i
+............\discretionary (penalty 50)
+.............< \TU/tg-pagella/m/it/8 -
+............\TU/tg-pagella/m/it/8 ﬁ
+............\TU/tg-pagella/m/it/8 e
+............\TU/tg-pagella/m/it/8 d
+............\kern0.024 (italic)
+............\rule(7.33946+3.14552)x0.0
+............\penalty 10000
+............\glue(\parfillskip) 0.0 plus 1.0fil
+............\glue(\rightskip) 0.0 plus 1.0fil
+..........\glue 0.0 plus 1.0fil minus 1.0fil
+.........\glue 0.0 plus 1.0fill
+.........\vbox(0.0+0.0)x772.77661, direction TLT
+..........\hbox(0.0+0.0)x772.77661, glue set 386.3883fil, direction TLT
+...........\glue(\leftskip) 0.0 plus 1.0fil
+...........\localpar
+............\localinterlinepenalty=0
+............\localbrokenpenalty=0
+............\localleftbox=null
+............\localrightbox=null
+...........\hbox(0.0+0.0)x0.0, direction TLT
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0
+...........\glue(\rightskip) 0.0 plus 1.0fil
+.........\glue 0.0 plus 1.0fill
+.........\hbox(7.33946+3.14552)x0.0, glue set - 772.77661fil, direction TLT
+..........\glue 0.0 plus 1.0fil minus 1.0fil
+..........\vbox(7.33946+3.14552)x772.77661, direction TLT
+...........\hbox(7.33946+3.14552)x772.77661, glue set 745.3446fil, direction TLT
+............\glue(\leftskip) 0.0 plus 1.0fil
+............\localpar
+.............\localinterlinepenalty=0
+.............\localbrokenpenalty=0
+.............\localleftbox=null
+.............\localrightbox=null
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\rule(7.33946+3.14552)x0.0
+............\TU/tg-pagella/m/n/8 S
+............\TU/tg-pagella/m/n/8 2
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 o
+............\TU/tg-pagella/m/n/8 f
+............\TU/tg-pagella/m/n/8  
+............\glue(\spaceskip) 0.0 plus 1.0 minus 0.66667
+............\TU/tg-pagella/m/n/8 S
+............\TU/tg-pagella/m/n/8 2
+............\hbox(0.0+0.0)x0.0, direction TLT
+............\rule(7.33946+3.14552)x0.0
+............\penalty 10000
+............\glue(\parfillskip) 0.0
+............\glue(\rightskip) 0.0
+........\glue 8.0
+........\rule(0.4+0.0)x772.77661
+........\glue -0.4
+......\glue 0.0 plus 1.0fil minus 1.0fil
+....\pdfliteral page <lua data reference ...>
+....\pdfliteral page <lua data reference ...>
+....\pdflinkstate 0
+...\glue 24.0
+...\glue(\lineskip) 0.0
+...\vbox(458.64374+0.0)x772.77661, glue set 264.09937fil, direction TLT
+....\vbox(0.0+0.0)x0.0, direction TLT
+.....\hbox(0.0+0.0)x0.0, direction TLT
+......\hbox(0.0+0.0)x0.0, glue set - 11.0fil, direction TLT
+.......\glue 0.0 plus 1.0fil minus 1.0fil
+.......\vbox(0.0+0.0)x0.0, direction TLT
+........\glue 0.0
+........\glue 0.0
+........\glue 0.0
+.......\glue 11.0
+....\write-{}
+....\write-{}
+....\glue(\topskip) 0.0
+....\vbox(82.49059+0.0)x772.77661, direction TLT
+.....\vbox(82.49059+0.0)x772.77661, direction TLT
+......\hbox(7.28+2.83)x772.77661, glue set 7.0934fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 L
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 p
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 o
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 p
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 U
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.1 (font)
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 p
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 f
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 C
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\discretionary (penalty 50)
+........< \kern-0.3 (font)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 g
+.......\kern0.15 (font)
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\kern-0.35 (font)
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 N
+.......\kern-0.3 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 ,
+.......\kern-1.25 (right margin)
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\rightskip) -2.5 plus 1.0fil
+.......\hbox(3.47+0.1)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 1
+........\TU/tg-pagella/m/n/5 3
+......\penalty 10000
+......\glue(\baselineskip) 1.8904
+......\hbox(7.28+2.83)x772.77661, glue set - 0.00812, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 m
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 y
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 D
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 P
+.......\kern-0.5 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 f
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.15 (font)
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\kern-1.75 (right margin)
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\rightskip) -2.5 plus 1.0fil
+.......\hbox(3.47+0.015)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 1
+........\TU/tg-pagella/m/n/5 4
+......\glue(\baselineskip) 1.8904
+......\hbox(7.28+2.83)x772.77661, glue set 0.02461fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 M
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 C
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 N
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.15 (font)
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 f
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 P
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 t
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\discretionary (penalty 50)
+........< \kern-0.3 (font)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 g
+.......\kern0.15 (font)
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\kern-0.35 (font)
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 I
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 a
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 ,
+.......\kern-1.25 (right margin)
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\rightskip) -2.5 plus 1.0fil
+.......\hbox(3.47+0.1)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 1
+........\TU/tg-pagella/m/n/5 5
+......\glue(\baselineskip) 1.8904
+......\hbox(7.28+2.83)x772.77661, glue set 3.01668fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 P
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 A
+.......\kern-0.3 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 f
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 M
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 o
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 v
+.......\discretionary (penalty 50)
+........< \kern-0.35 (font)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 C
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\discretionary (penalty 50)
+........< \kern-0.3 (font)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.2 (right margin)
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\rightskip) -2.5 plus 1.0fil
+.......\hbox(3.47+0.1)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 1
+........\TU/tg-pagella/m/n/5 6
+......\penalty 10000
+......\glue(\baselineskip) 1.8904
+......\hbox(7.28+2.83)x772.77661, glue set 48.56332fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 m
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 D
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.3 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 r
+.......\discretionary (penalty 50)
+........< \kern-0.3 (font)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 D
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 f
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 D
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 g
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.1 (font)
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.1 (font)
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 .
+.......\penalty 10000
+.......\kern-1.75 (right margin)
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+.......\hbox(3.47+0.015)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 1
+........\TU/tg-pagella/m/n/5 7
+......\pdfdest name{figure.3} xyz
+......\pdfdest name{figure.3} xyz
+......\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {S3}{\ignorespaces blub}}{\thepage }{figure.3}\protected@file@percent }}
+......\glue 6.0
+......\glue(\baselineskip) 3.451
+......\vbox(6.534+2.394)x772.77661, direction TLT
+.......\hbox(6.534+2.394)x772.77661, glue set 710.77258fil, direction TLT
+........\kern355.38629
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/b/n/9 F
+........\TU/tg-pagella/b/n/9 i
+........\TU/tg-pagella/b/n/9 g
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/b/n/9 -
+........\TU/tg-pagella/b/n/9 u
+........\TU/tg-pagella/b/n/9 r
+........\TU/tg-pagella/b/n/9 e
+........\penalty 10000
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/b/n/9 S
+........\TU/tg-pagella/b/n/9 3
+........\TU/tg-pagella/b/n/9 .
+........\kern0.0 (italic)
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/9 b
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 b
+........\penalty 10000
+........\glue(\parfillskip) 0.0 plus 0.5fil
+........\glue(\rightskip) 0.0
+........\hbox(3.47+0.1)x13.00003, direction TLT
+.........\kern8.00003
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\TU/tg-pagella/m/n/5 1
+.........\TU/tg-pagella/m/n/5 8
+......\glue 6.0
+......\glue 0.0
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue(\lineskip) 1.0
+....\vbox(93.02559+0.0)x772.77661, direction TLT
+.....\vbox(93.02559+0.0)x772.77661, direction TLT
+......\hbox(7.28+2.83)x772.77661, glue set 7.0934fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\localpar
+........\localinterlinepenalty=0
+........\localbrokenpenalty=0
+........\localleftbox=null
+........\localrightbox=null
+.......\hbox(0.0+0.0)x0.0, direction TLT
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 L
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 p
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 o
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 p
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 U
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.1 (font)
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 p
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 f
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 C
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\discretionary (penalty 50)
+........< \kern-0.3 (font)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 g
+.......\kern0.15 (font)
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\kern-0.35 (font)
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 N
+.......\kern-0.3 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 ,
+.......\kern-1.25 (right margin)
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\rightskip) -2.5 plus 1.0fil
+.......\hbox(3.47+0.1)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 1
+........\TU/tg-pagella/m/n/5 9
+......\penalty 10000
+......\glue(\baselineskip) 1.8904
+......\hbox(7.28+2.83)x772.77661, glue set - 0.00812, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 m
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 y
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 D
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 P
+.......\kern-0.5 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 f
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.15 (font)
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\kern-1.75 (right margin)
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\rightskip) -2.5 plus 1.0fil
+.......\hbox(3.445+0.1)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 2
+........\TU/tg-pagella/m/n/5 0
+......\glue(\baselineskip) 1.8904
+......\hbox(7.28+2.83)x772.77661, glue set 0.02461fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 M
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 C
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 N
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.15 (font)
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 f
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 P
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 t
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\discretionary (penalty 50)
+........< \kern-0.3 (font)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 g
+.......\kern0.15 (font)
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\kern-0.35 (font)
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 I
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 a
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 ,
+.......\kern-1.25 (right margin)
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\rightskip) -2.5 plus 1.0fil
+.......\hbox(3.47+0.015)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 2
+........\TU/tg-pagella/m/n/5 1
+......\glue(\baselineskip) 1.8904
+......\hbox(7.28+2.83)x772.77661, glue set 3.01668fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 v
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 P
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.4 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 A
+.......\kern-0.3 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 f
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 M
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 o
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 v
+.......\discretionary (penalty 50)
+........< \kern-0.35 (font)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 l
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 C
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\discretionary (penalty 50)
+........< \kern-0.3 (font)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\kern-0.1 (font)
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\kern-0.2 (right margin)
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\rightskip) -2.5 plus 1.0fil
+.......\hbox(3.445+0.015)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 2
+........\TU/tg-pagella/m/n/5 2
+......\penalty 10000
+......\glue(\baselineskip) 1.8904
+......\hbox(7.28+2.83)x772.77661, glue set 48.56332fil, direction TLT
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 m
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+........= \kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 p
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 D
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 v
+.......\kern-0.3 (font)
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 r
+.......\discretionary (penalty 50)
+........< \kern-0.3 (font)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 D
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 b
+.......\TU/tg-pagella/m/n/10 h
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 c
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 l
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 f
+.......\kern-0.15 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 g
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 q
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 ,
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.5625 minus 0.66666
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 .
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.83333 plus 3.75 minus 0.27777
+.......\TU/tg-pagella/m/n/10 D
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 g
+.......\kern-0.2 (font)
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 a
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 e
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 o
+.......\TU/tg-pagella/m/n/10 r
+.......\TU/tg-pagella/m/n/10 c
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 d
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 g
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 n
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 s
+.......\discretionary (penalty 50)
+........< \TU/tg-pagella/m/n/10 -
+.......\TU/tg-pagella/m/n/10 s
+.......\TU/tg-pagella/m/n/10 i
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10  
+.......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.1 (font)
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 t
+.......\TU/tg-pagella/m/n/10 r
+.......\kern0.1 (font)
+.......\TU/tg-pagella/m/n/10 u
+.......\TU/tg-pagella/m/n/10 m
+.......\TU/tg-pagella/m/n/10 .
+.......\penalty 10000
+.......\kern-1.75 (right margin)
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+.......\hbox(3.445+0.1)x13.00003, direction TLT
+........\kern8.00003
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/5 2
+........\TU/tg-pagella/m/n/5 3
+......\pdfdest name{figure.4} xyz
+......\pdfdest name{figure.4} xyz
+......\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {S4}{\ignorespaces \lipsum [1][1-4]}}{\thepage }{figure.4}\protected@file@percent }}
+......\glue 6.0
+......\glue(\lineskip) 1.0
+......\vbox(19.367+2.547)x772.77661, direction TLT
+.......\hbox(6.552+2.547)x772.77661, glue set 0.0043, direction TLT
+........\localpar
+.........\localinterlinepenalty=0
+.........\localbrokenpenalty=0
+.........\localleftbox=null
+.........\localrightbox=null
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/b/n/9 F
+........\TU/tg-pagella/b/n/9 i
+........\TU/tg-pagella/b/n/9 g
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/b/n/9 -
+........\TU/tg-pagella/b/n/9 u
+........\TU/tg-pagella/b/n/9 r
+........\TU/tg-pagella/b/n/9 e
+........\penalty 10000
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/b/n/9 S
+........\TU/tg-pagella/b/n/9 4
+........\TU/tg-pagella/b/n/9 .
+........\kern0.0 (italic)
+........\TU/tg-pagella/b/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/9 L
+........\TU/tg-pagella/m/n/9 o
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 p
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 o
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 o
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 c
+........\TU/tg-pagella/m/n/9 o
+........\TU/tg-pagella/m/n/9 n
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 c
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 p
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 c
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 n
+........\TU/tg-pagella/m/n/9 g
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 .
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\TU/tg-pagella/m/n/9 U
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 p
+........\TU/tg-pagella/m/n/9 u
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 r
+........\kern0.09 (font)
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 v
+........\kern-0.36 (font)
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 s
+........\kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 b
+........\TU/tg-pagella/m/n/9 u
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 p
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 c
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 r
+........\kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 c
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 p
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 c
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 n
+........\TU/tg-pagella/m/n/9 g
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 v
+........\TU/tg-pagella/m/n/9 i
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 f
+........\kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 e
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 .
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\TU/tg-pagella/m/n/9 C
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 r
+........\discretionary (penalty 50)
+.........< \kern-0.27 (font)
+.........< \TU/tg-pagella/m/n/9 -
+.........= \kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 b
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 c
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 g
+........\kern0.135 (font)
+........\TU/tg-pagella/m/n/9 r
+........\kern-0.135 (font)
+........\TU/tg-pagella/m/n/9 a
+........\kern-0.315 (font)
+........\TU/tg-pagella/m/n/9 v
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 u
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 .
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.75 plus 3.375 minus 0.25
+........\TU/tg-pagella/m/n/9 N
+........\kern-0.27 (font)
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9 c
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 b
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9 o
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 n
+........\TU/tg-pagella/m/n/9 o
+........\TU/tg-pagella/m/n/9 n
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9 m
+........\kern-0.36 (font)
+........\TU/tg-pagella/m/n/9 y
+........\kern-0.252 (right margin)
+........\TU/tg-pagella/m/n/9  
+........\glue(\rightskip) -2.25
+........\hbox(3.47+0.015)x13.00003, direction TLT
+.........\kern8.00003
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\TU/tg-pagella/m/n/5 2
+.........\TU/tg-pagella/m/n/5 4
+.......\penalty 20000
+.......\glue(\baselineskip) 3.73401
+.......\hbox(6.534+2.547)x772.77661, glue set 609.56152fil, direction TLT
+........\pdfliteral page <lua data reference ...>
+........\pdfliteral page <lua data reference ...>
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 g
+........\kern-0.18 (font)
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 c
+........\TU/tg-pagella/m/n/9 o
+........\TU/tg-pagella/m/n/9 n
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 s
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 c
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9 r
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 i
+........\TU/tg-pagella/m/n/9 d
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 v
+........\TU/tg-pagella/m/n/9 u
+........\TU/tg-pagella/m/n/9 l
+........\TU/tg-pagella/m/n/9 p
+........\TU/tg-pagella/m/n/9 u
+........\discretionary (penalty 50)
+.........< \TU/tg-pagella/m/n/9 -
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 t
+........\TU/tg-pagella/m/n/9 e
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.125 minus 0.75
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 ,
+........\TU/tg-pagella/m/n/9  
+........\glue(\spaceskip) 0.0 plus 1.40625 minus 0.59999
+........\TU/tg-pagella/m/n/9 m
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 g
+........\TU/tg-pagella/m/n/9 n
+........\TU/tg-pagella/m/n/9 a
+........\TU/tg-pagella/m/n/9 .
+........\penalty 10000
+........\kern-1.575 (right margin)
+........\glue(\parfillskip) 0.0 plus 1.0fil
+........\glue(\rightskip) 0.0
+........\hbox(3.445+0.1)x13.00003, direction TLT
+.........\kern8.00003
+.........\pdfliteral page <lua data reference ...>
+.........\pdfliteral page <lua data reference ...>
+.........\TU/tg-pagella/m/n/5 2
+.........\TU/tg-pagella/m/n/5 5
+......\glue 6.0
+......\glue 0.0
+....\glue 6.0 plus 1.0 minus 1.0
+....\glue 0.0 plus 1.0fil
+....\glue 0.0
+....\glue 0.0 plus 0.0001fil
+...\pdflinkstate 1
+...\glue(\baselineskip) 24.4665
+...\hbox(11.5335+3.14552)x772.77661, direction TLT
+....\hbox(11.5335+3.14552)x772.77661, direction TLT
+.....\glue 0.0
+.....\hbox(11.5335+3.14552)x772.77661, direction TLT
+......\vbox(11.5335+3.14552)x772.77661, direction TLT
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
+.......\rule(0.0+0.0)x772.77661
+.......\glue 4.19403
+.......\hbox(7.33946+3.14552)x772.77661, direction TLT
+........\hbox(0.0+0.0)x0.0, glue set - 772.77661fil, direction TLT
+.........\vbox(0.0+0.0)x772.77661, direction TLT
+..........\hbox(0.0+0.0)x772.77661, glue set 386.3883fil, direction TLT
+...........\localpar
+............\localinterlinepenalty=0
+............\localbrokenpenalty=0
+............\localleftbox=null
+............\localrightbox=null
+...........\hbox(0.0+0.0)x0.0, direction TLT
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0 plus 1.0fil
+...........\glue(\rightskip) 0.0 plus 1.0fil
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fill
+........\vbox(0.0+0.0)x772.77661, direction TLT
+.........\hbox(0.0+0.0)x772.77661, glue set 386.3883fil, direction TLT
+..........\glue(\leftskip) 0.0 plus 1.0fil
+..........\localpar
+...........\localinterlinepenalty=0
+...........\localbrokenpenalty=0
+...........\localleftbox=null
+...........\localrightbox=null
+..........\hbox(0.0+0.0)x0.0, direction TLT
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0
+..........\glue(\rightskip) 0.0 plus 1.0fil
+........\glue 0.0 plus 1.0fill
+........\hbox(7.33946+3.14552)x0.0, glue set - 772.77661fil, direction TLT
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+.........\vbox(7.33946+3.14552)x772.77661, direction TLT
+..........\hbox(7.33946+3.14552)x772.77661, glue set 657.62463fil, direction TLT
+...........\glue(\leftskip) 0.0 plus 1.0fil
+...........\localpar
+............\localinterlinepenalty=0
+............\localbrokenpenalty=0
+............\localleftbox=null
+............\localrightbox=null
+...........\hbox(0.0+0.0)x0.0, direction TLT
+...........\pdfstartlink(*+*)x* attr{/Subtype /Link /Border [0 0 0] /H /I /C [0.724708 0.4 0.717646] /A <</Type /Action /S /URI /URI (https://doi.org/10.3390/0000000) >>  /LTEX_position /isolated/StructParent 2/Contents (artifact)} action user{}
+...........\mathon
+...........\pdfliteral direct <lua data reference ...>
+...........\TU/tg-pagella/m/n/8 h
+...........\TU/tg-pagella/m/n/8 t
+...........\TU/tg-pagella/m/n/8 t
+...........\TU/tg-pagella/m/n/8 p
+...........\TU/tg-pagella/m/n/8 s
+...........\glue(\thickmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 :
+...........\penalty 500
+...........\glue(\thickmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 /
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 /
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 d
+...........\TU/tg-pagella/m/n/8 o
+...........\TU/tg-pagella/m/n/8 i
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 .
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 o
+...........\TU/tg-pagella/m/n/8 r
+...........\TU/tg-pagella/m/n/8 g
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 /
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 1
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 .
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 3
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 3
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 9
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 /
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\mathoff
+...........\pdfendlink
+...........\pdfliteral direct <lua data reference ...>
+...........\rule(7.33946+3.14552)x0.0
+...........\penalty 10000
+...........\glue(\parfillskip) 0.0
+...........\glue(\rightskip) 0.0
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+...\pdfliteral page <lua data reference ...>
+...\pdfliteral page <lua data reference ...>
+...\pdflinkstate 0
+.\kern0.0
+.\kern-497.65439
+.\hbox(0.0+0.0)x0.0, direction TLT
+.\kern497.65439
+.\pdfliteral page <lua data reference ...>
+enddocument/afterlastpage (AED): lastpage setting LastPage.
+<<latex-list-css.html>><<latex-align-css.html>> (test-248.aux)
+LaTeX Font Warning: Size substitutions with differences
+(Font)              up to 0.72pt have occurred.
+MathML statistic
+================
+==> 0 MathML fragments read
+==> 0 different MathML fragments
+==> 0 math fragments found
+==> 0 fitting MathML AF found
+==> 0 MathML AF attached
+Package tagpdf Info: Finalizing the tagging structure:
+(tagpdf)             Writing out ~58 structure objects
+(tagpdf)             with ~29 'MC' leaf nodes.
+(tagpdf)             Be patient if there are lots of objects!
+Package tagpdf Info: writing ParentTree
+Package tagpdf Info: writing IDTree
+Package tagpdf Info: writing RoleMap
+Package tagpdf Info: writing ClassMap
+Package tagpdf Info: writing NameSpaces
+Package tagpdf Info: writing StructElems
+Package tagpdf Info: writing Root
+***************
+Compilation 1 of test file completed with exit status 1
+Compilation 2 of test file completed with exit status 1
