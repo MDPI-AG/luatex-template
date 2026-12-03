@@ -848,18 +848,25 @@ end
 \end{luacode}
 \newbox\mdpi@caption@box
 %    \end{macrocode}
-% Arg 1 is a width, Arg two the content of the box. 
+% \begin{macro}{\mdpi@caption@singlelinecheck@true,\mdpi@caption@singlelinecheck@false}
+%
+%  Arg \#1 is a width, Arg \#2 the content of the box. 
+% Note that the command does not use \cs{noindent} before the 
+% argument to avoid that tagging added in the argument
+% gets confused. The \cs{noindent}
+% should be added when using the command
 %    \begin{macrocode}
 \newcommand\mdpi@caption@singlelinecheck@true[2][\linewidth]{%
   \setbox\mdpi@caption@box\vbox{{%
     \hsize=#1\relax
     \@parboxrestore
-    \noindent #2\par}}%
+    #2\par}}%
     \directlua{mdpi_caption_center(\number\mdpi@caption@box)}%  
   \par\box\mdpi@caption@box\par
   }
 \newcommand\mdpi@caption@singlelinecheck@false[2][]{#2} 
 %    \end{macrocode}
+% \end{macro}
 %
 % \subsubsection{algorithmic support}
 % The algorithmic package redefines list labels and this is lost if \cs{DocumentMetadata}
@@ -3531,15 +3538,20 @@ end
      \rightskip\mdpi@len@caption@rightmargin
      \parfillskip=\z@ plus 1fil
      \UseTaggingSocket{caption/begin}{\@current@float@struct}%
+%    \end{macrocode}
+% This command handles the singlelinecheck. Note that the \cs{noindent} has
+% to be after the \texttt{caption/label/begin} socket.
+%    \begin{macrocode}
+     %
      \mdpi@caption@make
-      {
+      {%
         \UseTaggingSocket{caption/label/begin}%
-        \textbf{#1. }%
+        \noindent\textbf{#1. }%
         \UseTaggingSocket{caption/label/end}%
         \UseTaggingSocket{para/begin}%
-            #2
+            #2%
         \par       
-      }
+      }%
      \UseTaggingSocket{caption/end}% 
      \vskip\belowcaptionskip}
  }
