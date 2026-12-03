@@ -793,6 +793,74 @@
 %    \end{macrocode}
 %
 % \subsection{Temporary patches for taggings}
+% \subsubsection{luacode for singlelinecheck}
+% Currently the caption package is not supported and there is no good singlelinecheck.
+% This will perhaps change with the new caption implementation, but for now some
+% fallback is needed. As the class is luatex only we can use lua
+% 
+%    \begin{macrocode}
+\RequirePackage{luacode}
+
+\begin{luacode}
+local HLIST, VLIST, GLUE = node.id("hlist"), node.id("vlist"), node.id("glue")
+local PARFILLSKIP = 15   -- glue-subtype of \parfillskip
+
+-- allowed stuff in the line (e.g., \parskip-glue)
+local ok = {
+  [GLUE] = true,
+  [node.id("penalty")] = true,
+  [node.id("whatsit")] = true,
+  [node.id("mark")]    = true,
+}
+
+function mdpi_caption_center(b)
+  local box = tex.box[b]
+  if not box then return end
+
+  -- exactly one line?
+  local line
+  for n in node.traverse(box.head) do
+    if n.id == HLIST then
+      if line then return end          -- second line: do not center
+      line = n
+    elseif not ok[n.id] then
+      return
+    end
+  end
+  if not line then return end
+
+  -- only \parfillskip 
+  if line.glue_sign ~= 1 or line.glue_order ~= 2 then return end
+  local pfs, fils = nil, 0
+  for n in node.traverse_id(GLUE, line.head) do
+    if n.stretch_order == 2 and n.stretch ~= 0 then fils = fils + 1 end
+    if n.subtype == PARFILLSKIP then pfs = n end
+  end
+  if not pfs or pfs.stretch_order ~= 2 or fils ~= 1 then return end
+
+  -- move 1/2\parfillskip to the left
+  local rest = line.glue_set * pfs.stretch
+  local k = node.new("kern", 1)
+  k.kern = math.floor(rest / 2 + 0.5)
+  line.head = node.insert_before(line.head, line.head, k)
+  pfs.stretch = math.floor(pfs.stretch / 2)  -- rest of \parfillskip
+end
+\end{luacode}
+\newbox\mdpi@caption@box
+%    \end{macrocode}
+% Arg 1 is a width, Arg two the content of the box. 
+%    \begin{macrocode}
+\newcommand\mdpi@caption@singlelinecheck@true[2][\linewidth]{%
+  \setbox\mdpi@caption@box\vbox{{%
+    \hsize=#1\relax
+    \@parboxrestore
+    \noindent #2\par}}%
+    \directlua{mdpi_caption_center(\number\mdpi@caption@box)}%  
+  \par\box\mdpi@caption@box\par
+  }
+\newcommand\mdpi@caption@singlelinecheck@false[2][]{#2} 
+%    \end{macrocode}
+%
 % \subsubsection{algorithmic support}
 % The algorithmic package redefines list labels and this is lost if \cs{DocumentMetadata}
 % is used, so we need to edit locally the item instance, issue \#191
@@ -3392,7 +3460,13 @@
       \clist_set:Nn \l__mdpi_tempa_clist {#1,#1}
       \setlength\mdpi@len@caption@leftmargin {\clist_item:Nn\l__mdpi_tempa_clist{1}}
       \setlength\mdpi@len@caption@rightmargin{\clist_item:Nn\l__mdpi_tempa_clist{2}}
-    }        
+    },
+   singlelinecheck .choice:,
+   singlelinecheck / on .code:n = 
+    { \cs_set_eq:NN \mdpi@caption@make\mdpi@caption@singlelinecheck@true },
+   singlelinecheck /off .code:n =
+    { \cs_set_eq:NN \mdpi@caption@make\mdpi@caption@singlelinecheck@false },
+   singlelinecheck .default:n = on 
  } 
 \ExplSyntaxOff 
 \captionsetup
@@ -3457,16 +3531,18 @@
      \rightskip\mdpi@len@caption@rightmargin
      \parfillskip=\z@ plus 1fil
      \UseTaggingSocket{caption/begin}{\@current@float@struct}%
-     \UseTaggingSocket{caption/label/begin}%
-     \textbf{#1. }%
-     \UseTaggingSocket{caption/label/end}%
-     \UseTaggingSocket{para/begin}%
-         #2
-     \par
-     \UseTaggingSocket{caption/end}%
+     \mdpi@caption@make
+      {
+        \UseTaggingSocket{caption/label/begin}%
+        \textbf{#1. }%
+        \UseTaggingSocket{caption/label/end}%
+        \UseTaggingSocket{para/begin}%
+            #2
+        \par       
+      }
+     \UseTaggingSocket{caption/end}% 
      \vskip\belowcaptionskip}
  }
-
 %% For table footnotes
 \newsavebox{\@justcentbox}
 \newcommand{\justifyorcenter}[1]{
