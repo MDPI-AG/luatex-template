@@ -814,10 +814,10 @@ Completed box being shipped out [1]
 ......\TU/tg-pagella/b/n/10  
 ......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 ......\TU/tg-pagella/b/n/10 1
+......\pdfliteral page <lua data reference ...>
+......\pdfliteral page <lua data reference ...>
 ......\TU/tg-pagella/b/n/10  
 ......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-......\pdfliteral page <lua data reference ...>
-......\pdfliteral page <lua data reference ...>
 ......\TU/tg-pagella/m/n/10 T
 ......\kern-0.65 (font)
 ......\TU/tg-pagella/m/n/10 r
@@ -1000,10 +1000,10 @@ Completed box being shipped out [1]
 ........\TU/tg-pagella/m/n/7 a
 ........\TU/tg-pagella/m/n/7 x
 .......\mathoff
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/10  
 .......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.......\pdfliteral page <lua data reference ...>
-.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/10 d
 .......\TU/tg-pagella/b/n/10 o
 .......\kern0.0 (italic)
@@ -1220,10 +1220,10 @@ Completed box being shipped out [1]
 ........\TU/tg-pagella/m/n/10 s
 ........\TU/tg-pagella/m/n/10 e
 .......\mathoff
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/10  
 .......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.......\pdfliteral page <lua data reference ...>
-.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/10 d
 .......\TU/tg-pagella/b/n/10 o
 .......\kern0.0 (italic)
@@ -1294,10 +1294,10 @@ Completed box being shipped out [1]
 .......\hbox(4.522+0.063)x3.053, shifted 2.15758, direction TLT
 ........\TU/tg-pagella-math-sf/m/n/7 𝑡
 .......\mathoff
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/m/n/10  
 .......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.......\pdfliteral page <lua data reference ...>
-.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/m/n/10 v
 .......\TU/tg-pagella/m/n/10 i
 .......\TU/tg-pagella/m/n/10 a
@@ -1550,6 +1550,8 @@ Completed box being shipped out [1]
 ...........\glue 18.0
 ........\glue 5.0
 .......\penalty 0
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/m/n/7  
 .......\glue 8.25
 .......\pdfliteral page <lua data reference ...>
@@ -1725,10 +1727,10 @@ Completed box being shipped out [1]
 .......\TU/tg-pagella-math/m/n/10 𝜃
 .......\kern0.29 (italic)
 .......\mathoff
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/m/n/10  
 .......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.......\pdfliteral page <lua data reference ...>
-.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/m/n/10 b
 .......\kern-0.3 (font)
 .......\TU/tg-pagella/m/n/10 y
@@ -2032,10 +2034,10 @@ Completed box being shipped out [1]
 .......\glue(\thickmuskip) 2.58331 plus 2.58331
 .......\TU/tg-pagella-math/m/n/10 0
 .......\mathoff
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/10  
 .......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.......\pdfliteral page <lua data reference ...>
-.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/10 t
 .......\kern0.2 (font)
 .......\TU/tg-pagella/b/n/10 h
@@ -2158,10 +2160,10 @@ Completed box being shipped out [1]
 ........\TU/tg-pagella/m/n/7 a
 ........\TU/tg-pagella/m/n/7 l
 .......\mathoff
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/m/n/10  
 .......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.......\pdfliteral page <lua data reference ...>
-.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/m/n/10 i
 .......\TU/tg-pagella/m/n/10 n
 .......\discretionary (penalty 50)
@@ -2410,10 +2412,10 @@ Completed box being shipped out [1]
 ........\TU/tg-pagella/m/n/10 k
 ........\TU/tg-pagella/m/n/10 r
 .......\mathoff
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/10  
 .......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.......\pdfliteral page <lua data reference ...>
-.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/10 t
 .......\kern0.2 (font)
 .......\TU/tg-pagella/b/n/10 h
@@ -2868,10 +2870,10 @@ Completed box being shipped out [1]
 ........\kern-0.105 (font)
 ........\TU/tg-pagella/m/n/7 t
 .......\mathoff
+.......\pdfliteral page <lua data reference ...>
+.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/m/n/10  
 .......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.......\pdfliteral page <lua data reference ...>
-.......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/m/n/10 a
 .......\TU/tg-pagella/m/n/10 s
 .......\TU/tg-pagella/m/n/10  

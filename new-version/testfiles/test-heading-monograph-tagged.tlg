@@ -536,7 +536,7 @@ Completed box being shipped out [1]
 ......\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 ......\TU/tg-pagella/m/n/10 B
 ......\glue 0.0 plus 1.0fil
-.....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\glue 2.5 plus 1.25 minus 0.83333
 .....\pdfendlink
 .....\penalty 10000
 .....\penalty 10000
@@ -600,7 +600,7 @@ Completed box being shipped out [1]
 ......\TU/tg-pagella/m/n/10 .
 ......\TU/tg-pagella/m/n/10 1
 ......\glue 0.0 plus 1.0fil
-.....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\glue 2.5 plus 1.25 minus 0.83333
 .....\pdfendlink
 .....\penalty 10000
 .....\penalty 10000
@@ -666,7 +666,7 @@ Completed box being shipped out [1]
 ......\TU/tg-pagella/m/n/10 .
 ......\TU/tg-pagella/m/n/10 1
 ......\glue 0.0 plus 1.0fil
-.....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\glue 2.5 plus 1.25 minus 0.83333
 .....\pdfendlink
 .....\penalty 10000
 .....\penalty 10000
@@ -1239,12 +1239,12 @@ Completed box being shipped out [2]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/18 1
 .....\TU/tg-pagella/b/n/18 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/18  
 .....\glue(\spaceskip) 0.0 plus 2.25 minus 1.5
 .....\TU/tg-pagella/b/n/18  
 .....\glue -4.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/18 T
 .....\kern-1.62 (font)
 .....\TU/tg-pagella/b/n/18 e
@@ -1547,12 +1547,12 @@ Completed box being shipped out [2]
 .....\TU/tg-pagella/m/it/10 .
 .....\TU/tg-pagella/m/it/10 1
 .....\TU/tg-pagella/m/it/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10 T
 .....\kern-1.0 (font)
 .....\TU/tg-pagella/m/it/10 e
@@ -1863,12 +1863,12 @@ Completed box being shipped out [2]
 .....\TU/tg-pagella/m/n/10 .
 .....\TU/tg-pagella/m/n/10 1
 .....\TU/tg-pagella/m/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/n/10  
 .....\glue -2.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 T
 .....\kern-0.95 (font)
 .....\TU/tg-pagella/m/n/10 e
@@ -2497,10 +2497,10 @@ Completed box being shipped out [2]
 .....\TU/tg-pagella/b/n/10 p
 .....\TU/tg-pagella/b/n/10 h
 .....\write1{\@writefile{toc}{\protect \contentsline {subparagraph}{Test subparagraph}{\thepage }{subparagraph*.3}\protected@file@percent }}
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 L
 .....\TU/tg-pagella/m/n/10 o
 .....\TU/tg-pagella/m/n/10 r
@@ -2942,10 +2942,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 a
 .....\TU/tg-pagella/b/n/12 p
 .....\discretionary (penalty 50)
@@ -3023,6 +3023,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 B
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\penalty 10000
@@ -3330,6 +3332,8 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/it/10 B
 .....\TU/tg-pagella/m/it/10 .
 .....\TU/tg-pagella/m/it/10 1
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\penalty 10000
@@ -3636,6 +3640,8 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\TU/tg-pagella/m/n/10 .
 .....\TU/tg-pagella/m/n/10 1
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\penalty 10000
@@ -4188,10 +4194,10 @@ Completed box being shipped out [3]
 .....\glue 21.33955
 .....\write1{\new@label@record{heading*.11}{{pagenum}{\__property_code_pagenum: }}}
 .....\write1{\@writefile{toc}{\protect \contentsline {subparagraph}{}{\thepage }{subparagraph*.5}\protected@file@percent }}
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 L
 .....\TU/tg-pagella/m/n/10 o
 .....\TU/tg-pagella/m/n/10 r
@@ -4740,9 +4746,9 @@ TEST 1: Show PDF Tags
         id="ID.055"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="2" ?>1.  
+      <?MarkedContent page="2" ?>1.
      </heading-number>
-     <?MarkedContent page="2" ?>Test section
+     <?MarkedContent page="2" ?>  Test section
     </section-heading>
     <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
        id="ID.056"
@@ -4772,9 +4778,9 @@ TEST 1: Show PDF Tags
          id="ID.060"
          rolemaps-to="Lbl"
         >
-       <?MarkedContent page="2" ?>1.1.  
+       <?MarkedContent page="2" ?>1.1.
       </heading-number>
-      <?MarkedContent page="2" ?>Test subsection
+      <?MarkedContent page="2" ?>  Test subsection
      </subsection-heading>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.061"
@@ -4804,9 +4810,9 @@ TEST 1: Show PDF Tags
           id="ID.065"
           rolemaps-to="Lbl"
          >
-        <?MarkedContent page="2" ?>1.1.1.  
+        <?MarkedContent page="2" ?>1.1.1.
        </heading-number>
-       <?MarkedContent page="2" ?>Test subsubsection
+       <?MarkedContent page="2" ?>  Test subsubsection
       </subsubsection-heading>
       <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
          id="ID.066"
@@ -4857,7 +4863,7 @@ TEST 1: Show PDF Tags
            Layout:TextAlign="Justify"
            rolemaps-to="H5"
           >
-         <?MarkedContent page="2" ?>Test subparagraph 
+         <?MarkedContent page="2" ?>Test subparagraph
         </subparagraph-heading>
         <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
            id="ID.074"
@@ -4869,7 +4875,7 @@ TEST 1: Show PDF Tags
             Layout:TextAlign="Justify"
             rolemaps-to="P"
            >
-          <?MarkedContent page="2" ?>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris.
+          <?MarkedContent page="2" ?> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris.
          </text-block>
         </semantic-para>
        </subparagraph>
@@ -4892,9 +4898,9 @@ TEST 1: Show PDF Tags
         id="ID.078"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="3" ?>A.  
+      <?MarkedContent page="3" ?>A. 
      </heading-number>
-     <?MarkedContent page="3" ?>appendixtitlesempty
+     <?MarkedContent page="3" ?> appendixtitlesempty
     </section-heading>
    </section>
    <section xmlns="https://www.latex-project.org/ns/dflt"
@@ -4912,8 +4918,9 @@ TEST 1: Show PDF Tags
         id="ID.081"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="3" ?>B 
+      <?MarkedContent page="3" ?>B
      </heading-number>
+     <?MarkedContent page="3" ?> 
     </section-heading>
     <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
        id="ID.082"
@@ -4944,8 +4951,9 @@ TEST 1: Show PDF Tags
          id="ID.086"
          rolemaps-to="Lbl"
         >
-       <?MarkedContent page="3" ?>B.1 
+       <?MarkedContent page="3" ?>B.1
       </heading-number>
+      <?MarkedContent page="3" ?> 
      </subsection-heading>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.087"
@@ -4976,8 +4984,9 @@ TEST 1: Show PDF Tags
           id="ID.091"
           rolemaps-to="Lbl"
          >
-        <?MarkedContent page="3" ?>B.1.1 
+        <?MarkedContent page="3" ?>B.1.1
        </heading-number>
+       <?MarkedContent page="3" ?> 
       </subsubsection-heading>
       <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
          id="ID.092"
@@ -5027,7 +5036,7 @@ TEST 1: Show PDF Tags
            Layout:TextAlign="Justify"
            rolemaps-to="H5"
           >
-         <?MarkedContent page="3" ?> 
+         <?MarkedContent page="3" ?>
         </subparagraph-heading>
         <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
            id="ID.100"
@@ -5039,7 +5048,7 @@ TEST 1: Show PDF Tags
             Layout:TextAlign="Justify"
             rolemaps-to="P"
            >
-          <?MarkedContent page="3" ?>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibu
+          <?MarkedContent page="3" ?> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibu
           <?MarkedContent page="3" ?>lum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris.
          </text-block>
         </semantic-para>
@@ -5063,9 +5072,9 @@ TEST 1: Show PDF Tags
         id="ID.104"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="4" ?>C.  
+      <?MarkedContent page="4" ?>C. 
      </heading-number>
-     <?MarkedContent page="4" ?>appendixtitlesyes
+     <?MarkedContent page="4" ?> appendixtitlesyes
     </section-heading>
    </section>
    <section xmlns="https://www.latex-project.org/ns/dflt"
@@ -5083,9 +5092,9 @@ TEST 1: Show PDF Tags
         id="ID.107"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="4" ?>D.  
+      <?MarkedContent page="4" ?>D. 
      </heading-number>
-     <?MarkedContent page="4" ?>Test section
+     <?MarkedContent page="4" ?> Test section
     </section-heading>
     <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
        id="ID.108"
@@ -5116,9 +5125,9 @@ TEST 1: Show PDF Tags
          id="ID.112"
          rolemaps-to="Lbl"
         >
-       <?MarkedContent page="4" ?>D.1.  
+       <?MarkedContent page="4" ?>D.1. 
       </heading-number>
-      <?MarkedContent page="4" ?>Test subsection
+      <?MarkedContent page="4" ?> Test subsection
      </subsection-heading>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.113"
@@ -5149,9 +5158,9 @@ TEST 1: Show PDF Tags
           id="ID.117"
           rolemaps-to="Lbl"
          >
-        <?MarkedContent page="4" ?>D.1.1.  
+        <?MarkedContent page="4" ?>D.1.1. 
        </heading-number>
-       <?MarkedContent page="4" ?>Test subsubsection
+       <?MarkedContent page="4" ?> Test subsubsection
       </subsubsection-heading>
       <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
          id="ID.118"
@@ -5202,7 +5211,7 @@ TEST 1: Show PDF Tags
            Layout:TextAlign="Justify"
            rolemaps-to="H5"
           >
-         <?MarkedContent page="4" ?>Test subparagraph 
+         <?MarkedContent page="4" ?>Test subparagraph
         </subparagraph-heading>
         <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
            id="ID.126"
@@ -5214,7 +5223,7 @@ TEST 1: Show PDF Tags
             Layout:TextAlign="Justify"
             rolemaps-to="P"
            >
-          <?MarkedContent page="4" ?>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris.
+          <?MarkedContent page="4" ?> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut, placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris.
          </text-block>
         </semantic-para>
        </subparagraph>
@@ -5367,10 +5376,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 a
 .....\TU/tg-pagella/b/n/12 p
 .....\discretionary (penalty 50)
@@ -5447,10 +5456,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 T
 .....\kern-1.08 (font)
 .....\TU/tg-pagella/b/n/12 e
@@ -5776,10 +5785,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/it/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10 T
 .....\kern-1.0 (font)
 .....\TU/tg-pagella/m/it/10 e
@@ -6110,10 +6119,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue -2.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 T
 .....\kern-0.95 (font)
 .....\TU/tg-pagella/m/n/10 e
@@ -6742,10 +6751,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/b/n/10 p
 .....\TU/tg-pagella/b/n/10 h
 .....\write1{\@writefile{toc}{\protect \contentsline {subparagraph}{Test subparagraph}{\thepage }{subparagraph*.7}\protected@file@percent }}
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 L
 .....\TU/tg-pagella/m/n/10 o
 .....\TU/tg-pagella/m/n/10 r

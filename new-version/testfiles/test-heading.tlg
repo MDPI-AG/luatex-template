@@ -576,7 +576,7 @@ Completed box being shipped out [1]
 ......\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
 ......\TU/tg-pagella/m/n/10 B
 ......\glue 0.0 plus 1.0fil
-.....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\glue 2.5 plus 1.25 minus 0.83333
 .....\pdfendlink
 .....\penalty 10000
 .....\leaders 0.0 plus 1.0fill
@@ -632,7 +632,7 @@ Completed box being shipped out [1]
 ......\TU/tg-pagella/m/n/10 .
 ......\TU/tg-pagella/m/n/10 1
 ......\glue 0.0 plus 1.0fil
-.....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\glue 2.5 plus 1.25 minus 0.83333
 .....\pdfendlink
 .....\penalty 10000
 .....\leaders 0.0 plus 1.0fill
@@ -690,7 +690,7 @@ Completed box being shipped out [1]
 ......\TU/tg-pagella/m/n/10 .
 ......\TU/tg-pagella/m/n/10 1
 ......\glue 0.0 plus 1.0fil
-.....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\glue 2.5 plus 1.25 minus 0.83333
 .....\pdfendlink
 .....\penalty 10000
 .....\leaders 0.0 plus 1.0fill

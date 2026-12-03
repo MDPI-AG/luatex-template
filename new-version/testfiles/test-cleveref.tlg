@@ -825,12 +825,12 @@ Completed box being shipped out [1]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 1
 .....\TU/tg-pagella/b/n/12 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 s
 .....\TU/tg-pagella/b/n/12 e
 .....\TU/tg-pagella/b/n/12 c
@@ -879,12 +879,12 @@ Completed box being shipped out [1]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 2
 .....\TU/tg-pagella/b/n/12 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 s
 .....\TU/tg-pagella/b/n/12 e
 .....\TU/tg-pagella/b/n/12 c
@@ -1000,10 +1000,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 S
 .....\TU/tg-pagella/m/n/10 e
 .....\TU/tg-pagella/m/n/10 c
@@ -1024,10 +1024,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -1265,12 +1265,12 @@ Completed box being shipped out [1]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 3
 .....\TU/tg-pagella/b/n/12 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 R
 .....\kern-0.12 (font)
 .....\TU/tg-pagella/b/n/12 e
@@ -1353,10 +1353,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 F
 .....\kern-0.2 (font)
 .....\TU/tg-pagella/m/n/10 i
@@ -1377,10 +1377,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -1441,10 +1441,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 T
 .....\kern-0.8 (font)
 .....\TU/tg-pagella/m/n/10 a
@@ -1464,10 +1464,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -1533,10 +1533,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 L
 .....\TU/tg-pagella/m/n/10 i
 .....\TU/tg-pagella/m/n/10 s
@@ -1558,10 +1558,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -1620,10 +1620,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 S
 .....\TU/tg-pagella/m/n/10 c
 .....\TU/tg-pagella/m/n/10 h
@@ -1641,10 +1641,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -1701,10 +1701,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 C
 .....\TU/tg-pagella/m/n/10 h
 .....\TU/tg-pagella/m/n/10 a
@@ -1721,10 +1721,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -1784,10 +1784,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 G
 .....\TU/tg-pagella/m/n/10 r
 .....\kern-0.15 (font)
@@ -1805,10 +1805,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -1871,10 +1871,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 B
 .....\TU/tg-pagella/m/n/10 o
 .....\kern-0.3 (font)
@@ -1892,10 +1892,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -1965,7 +1965,6 @@ Completed box being shipped out [1]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 F
@@ -2440,7 +2439,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 F
@@ -2506,7 +2504,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\TU/tg-pagella/b/n/9 T
 .......\kern-0.63 (font)
 .......\TU/tg-pagella/b/n/9 a
@@ -2570,7 +2567,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\TU/tg-pagella/b/n/9 T
 .......\kern-0.63 (font)
 .......\TU/tg-pagella/b/n/9 a
@@ -2631,7 +2627,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 L
@@ -2698,7 +2693,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 L
@@ -2765,7 +2759,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 S
@@ -2825,7 +2818,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 S
@@ -2885,7 +2877,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 C
@@ -2944,7 +2935,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 C
@@ -3003,7 +2993,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 G
@@ -3063,7 +3052,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 G
@@ -3123,7 +3111,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 B
@@ -3187,7 +3174,6 @@ Completed box being shipped out [2]
 ........\localbrokenpenalty=0
 ........\localleftbox=null
 ........\localrightbox=null
-.......\hbox(0.0+0.0)x0.0, direction TLT
 .......\pdfliteral page <lua data reference ...>
 .......\pdfliteral page <lua data reference ...>
 .......\TU/tg-pagella/b/n/9 B
@@ -3580,12 +3566,12 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 4
 .....\TU/tg-pagella/b/n/12 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 R
 .....\kern-0.12 (font)
 .....\TU/tg-pagella/b/n/12 e
@@ -3681,6 +3667,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -3766,6 +3754,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -3835,10 +3825,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 T
 .....\TU/tg-pagella/m/n/10 h
 .....\TU/tg-pagella/m/n/10 e
@@ -3861,10 +3851,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -3926,6 +3916,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -3997,6 +3989,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -4053,10 +4047,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 L
 .....\TU/tg-pagella/m/n/10 e
 .....\TU/tg-pagella/m/n/10 m
@@ -4075,10 +4069,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -4147,6 +4141,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -4234,6 +4230,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -4306,10 +4304,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 C
 .....\TU/tg-pagella/m/n/10 o
 .....\TU/tg-pagella/m/n/10 r
@@ -4336,10 +4334,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -4411,6 +4409,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -4503,6 +4503,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -4580,10 +4582,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 P
 .....\TU/tg-pagella/m/n/10 r
 .....\TU/tg-pagella/m/n/10 o
@@ -4610,10 +4612,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -4699,6 +4701,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -4819,6 +4823,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -4924,10 +4930,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 C
 .....\TU/tg-pagella/m/n/10 h
 .....\TU/tg-pagella/m/n/10 a
@@ -4968,10 +4974,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -5039,6 +5045,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -5123,6 +5131,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -5191,10 +5201,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 P
 .....\TU/tg-pagella/m/n/10 r
 .....\TU/tg-pagella/m/n/10 o
@@ -5220,10 +5230,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -5289,6 +5299,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -5369,6 +5381,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -5434,10 +5448,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 P
 .....\TU/tg-pagella/m/n/10 r
 .....\TU/tg-pagella/m/n/10 o
@@ -5458,10 +5472,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -5530,6 +5544,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -5615,6 +5631,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -5685,10 +5703,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 E
 .....\TU/tg-pagella/m/n/10 x
 .....\discretionary (penalty 50)
@@ -5712,10 +5730,10 @@ Completed box being shipped out [3]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -5781,6 +5799,8 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -6180,6 +6200,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -6246,10 +6268,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 R
 .....\kern-0.2 (font)
 .....\TU/tg-pagella/m/n/10 e
@@ -6272,10 +6294,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -6349,6 +6371,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -6444,6 +6468,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -6524,10 +6550,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 D
 .....\TU/tg-pagella/m/n/10 e
 .....\discretionary (penalty 50)
@@ -6556,10 +6582,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -6634,6 +6660,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -6731,6 +6759,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -6814,10 +6844,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 H
 .....\TU/tg-pagella/m/n/10 y
 .....\discretionary (penalty 50)
@@ -6845,10 +6875,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -6919,6 +6949,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -7009,6 +7041,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -7084,10 +7118,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 N
 .....\kern-0.3 (font)
 .....\TU/tg-pagella/m/n/10 o
@@ -7113,10 +7147,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -7189,6 +7223,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -7282,6 +7318,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -7360,10 +7398,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 A
 .....\TU/tg-pagella/m/n/10 s
 .....\discretionary (penalty 50)
@@ -7391,10 +7429,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -7467,6 +7505,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -7558,6 +7598,8 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10 .
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/10  
 .....\glue 2.5
 .....\penalty 0
@@ -7632,10 +7674,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue 7.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 A
 .....\TU/tg-pagella/m/n/10 l
 .....\discretionary (penalty 50)
@@ -7661,10 +7703,10 @@ Completed box being shipped out [4]
 .....\TU/tg-pagella/m/n/10 1
 .....\pdfendlink
 .....\pdfliteral direct <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 a
 .....\TU/tg-pagella/m/n/10 n
 .....\TU/tg-pagella/m/n/10 d
@@ -7986,9 +8028,9 @@ TEST 1: Show PDF Tags
         id="ID.0034"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="1" ?>1.  
+      <?MarkedContent page="1" ?>1.
      </heading-number>
-     <?MarkedContent page="1" ?>section
+     <?MarkedContent page="1" ?>  section
     </section-heading>
    </section>
    <section xmlns="https://www.latex-project.org/ns/dflt"
@@ -8004,9 +8046,9 @@ TEST 1: Show PDF Tags
         id="ID.0037"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="1" ?>2.  
+      <?MarkedContent page="1" ?>2.
      </heading-number>
-     <?MarkedContent page="1" ?>section
+     <?MarkedContent page="1" ?>  section
     </section-heading>
     <paragraph xmlns="https://www.latex-project.org/ns/dflt"
        id="ID.0038"
@@ -8033,17 +8075,17 @@ TEST 1: Show PDF Tags
        <Link xmlns="http://iso.org/pdf2/ssn"
           id="ID.0042"
          >
-        <?MarkedContent page="1" ?>1 
+        <?MarkedContent page="1" ?>1
         <?ReferencedObject type="Annot" page="1" ?>
        </Link>
-       <?MarkedContent page="1" ?>Sections 
+       <?MarkedContent page="1" ?> Sections 
        <Link xmlns="http://iso.org/pdf2/ssn"
           id="ID.0043"
          >
-        <?MarkedContent page="1" ?>1 
+        <?MarkedContent page="1" ?>1
         <?ReferencedObject type="Annot" page="1" ?>
        </Link>
-       <?MarkedContent page="1" ?>and 
+       <?MarkedContent page="1" ?> and 
        <Link xmlns="http://iso.org/pdf2/ssn"
           id="ID.0044"
          >
@@ -8126,9 +8168,9 @@ TEST 1: Show PDF Tags
         id="ID.0056"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="1" ?>3.  
+      <?MarkedContent page="1" ?>3.
      </heading-number>
-     <?MarkedContent page="1" ?>References to floats
+     <?MarkedContent page="1" ?>  References to floats
     </section-heading>
     <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
        id="ID.0057"
@@ -8144,17 +8186,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0059"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>Figures 
+      <?MarkedContent page="1" ?> Figures 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0060"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>and 
+      <?MarkedContent page="1" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0061"
         >
@@ -8177,17 +8219,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0064"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>Tables 
+      <?MarkedContent page="1" ?> Tables 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0065"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>and 
+      <?MarkedContent page="1" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0066"
         >
@@ -8210,17 +8252,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0069"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>Listings 
+      <?MarkedContent page="1" ?> Listings 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0070"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>and 
+      <?MarkedContent page="1" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0071"
         >
@@ -8243,17 +8285,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0074"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>Schemes 
+      <?MarkedContent page="1" ?> Schemes 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0075"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>and 
+      <?MarkedContent page="1" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0076"
         >
@@ -8276,17 +8318,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0079"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>Charts 
+      <?MarkedContent page="1" ?> Charts 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0080"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>and 
+      <?MarkedContent page="1" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0081"
         >
@@ -8309,17 +8351,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0084"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>Graphs 
+      <?MarkedContent page="1" ?> Graphs 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0085"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>and 
+      <?MarkedContent page="1" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0086"
         >
@@ -8342,17 +8384,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0089"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>Boxes 
+      <?MarkedContent page="1" ?> Boxes 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0090"
         >
-       <?MarkedContent page="1" ?>1 
+       <?MarkedContent page="1" ?>1
        <?ReferencedObject type="Annot" page="1" ?>
       </Link>
-      <?MarkedContent page="1" ?>and 
+      <?MarkedContent page="1" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0091"
         >
@@ -8375,9 +8417,9 @@ TEST 1: Show PDF Tags
         id="ID.0150"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="3" ?>4.  
+      <?MarkedContent page="3" ?>4.
      </heading-number>
-     <?MarkedContent page="3" ?>References to theorems
+     <?MarkedContent page="3" ?>  References to theorems
     </section-heading>
     <theorem-like xmlns="https://www.latex-project.org/ns/dflt"
        id="ID.0151"
@@ -8392,7 +8434,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>1
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0154"
@@ -8421,7 +8463,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>2
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0159"
@@ -8451,17 +8493,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0163"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>Theorems 
+      <?MarkedContent page="3" ?> Theorems 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0164"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>and 
+      <?MarkedContent page="3" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0165"
         >
@@ -8483,7 +8525,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>1
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0169"
@@ -8512,7 +8554,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>2
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0174"
@@ -8542,17 +8584,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0178"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>Lemmas 
+      <?MarkedContent page="3" ?> Lemmas 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0179"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>and 
+      <?MarkedContent page="3" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0180"
         >
@@ -8574,7 +8616,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>1
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0184"
@@ -8603,7 +8645,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>2
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0189"
@@ -8633,17 +8675,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0193"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>Corollaries 
+      <?MarkedContent page="3" ?> Corollaries 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0194"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>and 
+      <?MarkedContent page="3" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0195"
         >
@@ -8665,7 +8707,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>1
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0199"
@@ -8694,7 +8736,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>2
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0204"
@@ -8724,17 +8766,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0208"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>Propositions 
+      <?MarkedContent page="3" ?> Propositions 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0209"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>and 
+      <?MarkedContent page="3" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0210"
         >
@@ -8756,7 +8798,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>1
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0214"
@@ -8785,7 +8827,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>2
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0219"
@@ -8815,17 +8857,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0223"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>Characterizations 
+      <?MarkedContent page="3" ?> Characterizations 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0224"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>and 
+      <?MarkedContent page="3" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0225"
         >
@@ -8847,7 +8889,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>1
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0229"
@@ -8876,7 +8918,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>2
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0234"
@@ -8906,17 +8948,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0238"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>Properties 
+      <?MarkedContent page="3" ?> Properties 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0239"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>and 
+      <?MarkedContent page="3" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0240"
         >
@@ -8938,7 +8980,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>1
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0244"
@@ -8967,7 +9009,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>2
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0249"
@@ -8997,17 +9039,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0253"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>Problems 
+      <?MarkedContent page="3" ?> Problems 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0254"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>and 
+      <?MarkedContent page="3" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0255"
         >
@@ -9029,7 +9071,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>1
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0259"
@@ -9058,7 +9100,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>2
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0264"
@@ -9088,17 +9130,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0268"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>Examples 
+      <?MarkedContent page="3" ?> Examples 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0269"
         >
-       <?MarkedContent page="3" ?>1 
+       <?MarkedContent page="3" ?>1
        <?ReferencedObject type="Annot" page="3" ?>
       </Link>
-      <?MarkedContent page="3" ?>and 
+      <?MarkedContent page="3" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0270"
         >
@@ -9120,7 +9162,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>1
       </Lbl>
-      <?MarkedContent page="3" ?>. 
+      <?MarkedContent page="3" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0274"
@@ -9149,7 +9191,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>2
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0279"
@@ -9179,17 +9221,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0283"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>Remarks 
+      <?MarkedContent page="4" ?> Remarks 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0284"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>and 
+      <?MarkedContent page="4" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0285"
         >
@@ -9211,7 +9253,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>1
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0289"
@@ -9240,7 +9282,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>2
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0294"
@@ -9270,17 +9312,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0298"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>Definitions 
+      <?MarkedContent page="4" ?> Definitions 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0299"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>and 
+      <?MarkedContent page="4" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0300"
         >
@@ -9302,7 +9344,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>1
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0304"
@@ -9331,7 +9373,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>2
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0309"
@@ -9361,17 +9403,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0313"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>Hypotheses 
+      <?MarkedContent page="4" ?> Hypotheses 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0314"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>and 
+      <?MarkedContent page="4" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0315"
         >
@@ -9393,7 +9435,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>1
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0319"
@@ -9422,7 +9464,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>2
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0324"
@@ -9452,17 +9494,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0328"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>Notations 
+      <?MarkedContent page="4" ?> Notations 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0329"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>and 
+      <?MarkedContent page="4" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0330"
         >
@@ -9484,7 +9526,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>1
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0334"
@@ -9513,7 +9555,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>2
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0339"
@@ -9543,17 +9585,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0343"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>Assumptions 
+      <?MarkedContent page="4" ?> Assumptions 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0344"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>and 
+      <?MarkedContent page="4" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0345"
         >
@@ -9575,7 +9617,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>1
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0349"
@@ -9604,7 +9646,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="4" ?>2
       </Lbl>
-      <?MarkedContent page="4" ?>. 
+      <?MarkedContent page="4" ?>.
      </Caption>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0354"
@@ -9634,17 +9676,17 @@ TEST 1: Show PDF Tags
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0358"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>Algorithms 
+      <?MarkedContent page="4" ?> Algorithms 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0359"
         >
-       <?MarkedContent page="4" ?>1 
+       <?MarkedContent page="4" ?>1
        <?ReferencedObject type="Annot" page="4" ?>
       </Link>
-      <?MarkedContent page="4" ?>and 
+      <?MarkedContent page="4" ?> and 
       <Link xmlns="http://iso.org/pdf2/ssn"
          id="ID.0360"
         >
@@ -9668,9 +9710,9 @@ TEST 1: Show PDF Tags
         id="ID.0363"
         rolemaps-to="Lbl"
        >
-      <?MarkedContent page="5" ?>A.  
+      <?MarkedContent page="5" ?>A. 
      </heading-number>
-     <?MarkedContent page="5" ?>section
+     <?MarkedContent page="5" ?> section
     </section-heading>
     <subsection xmlns="https://www.latex-project.org/ns/dflt"
        id="ID.0364"
@@ -9686,9 +9728,9 @@ TEST 1: Show PDF Tags
          id="ID.0366"
          rolemaps-to="Lbl"
         >
-       <?MarkedContent page="5" ?>A.1.  
+       <?MarkedContent page="5" ?>A.1. 
       </heading-number>
-      <?MarkedContent page="5" ?>subsection
+      <?MarkedContent page="5" ?> subsection
      </subsection-heading>
      <subsubsection xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.0367"
@@ -9704,9 +9746,9 @@ TEST 1: Show PDF Tags
           id="ID.0369"
           rolemaps-to="Lbl"
          >
-        <?MarkedContent page="5" ?>A.1.1.  
+        <?MarkedContent page="5" ?>A.1.1. 
        </heading-number>
-       <?MarkedContent page="5" ?>subsubsection
+       <?MarkedContent page="5" ?> subsubsection
       </subsubsection-heading>
      </subsubsection>
     </subsection>
@@ -10309,10 +10351,10 @@ Completed box being shipped out [5]
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 s
 .....\TU/tg-pagella/b/n/12 e
 .....\TU/tg-pagella/b/n/12 c
@@ -10385,10 +10427,10 @@ Completed box being shipped out [5]
 .....\TU/tg-pagella/m/it/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10 s
 .....\TU/tg-pagella/m/it/10 u
 .....\TU/tg-pagella/m/it/10 b
@@ -10469,10 +10511,10 @@ Completed box being shipped out [5]
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue -2.5
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 s
 .....\TU/tg-pagella/m/n/10 u
 .....\TU/tg-pagella/m/n/10 b

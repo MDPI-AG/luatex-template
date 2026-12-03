@@ -814,10 +814,10 @@ Completed box being shipped out [1]
 .....\glue 0.5
 .....\kern0.0
 .....\glue(\spaceskip) 2.0 plus 1.0 minus 0.66667
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/8  
 .....\glue 6.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/8 A
 .....\discretionary (penalty 10000)
 ......< \TU/tg-pagella/m/n/8 f
@@ -1121,10 +1121,10 @@ Completed box being shipped out [1]
 .....\glue 0.5
 .....\kern0.0
 .....\glue(\spaceskip) 2.0 plus 1.0 minus 0.66667
+.....\pdfliteral page <lua data reference ...>
+.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/8  
 .....\glue 6.0
-.....\pdfliteral page <lua data reference ...>
-.....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/8 A
 .....\discretionary (penalty 10000)
 ......< \TU/tg-pagella/m/n/8 f
