@@ -23,7 +23,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %% IDENTIFICATION
-\def\mdpidate{2026-11-28}
+\def\mdpidate{2026-12-04}
 \def\mdpiversion{v6.5f}
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{Definitions/mdpi}[\mdpidate\ \mdpiversion\ MDPI paper class for pdflatex]
@@ -34,7 +34,8 @@
 \RequirePackage[utf8]{inputenc}
 \RequirePackage{calc}
 \RequirePackage{indentfirst}
-\RequirePackage[nocheck]{fancyhdr}
+\RequirePackage{fancyhdr}
+\csname fancy@checkfalse\endcsname % fancyhdr 4+ nocheck; no-op on 3.x (TL2020)
 \RequirePackage{graphicx}
 \RequirePackage{lastpage}
 \RequirePackage{ifthen}
@@ -2079,6 +2080,27 @@
 \captionsetup[boxenv]{position=top, 		labelfont={bf, small, stretch=1.17}, labelsep=period, textfont={small, stretch=1.17}, aboveskip=6pt, singlelinecheck=off, justification=justified}
 
 \captionsetup[graph]{position=bottom, 	labelfont={bf, small, stretch=1.17}, labelsep=period, textfont={small, stretch=1.17}, aboveskip=6pt, belowskip=-6pt, singlelinecheck=off, justification=justified}
+}
+
+\newcommand{\mdpi@table@afterskip}{%
+  \ifvmode
+    \@nobreakfalse
+    \ifdim\lastskip>\z@
+      \@tempskipb\lastskip
+      \unskip
+      \kern-6pt
+      \vskip\@tempskipb
+    \else
+      \kern-6pt
+    \fi
+  \fi
+}
+\ifdef{\AddToHook}{%
+  \AddToHook{env/table/after}{\mdpi@table@afterskip}%
+  \AddToHook{env/table*/after}{\mdpi@table@afterskip}%
+}{%
+  \AfterEndEnvironment{table}{\mdpi@table@afterskip}%
+  \AfterEndEnvironment{table*}{\mdpi@table@afterskip}%
 }
 
 %% Preprints/Supfile: \centering only in \@floatboxreset; restore justify after [H].
