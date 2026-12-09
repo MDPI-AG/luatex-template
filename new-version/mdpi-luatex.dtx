@@ -25,8 +25,8 @@
 %%      v6.0 layout change December 2025
 %%      v7.0: switch to lualatex
 %
-\def\mdpidate{2026-11-23}
-\def\mdpiversion{v7.1x}
+\def\mdpidate{2026-12-09}
+\def\mdpiversion{v7.1y}
 %<*driver>
 \DocumentMetadata{tagging=on}
 \documentclass{l3in2edoc}
@@ -1484,6 +1484,12 @@ end
  }
 \ExplSyntaxOff
 %    \end{macrocode}
+% \begin{macro}{\MDPIprintendnotes}
+% A copy of the \cs{printendnotes} command, see issue \#260.
+%    \begin{macrocode}
+\NewDocumentCopy \MDPIprintendnotes\printendnotes
+%    \end{macrocode}
+% \end{macro}
 %
 % \subsection{Footnotes}
 % Only journal Laws uses \cs{footnote}.
