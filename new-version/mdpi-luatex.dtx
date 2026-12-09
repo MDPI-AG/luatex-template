@@ -656,15 +656,21 @@
 % \begin{macro}{\isPreprints}
 %    \begin{macrocode}
 \ExplSyntaxOn
-\newcommand{\isPreprints}
+\prg_new_conditional:Npnn \mdpi_is_Preprints: {TF,T,F}
  {
-  \str_case:onTF {\@journal}
-   {
-    {preprints}{}
-    {preprintschicago}{}
-    {preprintsapa}{}
-   }
+   \str_case:onTF {\@journal}
+    {
+     {preprints}{}
+     {preprintschicago}{}
+     {preprintsapa}{}
+    }
+    {\prg_return_true:}
+    {\prg_return_false:}
  }
+\cs_new_eq:NN \mdpi@isPreprintsTF \mdpi_is_Preprints:TF
+\cs_new_eq:NN \mdpi@isPreprintsT  \mdpi_is_Preprints:T
+\cs_new_eq:NN \mdpi@isPreprintsF  \mdpi_is_Preprints:F 
+\cs_new_eq:NN \isPreprints \mdpi_is_Preprints:TF
 %    \end{macrocode}
 % \end{macro}
 %
@@ -787,6 +793,81 @@
 %    \end{macrocode}
 %
 % \subsection{Temporary patches for taggings}
+% \subsubsection{luacode for singlelinecheck}
+% Currently the caption package is not supported and there is no good singlelinecheck.
+% This will perhaps change with the new caption implementation, but for now some
+% fallback is needed. As the class is luatex only we can use lua
+% 
+%    \begin{macrocode}
+\RequirePackage{luacode}
+
+\begin{luacode}
+local HLIST, VLIST, GLUE = node.id("hlist"), node.id("vlist"), node.id("glue")
+local PARFILLSKIP = 15   -- glue-subtype of \parfillskip
+
+-- allowed stuff in the line (e.g., \parskip-glue)
+local ok = {
+  [GLUE] = true,
+  [node.id("penalty")] = true,
+  [node.id("whatsit")] = true,
+  [node.id("mark")]    = true,
+}
+
+function mdpi_caption_center(b)
+  local box = tex.box[b]
+  if not box then return end
+
+  -- exactly one line?
+  local line
+  for n in node.traverse(box.head) do
+    if n.id == HLIST then
+      if line then return end          -- second line: do not center
+      line = n
+    elseif not ok[n.id] then
+      return
+    end
+  end
+  if not line then return end
+
+  -- only \parfillskip 
+  if line.glue_sign ~= 1 or line.glue_order ~= 2 then return end
+  local pfs, fils = nil, 0
+  for n in node.traverse_id(GLUE, line.head) do
+    if n.stretch_order == 2 and n.stretch ~= 0 then fils = fils + 1 end
+    if n.subtype == PARFILLSKIP then pfs = n end
+  end
+  if not pfs or pfs.stretch_order ~= 2 or fils ~= 1 then return end
+
+  -- move 1/2\parfillskip to the left
+  local rest = line.glue_set * pfs.stretch
+  local k = node.new("kern", 1)
+  k.kern = math.floor(rest / 2 + 0.5)
+  line.head = node.insert_before(line.head, line.head, k)
+  pfs.stretch = math.floor(pfs.stretch / 2)  -- rest of \parfillskip
+end
+\end{luacode}
+\newbox\mdpi@caption@box
+%    \end{macrocode}
+% \begin{macro}{\mdpi@caption@singlelinecheck@true,\mdpi@caption@singlelinecheck@false}
+%
+%  Arg \#1 is a width, Arg \#2 the content of the box. 
+% Note that the command does not use \cs{noindent} before the 
+% argument to avoid that tagging added in the argument
+% gets confused. The \cs{noindent}
+% should be added when using the command
+%    \begin{macrocode}
+\newcommand\mdpi@caption@singlelinecheck@true[2][\linewidth]{%
+  \setbox\mdpi@caption@box\vbox{{%
+    \hsize=#1\relax
+    \@parboxrestore
+    #2\par}}%
+    \directlua{mdpi_caption_center(\number\mdpi@caption@box)}%  
+  \par\box\mdpi@caption@box\par
+  }
+\newcommand\mdpi@caption@singlelinecheck@false[2][]{#2} 
+%    \end{macrocode}
+% \end{macro}
+%
 % \subsubsection{algorithmic support}
 % The algorithmic package redefines list labels and this is lost if \cs{DocumentMetadata}
 % is used, so we need to edit locally the item instance, issue \#191
@@ -972,7 +1053,7 @@
 % \subsubsection{Layout}
 % Preprints have larger margins.
 %    \begin{macrocode}
-\isPreprints
+\mdpi@isPreprintsTF
   {%
     \RequirePackage
       [%
@@ -1790,8 +1871,7 @@
 \newcommand\mdpi@pagestyle@plain@supfile
   {
    \fancypagestyle{plain}
-     {
-      \renewcommand\headrulewidth{0pt}
+     {      
       \fancyhf{}
       \fancyhead[R]
        {
@@ -1853,7 +1933,7 @@
 % Preprints have an empty first page and on the other pages 
 % only page numbers in the right header.
 %    \begin{macrocode}
-\isPreprints
+\mdpi@isPreprintsT
  {
    \fancypagestyle{plain}
     {
@@ -1877,7 +1957,6 @@
        }
     }
  } 
- {}
 %    \end{macrocode}
 % \subsubsection{Books}
 % Books have on all page the page number in the footer, in the middle.
@@ -2028,11 +2107,9 @@
 % In this case the left column is empty so we do not have to set it.
 %    \begin{macrocode}
 \newcommand\mdpi@maketitle@Supfile
- {
-   \hbox{}
-   \isPreprints
+ {   
+   \mdpi@isPreprintsT
      {\vspace{0.92cm}}
-     {}
    \begin{flushleft}[
      tagging-suppress-paras=true,
      tagging-recipe=standalone,
@@ -2063,7 +2140,7 @@
 %   For this we calculate the needed offset in \cs{mdpi@len@leftcol@height} and move it down:
 %   In preprints the column is empty and we should avoid to tag it.
 %    \begin{macrocode}
-   \isPreprints
+   \mdpi@isPreprintsTF
      {
        \tl_if_empty:NT \@leftcolumnsplit
         {\SuspendTagging{}\marginnote[\contentleftcolumn]{}[\mdpi@len@leftcol@height]\ResumeTagging{}}
@@ -2082,8 +2159,7 @@
      ]
      \vspace*{-1.75cm}
      {%0
-      \isPreprints
-        {}
+      \mdpi@isPreprintsF
         {
          \vspace{-2pt}%
          \AssignStructureRole{para/textblock}{title-logos}
@@ -2114,9 +2190,7 @@
       {
        \end{flushleft}
        \UseTaggingSocket{struct/end}
-       \isPreprints
-         {}
-         {\end{adjustwidth}}
+       \mdpi@isPreprintsF{\end{adjustwidth}}
        \vspace{-2.5pt}
       }
      {%3
@@ -2142,8 +2216,7 @@
       {
         \end{flushleft}
         \UseTaggingSocket{struct/end}
-        \isPreprints
-          {}
+        \mdpi@isPreprintsF
           {\end{adjustwidth}}
       }     
      \tl_if_empty:NF \@leftcolumnsplit
@@ -2230,8 +2303,7 @@
 
 \newcommand{\leftcolDates}
  {%
-   \isPreprints
-    {}
+   \mdpi@isPreprintsF
     {\UseName{mdpi@datesblock@\@journaldatesblock}}%
  }
 %    \end{macrocode}
@@ -2242,8 +2314,7 @@
 %    \begin{macrocode}
 \newcommand{\leftcolumnCorrstatement}
  {%
-   \isPreprints
-    {}
+   \mdpi@isPreprintsF
     {%
       \ifthenelse
         {\equal{\@CorrStatement}{yes}}
@@ -2259,7 +2330,7 @@
 %    \begin{macrocode}
 \newcommand{\leftcolumnCright}
   {%
-    \isPreprints{}{\mdpi@text@copyright}%
+    \mdpi@isPreprintsF{\mdpi@text@copyright}%
   }
 %    \end{macrocode}
 % \end{macro}
@@ -2272,8 +2343,7 @@
  \newcommand{\contentleftcolumn}
   {%
     \leftcolFont
-    \isPreprints
-      {}
+    \mdpi@isPreprintsF
       {%
         \mdpi@isSubmitTF
          {\rule{0pt}{0.6cm}\par}
@@ -2334,8 +2404,7 @@
 % Split option 1
 \newcommand{\OptionOneA}{%
     \leftcolFont
-    \isPreprints
-      {}
+    \mdpi@isPreprintsF
       {%
         \mdpi@isSubmitTF
          {\rule{0pt}{0.6cm}\par}
@@ -2354,8 +2423,7 @@
 % Split option 2	
 \newcommand{\OptionTwoA}{%
     \leftcolFont
-    \isPreprints
-      {}
+    \mdpi@isPreprintsF
       {%
         \mdpi@isSubmitTF
          {\rule{0pt}{0.6cm}\par}
@@ -2375,8 +2443,7 @@
 % Split option 3
 \newcommand{\OptionThreeA}{%
     \leftcolFont
-    \isPreprints
-      {}
+    \mdpi@isPreprintsF
       {%
         \mdpi@isSubmitTF
          {\rule{0pt}{0.6cm}\par}
@@ -2923,7 +2990,7 @@
 % 
 % The backmatter is in a \env{adjustwidth} environment, we define a wrapper for this,
 %    \begin{macrocode}
-\isPreprints
+\mdpi@isPreprintsTF
  {\NewDocumentEnvironment{journalbackmatter}{}{}{}}
  {
    \NewDocumentEnvironment{journalbackmatter}{}
@@ -3266,7 +3333,7 @@
 \mdpi@len@portrait@paperheight= \paperheight
 \mdpi@len@portrait@paperwidth = \paperwidth
 \newcommand{\startlandscape}{%
-\isPreprints
+\mdpi@isPreprintsTF
   {
    \clearpage
    \UseName{pdf_pagesize_gset:nn}
@@ -3326,6 +3393,11 @@
 % In-text spacing
 %    \begin{macrocode}
 \intextsep=6.0pt plus 1.0pt minus 1.0pt
+%    \end{macrocode}
+% In preprints and supfiles the contents is always centered:
+%    \begin{macrocode}
+\mdpi@isPreprintsT{\AddToHook{cmd/@floatboxreset/before}{\centering}}
+\mdpi@isSupfileT  {\AddToHook{cmd/@floatboxreset/before}{\centering}}
 %    \end{macrocode}
 % New floating environments:
 %    \begin{macrocode}
@@ -3395,7 +3467,14 @@
       \clist_set:Nn \l__mdpi_tempa_clist {#1,#1}
       \setlength\mdpi@len@caption@leftmargin {\clist_item:Nn\l__mdpi_tempa_clist{1}}
       \setlength\mdpi@len@caption@rightmargin{\clist_item:Nn\l__mdpi_tempa_clist{2}}
-    }        
+    },
+   singlelinecheck .choice:,
+   singlelinecheck / on .code:n = 
+    { \cs_set_eq:NN \mdpi@caption@make\mdpi@caption@singlelinecheck@true },
+   singlelinecheck /off .code:n =
+    { \cs_set_eq:NN \mdpi@caption@make\mdpi@caption@singlelinecheck@false },
+   singlelinecheck .default:n = on,
+   singlelinecheck .initial:n = off 
  } 
 \ExplSyntaxOff 
 \captionsetup
@@ -3425,15 +3504,12 @@
 %    \end{macrocode}
 % \end{macro}
 %
-% Why this??
+% In some cases singlelinecheck should be activated:
 %    \begin{macrocode}
-\isPreprints
- {
-  \captionsetup{singlelinecheck=on}
- }
- {
-  \captionsetup{singlelinecheck=off}
- }
+\mdpi@isPreprintsT
+ { \captionsetup{singlelinecheck=on} }
+\mdpi@isSupfileT 
+ { \captionsetup{singlelinecheck=on} }
 %    \end{macrocode}
 % A minimal, first adjustment of captions with tagging.
 % This should be replaced by templates once there are implemented in LaTeX.
@@ -3460,16 +3536,27 @@
      \rightskip\mdpi@len@caption@rightmargin
      \parfillskip=\z@ plus 1fil
      \UseTaggingSocket{caption/begin}{\@current@float@struct}%
-     \UseTaggingSocket{caption/label/begin}%
-     \textbf{#1. }%
-     \UseTaggingSocket{caption/label/end}%
-     \UseTaggingSocket{para/begin}%
-         #2
-     \par
-     \UseTaggingSocket{caption/end}%
+%    \end{macrocode}
+% This command handles the singlelinecheck. Note that the \cs{noindent} has
+% to be after the \texttt{caption/label/begin} socket.
+%    \begin{macrocode}
+     %
+     \mdpi@caption@make
+%    \end{macrocode}
+% TODO: check if width changes are needed, and if yes, if some indent is needed.
+%    \begin{macrocode}
+      %[\dimeval{\linewidth-\mdpi@len@caption@leftmargin-\mdpi@len@caption@rightmargin}]
+      {%
+        \UseTaggingSocket{caption/label/begin}%
+        \noindent\textbf{#1. }%
+        \UseTaggingSocket{caption/label/end}%
+        \UseTaggingSocket{para/begin}%
+            #2%
+        \par       
+      }%
+     \UseTaggingSocket{caption/end}% 
      \vskip\belowcaptionskip}
  }
-
 %% For table footnotes
 \newsavebox{\@justcentbox}
 \newcommand{\justifyorcenter}[1]{
