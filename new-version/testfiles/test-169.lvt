@@ -1,0 +1,21 @@
+%!TEX TS-program = LuaLaTeX
+\DocumentMetadata{}
+\makeatletter
+\let\@@@end\@@end %regressiontest is not good to bm ...
+\makeatother
+\input{regression-test}
+\documentclass{mdpi-luatex} 
+\begin{document}
+\START
+\showoutput
+{\makeatletter \let\@@end\@@@end\makeatother
+5$\boldsymbol{'}$--3{\boldmath$^{\prime}$}
+
+$\mathbf{'}$
+
+$\boldsymbol{'}$
+
+2$\pm$5
+}
+
+\end{document}
