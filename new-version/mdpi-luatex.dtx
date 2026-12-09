@@ -259,6 +259,11 @@
 \RequirePackage{lua-unicode-math}
 \RequirePackage{lum-pagella}
 %    \end{macrocode}
+% Until lua-unicode-math is update we force loading of
+% luamml also if tagging is not active for issue \#169
+%    \begin{macrocode}
+\IfPackageAtLeastF{lua-unicode-math}{2026-12-08}{\RequirePackage{luamml}}
+%    \end{macrocode}
 % We scale the bold font, see issue \#129
 %    \begin{macrocode}
 \DeclareFontFamily{TU}{tg-pagella-math}{}
