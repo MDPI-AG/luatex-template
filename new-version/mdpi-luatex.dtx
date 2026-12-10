@@ -245,6 +245,10 @@
    NFSSFamily = tg-pagella,
    FontFace   = {eb}{n} { Font = texgyrepagella-bold.otf, FakeBold=2 }
   ]
+%    \end{macrocode}
+% The mono font needs ligatures and proper quotes, see issue \#272
+%    \begin{macrocode}
+\setmonofont[Ligatures=TeX]{NewCMMono10-Regular.otf}  
 \RequirePackage{microtype} % provides also \textls[]{}
 %    \end{macrocode}
 %
