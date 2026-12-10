@@ -9,13 +9,9 @@ LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <10> not available
 LaTeX Font Info:    Font shape `TU/lmss/bx/it' in size <10> not available
 (Font)              Font shape `TU/lmss/bx/sl' tried instead on input line ....
 Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `lmtt' (encoding: TU).
+(microtype)             `NewCMMono10-Regular.otf' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line ....
-LaTeX Font Warning: Font shape `TU/lmtt/bx/it' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line ....
 LaTeX Font Info:    Font shape `TU/tg-pagella-math/b/n' will be
 (Font)              scaled to size 7.43994pt on input line ....
 LaTeX Font Info:    Font shape `TU/tg-pagella-math-sf/b/n' will be
@@ -121,7 +117,7 @@ Completed box being shipped out [1]
 ....\pdflinkstate 0
 ...\glue 24.0
 ...\glue(\lineskip) 0.0
-...\vbox(706.18271+0.0)x394.35481, glue set 428.91687fill, direction TLT
+...\vbox(706.18271+0.0)x394.35481, glue set 414.93686fill, direction TLT
 ....\vbox(0.0+0.0)x0.0, direction TLT
 .....\hbox(0.0+0.0)x0.0, direction TLT
 ......\hbox(0.0+0.0)x0.0, glue set - 14.22636fil, direction TLT
@@ -916,35 +912,106 @@ Completed box being shipped out [1]
 ......\TU/tg-pagella/m/n/5 6
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
-....\glue(\baselineskip) 7.7
-....\hbox(6.17+2.28)x394.35481, glue set 294.26526fil, direction TLT
+....\glue(\baselineskip) 6.93
+....\hbox(6.94+0.11)x394.35481, glue set 249.29526fil, direction TLT
 .....\localpar
 ......\localinterlinepenalty=0
 ......\localbrokenpenalty=0
 ......\localleftbox=null
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x21.33955, direction TLT
-.....\TU/lmtt/m/n/10 t
-.....\TU/lmtt/m/n/10 y
-.....\TU/lmtt/m/n/10 p
-.....\TU/lmtt/m/n/10 e
-.....\TU/lmtt/m/n/10 w
-.....\TU/lmtt/m/n/10 r
-.....\TU/lmtt/m/n/10 i
-.....\TU/lmtt/m/n/10 t
-.....\TU/lmtt/m/n/10 e
-.....\TU/lmtt/m/n/10 r
+.....\TU/lmss/m/n/10 v
+.....\TU/lmss/m/n/10 e
+.....\TU/lmss/m/n/10 r
+.....\discretionary (penalty 50)
+......< \TU/lmss/m/n/10 -
+.....\TU/lmss/m/n/10 b
+.....\TU/lmss/m/n/10 a
+.....\discretionary (penalty 50)
+......< \TU/lmss/m/n/10 -
+.....\TU/lmss/m/n/10 t
+.....\TU/lmss/m/n/10 i
+.....\TU/lmss/m/n/10 m
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\hbox(0.0+0.0)x0.0, direction TLT
+.....\kern0.0
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 ‘
+.....\kern0.0
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 ‘
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 t
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 e
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 s
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 t
+.....\kern0.0
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 ’
+.....\kern0.0
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 ’
+.....\penalty 10000
 .....\glue(\spaceskip) 5.25
-.....\TU/lmtt/m/n/10 f
-.....\TU/lmtt/m/n/10 o
-.....\TU/lmtt/m/n/10 n
-.....\TU/lmtt/m/n/10 t
+.....\penalty 10000
+.....\glue(\spaceskip) 5.25
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 a
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 a
+.....\kern0.0
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 -
+.....\kern0.0
+.....\discretionary (penalty 50)
+......< \TU/NewCMMono10-Regular.otf(0)/m/n/10 -
+......= \TU/NewCMMono10-Regular.otf(0)/m/n/10 -
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 b
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 b
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0
 .....\hbox(3.445+0.015)x10.50003, direction TLT
 ......\kern8.00003
 ......\TU/tg-pagella/m/n/5 7
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 7.06
+....\hbox(6.81+2.28)x394.35481, glue set 226.01526fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x21.33955, direction TLT
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 t
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 y
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 p
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 e
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 w
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 r
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 i
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 t
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 e
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 r
+.....\glue(\spaceskip) 5.25
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 f
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 o
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 n
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 t
+.....\glue(\spaceskip) 5.25
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 “
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 t
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 e
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 s
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 t
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 ”
+.....\glue(\spaceskip) 5.25
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 a
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 a
+.....\discretionary (penalty 50)
+......< \TU/NewCMMono10-Regular.otf(0)/m/n/10 –
+......= \TU/NewCMMono10-Regular.otf(0)/m/n/10 –
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 b
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 b
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+.....\hbox(3.445+0.1)x10.50003, direction TLT
+......\kern8.00003
+......\TU/tg-pagella/m/n/5 8
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
 ....\glue(\baselineskip) 5.43
@@ -955,61 +1022,62 @@ Completed box being shipped out [1]
 ......\localleftbox=null
 ......\localrightbox=null
 .....\hbox(0.0+0.0)x21.33955, direction TLT
-.....\TU/lmtt/m/n/10 1
-.....\TU/lmtt/m/n/10 2
-.....\TU/lmtt/m/n/10 3
-.....\TU/lmtt/m/n/10 4
-.....\TU/lmtt/m/n/10 5
-.....\TU/lmtt/m/n/10 7
-.....\TU/lmtt/m/n/10 8
-.....\TU/lmtt/m/n/10 9
-.....\penalty 10000
-.....\glue(\parfillskip) 0.0 plus 1.0fil
-.....\glue(\rightskip) 0.0
-.....\hbox(3.445+0.1)x10.50003, direction TLT
-......\kern8.00003
-......\TU/tg-pagella/m/n/5 8
-....\glue(\parskip) 0.0 plus 1.0
-....\glue(\parskip) 0.0
-....\glue(\baselineskip) 7.7
-....\hbox(6.17+0.06)x394.35481, glue set 257.01526fil, direction TLT
-.....\localpar
-......\localinterlinepenalty=0
-......\localbrokenpenalty=0
-......\localleftbox=null
-......\localrightbox=null
-.....\hbox(0.0+0.0)x21.33955, direction TLT
-.....\TU/lmtt/m/it/10 i
-.....\TU/lmtt/m/it/10 t
-.....\TU/lmtt/m/it/10 a
-.....\TU/lmtt/m/it/10 l
-.....\TU/lmtt/m/it/10 i
-.....\TU/lmtt/m/it/10 c
-.....\kern0.24 (italic)
-.....\glue(\spaceskip) 5.25
-.....\TU/lmtt/b/n/10 b
-.....\TU/lmtt/b/n/10 o
-.....\TU/lmtt/b/n/10 l
-.....\TU/lmtt/b/n/10 d
-.....\kern0.0 (italic)
-.....\glue(\spaceskip) 5.25
-.....\TU/lmtt/b/sl/10 b
-.....\TU/lmtt/b/sl/10 o
-.....\TU/lmtt/b/sl/10 l
-.....\TU/lmtt/b/sl/10 d
-.....\TU/lmtt/b/sl/10 i
-.....\TU/lmtt/b/sl/10 t
-.....\TU/lmtt/b/sl/10 a
-.....\TU/lmtt/b/sl/10 l
-.....\TU/lmtt/b/sl/10 i
-.....\TU/lmtt/b/sl/10 c
-.....\kern0.26 (italic)
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 1
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 2
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 3
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 4
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 5
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 7
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 8
+.....\TU/NewCMMono10-Regular.otf(0)/m/n/10 9
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0
 .....\hbox(3.445+0.1)x10.50003, direction TLT
 ......\kern8.00003
 ......\TU/tg-pagella/m/n/5 9
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 7.7
+....\hbox(6.17+0.06)x394.35481, glue set 257.51526fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x21.33955, direction TLT
+.....\TU/NewCMMono10-Regular.otf(0)/m/it/10 i
+.....\TU/NewCMMono10-Regular.otf(0)/m/it/10 t
+.....\TU/NewCMMono10-Regular.otf(0)/m/it/10 a
+.....\TU/NewCMMono10-Regular.otf(0)/m/it/10 l
+.....\TU/NewCMMono10-Regular.otf(0)/m/it/10 i
+.....\TU/NewCMMono10-Regular.otf(0)/m/it/10 c
+.....\kern0.0 (italic)
+.....\glue(\spaceskip) 5.25
+.....\TU/NewCMMono10-Regular.otf(0)/b/n/10 b
+.....\TU/NewCMMono10-Regular.otf(0)/b/n/10 o
+.....\TU/NewCMMono10-Regular.otf(0)/b/n/10 l
+.....\TU/NewCMMono10-Regular.otf(0)/b/n/10 d
+.....\kern0.0 (italic)
+.....\glue(\spaceskip) 5.25
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 b
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 o
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 l
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 d
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 i
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 t
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 a
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 l
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 i
+.....\TU/NewCMMono10-Regular.otf(0)/b/it/10 c
+.....\kern0.0 (italic)
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+.....\hbox(3.47+0.1)x13.00003, direction TLT
+......\kern8.00003
+......\TU/tg-pagella/m/n/5 1
+......\TU/tg-pagella/m/n/5 0
 ....\glue 0.0 plus 1.0fill
 ....\glue(\parskip) 0.0 plus 1.0
 ....\glue(\parskip) 0.0
@@ -1051,10 +1119,10 @@ Completed box being shipped out [1]
 .....\kern-0.26 (right margin)
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0
-.....\hbox(3.47+0.1)x13.00003, direction TLT
+.....\hbox(3.47+0.015)x13.00003, direction TLT
 ......\kern8.00003
 ......\TU/tg-pagella/m/n/5 1
-......\TU/tg-pagella/m/n/5 0
+......\TU/tg-pagella/m/n/5 1
 ....\glue 0.0 plus 1.0fil
 ....\glue 0.0
 ....\glue 0.0 plus 0.0001fil

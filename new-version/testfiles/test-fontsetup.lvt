@@ -18,7 +18,10 @@ Normalfont
 
 \textit{italic} \textbf{bold} \textit{\textbf{bolditalic}}
 
-\ttfamily typewriter font
+verbatim \verb+``test''  aa--bb+
+
+\ttfamily typewriter font  ``test''  aa--bb
+
 
 12345789 
 
