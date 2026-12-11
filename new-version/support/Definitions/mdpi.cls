@@ -20,11 +20,12 @@
 %%%%		v4.0 layout change December 2020
 %%%%           v5.0 layout change December 2024
 %%%%           v6.0 layout change December 2025
+%%%%           v7.0 layout change December 2026
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %% IDENTIFICATION
-\def\mdpidate{2026-12-04}
-\def\mdpiversion{v6.5f}
+\def\mdpidate{2026-12-22}
+\def\mdpiversion{v7.0a}
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{Definitions/mdpi}[\mdpidate\ \mdpiversion\ MDPI paper class for pdflatex]
 
@@ -233,7 +234,7 @@
 	\ifthenelse{\equal{\@arttype}{Supfile}}%
 }
 
-%% Short date block (proceedings-style journals); long = Received/Revised/Accepted/Published.
+%% Short date block (proceedings-style journals); long = Received/First Decision/Accepted/Published.
 \def\@journaldatesblock{long}
 \ifthenelse{\equal{\@journal}{proceedings}%
   \OR \equal{\@journal}{chemproc}%
@@ -685,7 +686,6 @@
 	\protected@xdef\cref@gcurrentlabel@temp{[#1][#2][\mdpi@cref@prefix]#4}%
 }
 
-% Ignore \hl error warning in the metadata
 \ifdef{\AddToHook}{
 \DeclareHookRule{begindocument}{hyperref}{before}{mdpi}
 	\AddToHook{begindocument/before}{
@@ -817,6 +817,9 @@
 \newcommand{\doinum}[1]{\gdef\@doinum{#1}}
 \providecommand\@pubvolume{0}
 \providecommand\@articlenumber{0}
+\def\@MSidnumber{0000000000}
+\newcount\mdpi@msidlen
+\newif\ifmdpi@msidbad
 
 % DOI number
 % Create command to add a leading zero if 1 digit
@@ -830,45 +833,72 @@
 
 % Create command to add a leading zero if less then 5 digits
 \newcommand\mdpi@minfourdigits[1]{%
-  \ifnum#1<10 %
-    000\number#1
+	\ifnum#1<10 %
+		000\number#1
+	\else
+		\ifnum#1<100 %
+			00\number#1
+		\else
+			\ifnum#1<1000 %
+				0\number#1
+			\else
+				\ifnum#1<10000 %
+					\number#1
+				\else
+					\ifnum#1<100000 %
+						\number#1
+					\else
+						error
+					\fi
+				\fi
+			\fi
+		\fi
+	\fi
+}
+
+\def\mdpi@msid@end{\mdpi@msid@end}
+\newcommand{\mdpi@set@msid}[1]{%
+  \mdpi@msidlen=\z@
+  \mdpi@msidbadfalse
+  \gdef\@MSidnumber{}%
+  \edef\mdpi@msidraw{#1}%
+  \expandafter\mdpi@msid@eat\mdpi@msidraw\mdpi@msid@end
+  \ifmdpi@msidbad
+    \ClassWarning{mdpi}{MSidnumber must contain only digits}%
+  \fi
+  \ifnum\mdpi@msidlen=\z@
+    \gdef\@MSidnumber{0000000000}%
   \else
-    \ifnum#1<100 %
-      00\number#1
-    \else
-      \ifnum#1<1000 %
-        0\number#1
-      \else
-        \ifnum#1<10000 %
-          \number#1
-        \else
-          \ifnum#1<100000 %
-            \number#1
-          \else
-            error
-          \fi
-        \fi
-      \fi
-    \fi
+    \loop
+    \ifnum\mdpi@msidlen<10
+      \xdef\@MSidnumber{0\@MSidnumber}%
+      \advance\mdpi@msidlen\@ne
+    \repeat
   \fi
 }
-
-\ifthenelse{\equal{\@journal}{molbank}
-	\OR \equal{\@journal}{chemproc}
-	\OR \equal{\@journal}{engproc}
-	\OR \equal{\@journal}{eesp}
-	\OR \equal{\@journal}{materproc}
-	\OR \equal{\@journal}{blsf}
-	\OR \equal{\@journal}{msf}
-	\OR \equal{\@journal}{psf}
-	\OR \equal{\@journal}{csmf}
-	}{
-	\doinum{10.3390/\@articlenumber}
-	}{
-	\doinum{10.3390/\@doiabbr\@pubvolume\mdpi@mintwodigits\@issuenum\mdpi@minfourdigits\@articlenumber}
+\def\mdpi@msid@eat#1{%
+  \ifx#1\mdpi@msid@end
+    \let\mdpi@msid@next\relax
+  \else
+    \mdpi@msid@put{#1}%
+    \let\mdpi@msid@next\mdpi@msid@eat
+  \fi
+  \mdpi@msid@next
 }
+\def\mdpi@msid@put#1{%
+  \@expandtwoargs\in@{#1}{0123456789}%
+  \ifin@
+    \xdef\@MSidnumber{\@MSidnumber#1}%
+    \advance\mdpi@msidlen\@ne
+  \else
+    \mdpi@msidbadtrue
+  \fi
+}
+\newcommand{\MSidnumber}[1]{\mdpi@set@msid{#1}}
 
-% For \@pubvolume, \@issuenum, and \@articlenumber: create command to cut leading zeros
+\doinum{10.3390/\@doiabbr\@MSidnumber}
+
+% For \@pubvolume and \@articlenumber: create command to cut leading zeros
 \newcommand\cutdigits[1]{%
 	\ifnum#1>0 %
 		\number#1 
@@ -922,7 +952,8 @@
 	\ifx\mdpi@affil@arg\@empty
 		#2\par
 	\else
-		\makebox[\dist][l]{\textsuperscript{#1}}\ignorespaces#2\par
+	\hangafter=1\hangindent=\dist
+	\makebox[\dist][l]{\textsuperscript{#1}}\ignorespaces#2\par
 	\fi
 }
 \newcommand{\corresfirstargument}{}
@@ -939,11 +970,13 @@
 \def\@datereceived{}
 \newcommand{\datereceived}[1]{\gdef\@datereceived{#1}} 
 \def\@daterevised{}
-\newcommand{\daterevised}[1]{\gdef\@daterevised{#1}} 
+\newcommand{\daterevised}[1]{\gdef\@daterevised{#1}}
+\def\@datedecision{}
+\newcommand{\datedecision}[1]{\gdef\@datedecision{#1}} 
 \def\@dateaccepted{}
 \newcommand{\dateaccepted}[1]{\gdef\@dateaccepted{#1}} 
 \def\@datepublished{}
-\newcommand{\datepublished}[1]{\gdef\@datepublished{#1}} 
+\newcommand{\datepublished}[1]{\gdef\@datepublished{#1}}
 \def\@datecorrected{}
 \newcommand{\datecorrected}[1]{\gdef\@datecorrected{#1}}
 \def\@dateretracted{}
@@ -964,8 +997,6 @@
 \long\def\featuredapplication#1{\long\gdef\@featuredapplication{#1}}
 \def\@keycontribution{}
 \newcommand{\keycontribution}[1]{\gdef\@keycontribution{#1}}
-\def\@issuenum{0}
-\newcommand{\issuenum}[1]{\gdef\@issuenum{\cutdigits{#1}}}
 \def\@firstnote{}
 \newcommand{\firstnote}[1]{\gdef\@firstnote{#1}}
 \def\@secondnote{}
@@ -1084,31 +1115,23 @@
 	}{%
 	\ifthenelse{\equal{\@arttype}{Supfile}}{
 		% page header and footer styles for supplementary files
-		\fancypagestyle{plain}{
-			\fancyhf{}
-			\fancyhead[R]{
-				\footnotesize %
-				S\thepage{} of S\pageref*{LastPage}%
-				\\\rule{\fulllength}{0.4pt}%
-				}%
-			\fancyhead[L]{
-				\footnotesize %
-				\ifthenelse{\equal{\@status}{submit}}{%
-					Version {\@ \today} submitted to {\em \journalname}%
-					}{%
-					{\em \journalname} %
-					{\bfseries \@pubyear}, %
-					{\em \@pubvolume}, %
-					\ifthenelse{\equal{\@continuouspages}{\@empty}}{%
-						\@articlenumber%
-						}{%
-						S\@firstpage\ifnumcomp{\getpagerefnumber{LastPage}}{=}{\@firstpage}{}{--S\pageref*{LastPage}}%
-						}%
-						. {\url{https://doi.org/\@doinum}}%
-					}%
-					\\\rule{\fulllength}{0.4pt}%
-				}%
-			}%
+		\fancypagestyle{plain}{%
+\fancyhf{}%
+\fancyhead[R]{%
+\footnotesize %
+S\thepage{} of S\pageref*{LastPage}%
+\\\rule{\fulllength}{0.4pt}%
+}%
+\fancyhead[L]{%
+\footnotesize %
+\ifthenelse{\equal{\@status}{submit}}{%
+Version {\@ \today} submitted to {\em \journalname}%
+}{%
+{\em \journalname} {\bfseries \@pubyear}. {\url{https://doi.org/\@doinum}}%
+}%
+\\\rule{\fulllength}{0.4pt}%
+}%
+}%
 		}{
 		\fancypagestyle{plain}{
 		\renewcommand{\footrulewidth}{0.4pt}
@@ -1128,8 +1151,8 @@
 			}
 			\fancyfoot[R]{
 			\fontsize{8}{8}\selectfont
-			{%
-			}{\url{https://doi.org/\@doinum}}}%
+			\url{https://doi.org/\@doinum}%
+			}%
 		}
 	}
 }
@@ -1265,7 +1288,7 @@
 	\baselineskip=12pt
 	\raggedright
 	\parindent=0pt
-	\parskip=2pt
+	\parskip=6pt
 	\hyphenpenalty=10000
 	\tolerance=1000
 }
@@ -1301,13 +1324,14 @@
 \newcommand\mdpi@datesblock@short{Published: \@datepublished}
 \newcommand\mdpi@datesblock@long
  {%
-  Received: \@datereceived\\
+         Received: \@datereceived\\
          \ifthenelse
-          {\equal{\@daterevised}{\@empty}}
+          {\equal{\@datedecision}{\@empty}}
           {}
-          {Revised: \@daterevised\\}%
+          {First Decision: \@datedecision\\}%
           Accepted: \@dateaccepted\\
           Published: \@datepublished
+          %
          \ifthenelse
           {\equal{\@datecorrected}{\@empty}}
           {}
@@ -1358,7 +1382,6 @@
      }
 }
 
-% Placing on the left column
 \newlength{\MyLen} % For length of the left column content
 \newsavebox{\MyBox} % A box is needed to measure the length (= height) of the left column content
 
@@ -1756,10 +1779,11 @@
 
 % List of contributions: \listofcontributions{text} or \listofcontributions[title]{text}.
 \NewDocumentCommand{\listofcontributions}{O{List of Contributions} +m}{%
-  \par\vspace{6pt}%
+  \par\vspace{12pt}%
   \begingroup
+  \noindent{\fontsize{12}{12}\selectfont\bfseries #1\par}%
   \fontsize{9}{11.2}\selectfont
-  \noindent\textbf{#1}\par#2%
+  #2%
   \unskip\par
   \endgroup
 }
@@ -1928,8 +1952,8 @@
 					includefoot]{geometry}
 	}{
 	\isSupfile{%
-	\RequirePackage[left=1.27cm,
-				right=1.27cm,
+	\RequirePackage[left=2.05cm,
+				right=2.05cm,
 				top=1.27cm,
 				bottom=1.08cm,
 				footskip=36pt,
@@ -2020,6 +2044,8 @@
 }
 
 %%%% Figures and tables
+
+
 \RequirePackage{newfloat}
 \DeclareFloatingEnvironment[]{listing}
 \DeclareFloatingEnvironment[name=Box]{boxenv}	
@@ -2047,6 +2073,15 @@
   \AfterEndPreamble{\mdpi@alias@lstlisting}%
 }
 
+\AtEndPreamble{%
+  \@ifpackageloaded{algorithm}
+   {\captionsetup[algorithm]{labelsep=period}}%
+   {}%
+  \@ifpackageloaded{algorithm2e}
+   {\SetAlgoCaptionSeparator{.}}%
+   {}%
+}
+
 \RequirePackage{caption}
 \ifthenelse{\equal{\@journal}{preprints} \OR \equal{\@journal}{preprintschicago} \OR \equal{\@journal}{preprintsapa} \OR \equal{\@arttype}{Supfile}}{%
 \captionsetup[figure]{position=bottom, 	labelfont={bf, small, stretch=1.17}, labelsep=period, textfont={small, stretch=1.17}, aboveskip=6pt, belowskip=-6pt, singlelinecheck=on, justification=justified}
@@ -2064,6 +2099,8 @@
 \captionsetup[boxenv]{position=top, 		labelfont={bf, small, stretch=1.17}, labelsep=period, textfont={small, stretch=1.17}, aboveskip=6pt, singlelinecheck=on, justification=justified}
 
 \captionsetup[graph]{position=bottom, 	labelfont={bf, small, stretch=1.17}, labelsep=period, textfont={small, stretch=1.17}, aboveskip=6pt, belowskip=-6pt, singlelinecheck=on, justification=justified}
+
+
 }{
 \captionsetup[figure]{position=bottom, 	labelfont={bf, small, stretch=1.17}, labelsep=period, textfont={small, stretch=1.17}, aboveskip=6pt, belowskip=-6pt, singlelinecheck=off, justification=justified}
 
@@ -2282,24 +2319,19 @@
 		      \vspace{2pt}Version {\@ \today} submitted to {\em \journalname}%
 			}{%
 			\ifthenelse{\equal{\@arttype}{Supfile}}{%
-			{\em \journalname} {\bfseries \@pubyear}, {\em \@pubvolume}, %
-			\ifthenelse{\equal{\@continuouspages}{\@empty}}{%
-				\@articlenumber. %
-				}{%
-				S\@firstpage\ifnumcomp{\getpagerefnumber{LastPage}}{=}{\@firstpage}{}{--S\pageref*{LastPage}}. %
-				}%
-				{\url{https://doi.org/\@doinum}}%
+			{\em \journalname} {\bfseries \@pubyear}. {\url{https://doi.org/\@doinum}}%
 			}{%
 			{\null\vspace{2pt}\em\journalname\ }{\bfseries\@pubyear}, {\em \@pubvolume}%
 			\ifthenelse{\equal{\@continuouspages}{\@empty}}{%
 				, \@articlenumber%
 				}{}%
 			}%
-			}\\%
+			\\%
 			\isPreprints{}{%
 			\rule{\fulllength}{0.4pt}%
 			}%
 		}%
+	}%
 	}
 	
 \rhead{%
