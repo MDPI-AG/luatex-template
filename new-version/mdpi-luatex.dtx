@@ -3473,7 +3473,7 @@ end
 %    \begin{macrocode}
 \RenewDocumentCommand\captionsetup{O{}m}
  {
-   \keys_set_known:nn {mdpi/captionsetup}{#2} 
+   \keys_set_known:nn {mdpi/captionsetup}{#2}
  }
 \keys_define:nn {mdpi/captionsetup}
  {
@@ -3534,11 +3534,17 @@ end
 %    \begin{macrocode}
 \abovecaptionskip=6pt
 \belowcaptionskip=6pt
+\newif\ifmdpi@caption@position@below
 \AtBeginDocument
  {
    \pretocmd\caption{\par}{}{}
    \long\def\@makecaption#1#2{%
      \par
+     \ifdim\prevdepth>-\p@ 
+       \mdpi@caption@position@belowtrue
+     \else 
+       \mdpi@caption@position@belowfalse
+     \fi 
      \UseHookWithArguments{cmd/@makecaption/before}{2}{#1}{#2}%
      \vskip\abovecaptionskip
      \renewcommand\baselinestretch{1}%
@@ -3570,7 +3576,10 @@ end
         \par       
       }%
      \UseTaggingSocket{caption/end}% 
-     \vskip\belowcaptionskip}
+     \ifmdpi@caption@position@below     
+     \else
+      \vskip\belowcaptionskip
+     \fi}   
  }
 %% For table footnotes
 \newsavebox{\@justcentbox}

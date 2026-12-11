@@ -1,0 +1,51 @@
+\ExplSyntaxOn
+\sys_if_engine_luatex:T{\DocumentMetadata{}}
+\ExplSyntaxOff
+\input{regression-test}
+\documentclass{Definitions/mdpi-luatex} 
+
+\usepackage{tikz}
+\newcommand\testdistance[1][12]
+  {\tikz[overlay]{\draw[->,red](0,0)--++(0,-#1pt)node[midway,right]{#1pt};}}
+\newcommand\testdistancebaselineskip[1][12]
+ {\tikz[overlay]{\draw[->,green](0,-0.3\baselineskip-#1pt)--++(10,0);%
+  \draw[->,green](0,-0.3\baselineskip)--++(10,0);%
+  \draw[->,red](0,-0.3\baselineskip)--++(0,-#1pt)node[midway,right]{#1pt};}}
+\begin{document}
+\noindent 
+\testdistancebaselineskip some text y
+\begin{table}[H]
+\caption[test]{This is a Table.}
+\testdistance\rule{10cm}{3cm}
+\end{table}
+\begin{figure}[H]
+\rule{10cm}{3cm}
+\caption[test]{\testdistancebaselineskip This is a figure.}
+\end{figure}
+
+\section{Formatting of Mathematical Components}
+
+\begin{figure}[H]
+\rule{10cm}{3cm}
+\caption[test]{\testdistancebaselineskip  This is a figure.}
+\end{figure}
+some text
+
+\newpage 
+\begin{figure}[H]
+\testdistance\rule{10cm}{3cm}
+\end{figure}
+\begin{figure}[H]
+\testdistance\rule{10cm}{3cm}
+\end{figure}
+
+
+\begin{figure}[H]
+\testdistance\rule{10cm}{3cm}
+\end{figure}
+\section[]{\testdistancebaselineskip Formatting of Mathematical Components}
+\begin{table}[H]
+\caption[test]{This is a Table.}
+\testdistance\rule{10cm}{3cm}
+\end{table}
+\end{document}
