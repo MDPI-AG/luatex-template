@@ -1,0 +1,14 @@
+\DocumentMetadata{}
+\input{regression-test}
+\documentclass[preprints]{Definitions/mdpi-luatex} 
+\begin{document}
+\START\showoutput
+
+\noindent a\hfill b
+
+\begin{adjustwidth}{-\extralength}{0cm}
+\noindent a\hfill b
+\end{adjustwidth}
+
+\noindent\rule{\fulllength}{1cm}
+\end{document}
