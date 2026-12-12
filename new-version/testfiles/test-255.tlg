@@ -135,7 +135,7 @@ Completed box being shipped out [1]
 ....\pdflinkstate 0
 ...\glue 24.0
 ...\glue(\lineskip) 0.0
-...\vbox(706.18271+0.0)x394.35481, glue set 205.51329fil, direction TLT
+...\vbox(706.18271+0.0)x394.35481, glue set 211.51265fil, direction TLT
 ....\vbox(0.0+0.0)x0.0, direction TLT
 .....\hbox(0.0+0.0)x0.0, direction TLT
 ......\hbox(0.0+0.0)x0.0, glue set - 14.22636fil, direction TLT
@@ -732,8 +732,8 @@ Completed box being shipped out [1]
 ....\glue 12.0
 ....\glue 0.0
 ....\glue 6.0 plus 1.0 minus 1.0
-....\vbox(347.31157+0.0)x394.35481, direction TLT
-.....\vbox(347.31157+0.0)x394.35481, direction TLT
+....\vbox(341.31157+0.0)x394.35481, direction TLT
+.....\vbox(341.31157+0.0)x394.35481, direction TLT
 ......\hbox(320.10257+0.0)x394.35481, direction TLT
 .......\localpar
 ........\localinterlinepenalty=0
@@ -797,7 +797,6 @@ Completed box being shipped out [1]
 .......\hbox(3.47+0.015)x10.50003, direction TLT
 ........\kern8.00003
 ........\TU/tg-pagella/m/n/5 1
-......\glue 6.0
 ......\write1{\newlabel{figaa}{{1}{\thepage }{Test}{figure.1}{}}}
 ......\write1{\newlabel{figaa@cref}{{[figure][1][]1}{[1][1][]\thepage }{}{}{}}}
 ......\glue 0.0

@@ -196,7 +196,7 @@ Completed box being shipped out [1]
 ....\pdflinkstate 0
 ...\glue 24.0
 ...\glue(\lineskip) 0.0
-...\vbox(706.18271+0.0)x525.23764, glue set 421.86868fil, direction TLT
+...\vbox(706.18271+0.0)x525.23764, glue set 445.86612fil, direction TLT
 ....\vbox(0.0+0.0)x0.0, direction TLT
 .....\hbox(0.0+0.0)x0.0, direction TLT
 ......\hbox(0.0+0.0)x0.0, glue set - 11.0fil, direction TLT
@@ -329,8 +329,8 @@ Completed box being shipped out [1]
 ......\TU/tg-pagella/m/n/5 1
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue(\lineskip) 1.0
-....\vbox(34.469+0.0)x525.23764, direction TLT
-.....\vbox(34.469+0.0)x525.23764, direction TLT
+....\vbox(28.469+0.0)x525.23764, direction TLT
+.....\vbox(28.469+0.0)x525.23764, direction TLT
 ......\hbox(7.26+0.2)x525.23764, glue set 255.13382fil, direction TLT
 .......\glue(\leftskip) 0.0 plus 1.0fil
 .......\localpar
@@ -398,13 +398,12 @@ Completed box being shipped out [1]
 .........\pdfliteral page <lua data reference ...>
 .........\pdfliteral page <lua data reference ...>
 .........\TU/tg-pagella/m/n/5 3
-......\glue 6.0
 ......\glue 0.0
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue(\lineskip) 1.0
-....\vbox(42.374+0.0)x525.23764, direction TLT
-.....\vbox(42.374+0.0)x525.23764, direction TLT
+....\vbox(36.374+0.0)x525.23764, direction TLT
+.....\vbox(36.374+0.0)x525.23764, direction TLT
 ......\hbox(7.26+0.2)x525.23764, glue set 255.13382fil, direction TLT
 .......\glue(\leftskip) 0.0 plus 1.0fil
 .......\localpar
@@ -698,7 +697,6 @@ Completed box being shipped out [1]
 .........\pdfliteral page <lua data reference ...>
 .........\pdfliteral page <lua data reference ...>
 .........\TU/tg-pagella/m/n/5 6
-......\glue 6.0
 ......\glue 0.0
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue(\parskip) 0.0 plus 1.0
@@ -727,8 +725,8 @@ Completed box being shipped out [1]
 ......\TU/tg-pagella/m/n/5 7
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue(\lineskip) 1.0
-....\vbox(32.228+0.0)x525.23764, direction TLT
-.....\vbox(32.228+0.0)x525.23764, direction TLT
+....\vbox(26.228+0.0)x525.23764, direction TLT
+.....\vbox(26.228+0.0)x525.23764, direction TLT
 ......\hbox(7.26+0.2)x525.23764, glue set 255.13382fil, direction TLT
 .......\glue(\leftskip) 0.0 plus 1.0fil
 .......\localpar
@@ -793,7 +791,6 @@ Completed box being shipped out [1]
 .........\pdfliteral page <lua data reference ...>
 .........\pdfliteral page <lua data reference ...>
 .........\TU/tg-pagella/m/n/5 9
-......\glue 6.0
 ......\glue 0.0
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue(\parskip) 0.0 plus 1.0
@@ -823,8 +820,8 @@ Completed box being shipped out [1]
 ......\TU/tg-pagella/m/n/5 0
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue(\lineskip) 1.0
-....\vbox(32.228+0.0)x525.23764, direction TLT
-.....\vbox(32.228+0.0)x525.23764, direction TLT
+....\vbox(26.228+0.0)x525.23764, direction TLT
+.....\vbox(26.228+0.0)x525.23764, direction TLT
 ......\hbox(7.26+0.2)x525.23764, glue set 255.13382fil, direction TLT
 .......\glue(\leftskip) 0.0 plus 1.0fil
 .......\localpar
@@ -891,7 +888,6 @@ Completed box being shipped out [1]
 .........\pdfliteral page <lua data reference ...>
 .........\TU/tg-pagella/m/n/5 1
 .........\TU/tg-pagella/m/n/5 2
-......\glue 6.0
 ......\glue 0.0
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue 0.0 plus 1.0fil
@@ -1508,7 +1504,7 @@ Completed box being shipped out [2]
 ....\pdflinkstate 0
 ...\glue 24.0
 ...\glue(\lineskip) 0.0
-...\vbox(458.64374+0.0)x772.77661, glue set 264.09937fil, direction TLT
+...\vbox(458.64374+0.0)x772.77661, glue set 276.09808fil, direction TLT
 ....\vbox(0.0+0.0)x0.0, direction TLT
 .....\hbox(0.0+0.0)x0.0, direction TLT
 ......\hbox(0.0+0.0)x0.0, glue set - 11.0fil, direction TLT
@@ -1521,8 +1517,8 @@ Completed box being shipped out [2]
 ....\write-{}
 ....\write-{}
 ....\glue(\topskip) 0.0
-....\vbox(82.49059+0.0)x772.77661, direction TLT
-.....\vbox(82.49059+0.0)x772.77661, direction TLT
+....\vbox(76.49059+0.0)x772.77661, direction TLT
+.....\vbox(76.49059+0.0)x772.77661, direction TLT
 ......\hbox(7.28+2.83)x772.77661, glue set 7.0934fil, direction TLT
 .......\glue(\leftskip) 0.0 plus 1.0fil
 .......\localpar
@@ -2820,13 +2816,12 @@ Completed box being shipped out [2]
 .........\pdfliteral page <lua data reference ...>
 .........\TU/tg-pagella/m/n/5 1
 .........\TU/tg-pagella/m/n/5 8
-......\glue 6.0
 ......\glue 0.0
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue(\lineskip) 1.0
-....\vbox(93.02559+0.0)x772.77661, direction TLT
-.....\vbox(93.02559+0.0)x772.77661, direction TLT
+....\vbox(87.02559+0.0)x772.77661, direction TLT
+.....\vbox(87.02559+0.0)x772.77661, direction TLT
 ......\hbox(7.28+2.83)x772.77661, glue set 7.0934fil, direction TLT
 .......\glue(\leftskip) 0.0 plus 1.0fil
 .......\localpar
@@ -4438,7 +4433,6 @@ Completed box being shipped out [2]
 .........\pdfliteral page <lua data reference ...>
 .........\TU/tg-pagella/m/n/5 2
 .........\TU/tg-pagella/m/n/5 5
-......\glue 6.0
 ......\glue 0.0
 ....\glue 6.0 plus 1.0 minus 1.0
 ....\glue 0.0 plus 1.0fil
