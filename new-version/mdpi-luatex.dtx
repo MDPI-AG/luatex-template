@@ -25,8 +25,8 @@
 %%      v6.0 layout change December 2025
 %%      v7.0: switch to lualatex
 %
-\def\mdpidate{2026-12-11}
-\def\mdpiversion{v7.1z}
+\def\mdpidate{2026-12-15}
+\def\mdpiversion{v7.2a}
 %<*driver>
 \DocumentMetadata{tagging=on}
 \documentclass{l3in2edoc}
@@ -802,6 +802,21 @@
 %    \end{macrocode}
 %
 % \subsection{Temporary patches for taggings}
+% \subsubsection{multirow support}
+%    \begin{macrocode}
+\pretocmd\@xmultirow{%
+   \ifnum#2>1 \tagpdfsetup{table/multirow={#2}}\fi
+  \AssignTaggingSocketPlug{parbox/before}{noop}%
+  \AssignTaggingSocketPlug{parbox/after}{noop}%
+  \UseTaggingSocket{para/off}}{}{\fail}
+\patchcmd\@xmultirow
+  {\hbox{\strut#6\strut}}
+  {\UseName{tag_mc_end_push:}\tagmcbegin{}%
+   \hbox{\strut#6\strut}%
+   \tagmcend\UseName{tag_mc_begin_pop:n{}}%
+  }
+  {}{\fail}
+%    \end{macrocode}
 % \subsubsection{luacode for singlelinecheck}
 % Currently the caption package is not supported and there is no good singlelinecheck.
 % This will perhaps change with the new caption implementation, but for now some

@@ -1,0 +1,38 @@
+\DocumentMetadata{tagging=on}
+\input{regression-test}
+\documentclass{Definitions/mdpi-luatex}
+\begin{document}
+\START
+\SHOWPDFTAGS
+\begin{tabular}{p{2cm}l}
+\multirow{2}{2cm}{\parbox{2cm}{xxxxx \emph{Monday}}}  & Morning  \\
+                               & Afternoon
+\end{tabular}
+%\end{document}
+\begin{tabular}{p{2cm}l}
+\multirow{2}{2cm}{xxxxx \emph{Monday}}  & Morning \\
+                               & Afternoon
+\end{tabular}
+
+\begin{tabular}{p{2cm}l}
+\multirow{2}{*}{xxxx \emph{Monday}}  & Morning  \\
+                               & Afternoon
+\end{tabular}
+
+\begin{tabular}{ll}
+\multirow{2}{*}{xxxx \emph{Monday}}  & Morning  \\
+                               & Afternoon
+\end{tabular}
+
+
+\begin{tabularx}{\textwidth}{l|X|}
+\multirow{2}{*}{xxxx \emph{Monday}}  & Morning  \\
+                               & Afternoon 
+\end{tabularx}
+
+\begin{tabularx}{\textwidth}{X|X|}
+\multirow{2}{*}{xxxx \emph{Monday}}  & Morning  \\
+                               & Afternoon
+\end{tabularx}
+
+\end{document}
