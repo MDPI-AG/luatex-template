@@ -31,7 +31,7 @@ jobs:
 
       - name: checks
         # run 
-        run: for i in */build.lua; do (cd `dirname $i` ; l3build check --first=test-263 -S;) ; done
+        run: for i in */build.lua; do (cd `dirname $i` ; l3build check --first=test-abbreviation-issue152 -S;) ; done
       - name: Archive failed test output
         if: ${{ always() }}
         uses: zauguin/l3build-failure-artifacts@v1
