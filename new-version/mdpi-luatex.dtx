@@ -364,7 +364,6 @@
 \ExplSyntaxOn
 \renewcommand\multirow[2][c]
   {
-    \int_compare:nNnT{#2}>{1}{\tag_if_active:T{\tagpdfsetup{table/multirow={#2}}}}
     \int_compare:nNnT{#2}<{0}{\tag_if_active:T{\ClassWarning{mdpi}{multirow~with~negative~argument~is~not~supported~with~tagging!}{}}}
     \@multirow[#1]{#2}
   }
@@ -805,7 +804,7 @@
 % \subsubsection{multirow support}
 %    \begin{macrocode}
 \pretocmd\@xmultirow{%
-   \ifnum#2>1 \tagpdfsetup{table/multirow={#2}}\fi
+  \UseName{tag_if_active:T}{\ifnum#2>1 \tagpdfsetup{table/multirow={#2}}\fi}%
   \AssignTaggingSocketPlug{parbox/before}{noop}%
   \AssignTaggingSocketPlug{parbox/after}{noop}%
   \UseTaggingSocket{para/off}}{}{\fail}
