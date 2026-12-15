@@ -24,7 +24,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %% IDENTIFICATION
-\def\mdpidate{2026-12-22}
+\def\mdpidate{2026-12-15}
 \def\mdpiversion{v7.0a}
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{Definitions/mdpi}[\mdpidate\ \mdpiversion\ MDPI paper class for pdflatex]
@@ -36,7 +36,7 @@
 \RequirePackage{calc}
 \RequirePackage{indentfirst}
 \RequirePackage{fancyhdr}
-\csname fancy@checkfalse\endcsname % fancyhdr 4+ nocheck; no-op on 3.x (TL2020)
+\csname fancy@checkfalse\endcsname
 \RequirePackage{graphicx}
 \RequirePackage{lastpage}
 \RequirePackage{ifthen}
@@ -53,7 +53,6 @@
 \RequirePackage{tabto} % To use tab for alignment on first page
 \RequirePackage{xcolor, colortbl} % To provide color for soul (for english editing), for adding cell color of table
 \RequirePackage{soul} % To highlight text
-\IfFileExists{soulutf8.sty}{\RequirePackage{soulutf8}}{} % TL2020 inputenc: \hl + U+2019 at \begin{document}
 \newcommand{\highlighting}[1]{\colorbox{yellow}{#1}}
 \newcommand{\highlighted}[2][yellow]{\mathchoice%
   {\colorbox{#1}{$\displaystyle#2$}}%
