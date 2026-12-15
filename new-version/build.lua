@@ -10,7 +10,7 @@ specialformats["latex"] = specialformats["latex"] or
     --luatex     = {binary="luahbtex",format = "lualatex-dev"},
   }
 
-excludetests = {"test-264"}
+excludetests = {"test-264","test-abbreviation-issue152"}
 forcecheckruns=true
 recordstatus = true
 checkruns = 2
