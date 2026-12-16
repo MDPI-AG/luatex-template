@@ -1245,6 +1245,7 @@ Completed box being shipped out [2]
 .....\glue(\spaceskip) 0.0 plus 2.25 minus 1.5
 .....\TU/tg-pagella/b/n/18  
 .....\glue -4.5
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/18 T
 .....\kern-1.62 (font)
 .....\TU/tg-pagella/b/n/18 e
@@ -1553,6 +1554,7 @@ Completed box being shipped out [2]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\TU/tg-pagella/m/it/10 T
 .....\kern-1.0 (font)
 .....\TU/tg-pagella/m/it/10 e
@@ -1869,6 +1871,7 @@ Completed box being shipped out [2]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/n/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\TU/tg-pagella/m/n/10 T
 .....\kern-0.95 (font)
 .....\TU/tg-pagella/m/n/10 e
@@ -2934,6 +2937,7 @@ Completed box being shipped out [3]
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 A
@@ -2946,6 +2950,7 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/12 a
 .....\TU/tg-pagella/b/n/12 p
 .....\discretionary (penalty 50)
@@ -3020,6 +3025,7 @@ Completed box being shipped out [3]
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 B
@@ -3027,6 +3033,9 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
+.....\TU/tg-pagella/b/n/12  
+.....\glue -3.0
+.....\latelua0{}
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0 plus 1.0fil
@@ -3327,6 +3336,7 @@ Completed box being shipped out [3]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10 B
@@ -3336,6 +3346,9 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.....\TU/tg-pagella/m/it/10  
+.....\glue -2.5
+.....\latelua0{}
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0 plus 1.0fil
@@ -3633,6 +3646,7 @@ Completed box being shipped out [3]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/n/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 B
@@ -3644,6 +3658,9 @@ Completed box being shipped out [3]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.....\TU/tg-pagella/m/n/10  
+.....\glue -2.5
+.....\latelua0{}
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0 plus 1.0fil
@@ -4920,7 +4937,7 @@ TEST 1: Show PDF Tags
        >
       <?MarkedContent page="3" ?>B
      </heading-number>
-     <?MarkedContent page="3" ?> 
+     <?MarkedContent page="3" ?>  
     </section-heading>
     <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
        id="ID.082"
@@ -4953,7 +4970,7 @@ TEST 1: Show PDF Tags
         >
        <?MarkedContent page="3" ?>B.1
       </heading-number>
-      <?MarkedContent page="3" ?> 
+      <?MarkedContent page="3" ?>  
      </subsection-heading>
      <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
         id="ID.087"
@@ -4986,7 +5003,7 @@ TEST 1: Show PDF Tags
          >
         <?MarkedContent page="3" ?>B.1.1
        </heading-number>
-       <?MarkedContent page="3" ?> 
+       <?MarkedContent page="3" ?>  
       </subsubsection-heading>
       <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
          id="ID.092"
@@ -5369,6 +5386,7 @@ Completed box being shipped out [4]
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 C
@@ -5380,6 +5398,7 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/12 a
 .....\TU/tg-pagella/b/n/12 p
 .....\discretionary (penalty 50)
@@ -5449,6 +5468,7 @@ Completed box being shipped out [4]
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 D
@@ -5460,6 +5480,7 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/12 T
 .....\kern-1.08 (font)
 .....\TU/tg-pagella/b/n/12 e
@@ -5776,6 +5797,7 @@ Completed box being shipped out [4]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10 D
@@ -5789,6 +5811,7 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\TU/tg-pagella/m/it/10 T
 .....\kern-1.0 (font)
 .....\TU/tg-pagella/m/it/10 e
@@ -6108,6 +6131,7 @@ Completed box being shipped out [4]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/n/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 D
@@ -6123,6 +6147,7 @@ Completed box being shipped out [4]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\TU/tg-pagella/m/n/10 T
 .....\kern-0.95 (font)
 .....\TU/tg-pagella/m/n/10 e

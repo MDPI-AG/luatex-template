@@ -429,6 +429,7 @@ Completed box being shipped out [1]
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/12 A
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.49849 minus 1.00099

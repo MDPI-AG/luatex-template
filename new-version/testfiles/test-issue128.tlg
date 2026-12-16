@@ -794,7 +794,7 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/b/n/12 1
 .....\TU/tg-pagella/b/n/12 .
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
-.....\glue 0.0
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/12 a
 .....\TU/tg-pagella/b/n/12 b
 .....\TU/tg-pagella/b/n/12 c
@@ -2312,9 +2312,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/b/n/12 x
 .....\penalty 10000
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
-.....\glue 0.0
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/12 A
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
+.....\latelua0{}
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0 plus 1.0fil
@@ -2361,11 +2362,12 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/it/10 x
 .....\penalty 10000
 .....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
-.....\glue 0.0
+.....\latelua0{}
 .....\TU/tg-pagella/m/it/10 A
 .....\TU/tg-pagella/m/it/10 .
 .....\TU/tg-pagella/m/it/10 1
 .....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\latelua0{}
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0 plus 1.0fil
@@ -2490,9 +2492,10 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/b/n/12 x
 .....\penalty 10000
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
-.....\glue 0.0
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/12 B
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
+.....\latelua0{}
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0 plus 1.0fil
@@ -2542,11 +2545,12 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/m/it/10 x
 .....\penalty 10000
 .....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
-.....\glue 0.0
+.....\latelua0{}
 .....\TU/tg-pagella/m/it/10 B
 .....\TU/tg-pagella/m/it/10 .
 .....\TU/tg-pagella/m/it/10 1
 .....\glue(\spaceskip) 2.5 plus 1.25 minus 0.83333
+.....\latelua0{}
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0 plus 1.0fil

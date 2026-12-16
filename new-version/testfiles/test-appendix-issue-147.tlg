@@ -1545,6 +1545,7 @@ Completed box being shipped out [1]
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/12 I
 .....\TU/tg-pagella/b/n/12 n
 .....\discretionary (penalty 50)
@@ -1607,6 +1608,7 @@ Completed box being shipped out [1]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\TU/tg-pagella/m/it/10 b
 .....\TU/tg-pagella/m/it/10 l
 .....\TU/tg-pagella/m/it/10 u
@@ -1668,6 +1670,7 @@ Completed box being shipped out [1]
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 A
@@ -1675,6 +1678,9 @@ Completed box being shipped out [1]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
+.....\TU/tg-pagella/b/n/12  
+.....\glue -3.0
+.....\latelua0{}
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0 plus 1.0fil
@@ -1727,6 +1733,7 @@ Completed box being shipped out [1]
 .....\glue(\spaceskip) 0.0 plus 1.5 minus 1.0
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12 B
@@ -1738,6 +1745,7 @@ Completed box being shipped out [1]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/b/n/12  
 .....\glue -3.0
+.....\latelua0{}
 .....\TU/tg-pagella/b/n/12 S
 .....\TU/tg-pagella/b/n/12 o
 .....\TU/tg-pagella/b/n/12 m
@@ -1828,6 +1836,7 @@ Completed box being shipped out [1]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10 B
@@ -1841,6 +1850,7 @@ Completed box being shipped out [1]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\TU/tg-pagella/m/it/10 S
 .....\TU/tg-pagella/m/it/10 o
 .....\TU/tg-pagella/m/it/10 m
@@ -1936,6 +1946,7 @@ Completed box being shipped out [1]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/it/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10 B
@@ -1945,6 +1956,9 @@ Completed box being shipped out [1]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/it/10  
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
+.....\TU/tg-pagella/m/it/10  
+.....\glue -2.5
+.....\latelua0{}
 .....\penalty 10000
 .....\glue(\parfillskip) 0.0 plus 1.0fil
 .....\glue(\rightskip) 0.0 plus 1.0fil
@@ -1997,6 +2011,7 @@ Completed box being shipped out [1]
 .....\glue(\spaceskip) 0.0 plus 1.25 minus 0.83333
 .....\TU/tg-pagella/m/n/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\pdfliteral page <lua data reference ...>
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10 B
@@ -2012,6 +2027,7 @@ Completed box being shipped out [1]
 .....\pdfliteral page <lua data reference ...>
 .....\TU/tg-pagella/m/n/10  
 .....\glue -2.5
+.....\latelua0{}
 .....\TU/tg-pagella/m/n/10 S
 .....\TU/tg-pagella/m/n/10 o
 .....\TU/tg-pagella/m/n/10 m
