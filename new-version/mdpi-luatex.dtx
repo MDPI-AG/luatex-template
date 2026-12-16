@@ -356,19 +356,6 @@
 %    \begin{macrocode}
 \RequirePackage{multirow}
 %    \end{macrocode}
-% This adds tagging support for the case that the argument is positive. Negative arguments
-% do not work and will issue a warning. We first check if something has already changed the
-% command and issue a warning in this case.
-%    \begin{macrocode}
-\CheckCommand\multirow[2][c]{\@multirow[#1]{#2}}
-\ExplSyntaxOn
-\renewcommand\multirow[2][c]
-  {
-    \int_compare:nNnT{#2}<{0}{\tag_if_active:T{\ClassWarning{mdpi}{multirow~with~negative~argument~is~not~supported~with~tagging!}{}}}
-    \@multirow[#1]{#2}
-  }
-\ExplSyntaxOff
-%    \end{macrocode}
 %
 % \subsubsection{Math environments}
 %    \begin{macrocode}
@@ -802,6 +789,78 @@
 %
 % \subsection{Temporary patches for taggings}
 % \subsubsection{multirow support}
+% This adds tagging support for the case that the argument is positive. Negative arguments
+% do not work and will issue a warning. 
+% We first check if something has already changed the
+% command and issue a warning in this case.
+%    \begin{macrocode}
+\CheckCommand\multirow[2][c]{\@multirow[#1]{#2}}
+%    \end{macrocode}
+% If the first argument is positive, we can tag directly. But negative numbers require
+% that the cell with the RowSpan has been created earlier so that we can move the
+% structure into it. 
+% For this we must be able to store structure numbers.
+% We do not have yet a table identifier, so the following can fail 
+% if nested tables are involved! 
+%    \begin{macrocode}
+\ExplSyntaxOn
+\prop_new_linked:N\g__mdpi_multirow_struct_prop
+\tl_new:N  \l__mdpi_tmpa_tl
+\int_new:N \l__mdpi_row_int
+\int_new:N \l__mdpi_col_int
+\int_new:N \g__mdpi_table_id_int
+\tl_new:N  \l__mdpi_table_id_tl
+
+\cs_new_protected:Npn\__mdpi_multirow_store_struct:nn #1#2
+  {
+    \prop_gput:Nee\g__mdpi_multirow_struct_prop
+     {       
+      \l__mdpi_table_id_tl-#1-#2
+     }
+     {\tag_get:n{struct_num}}
+  }     
+\AddToHook{tbl/init} 
+ {
+  \int_gincr:N \g__mdpi_table_id_int
+  \tl_set:Ne \l__mdpi_table_id_tl {\int_use:N \g__mdpi_table_id_int}
+ } 
+\AddToHookWithArguments
+ {tbl/cell/begin}
+ { 
+   \int_set:Nn\l__mdpi_row_int{#1}
+   \int_set:Nn\l__mdpi_col_int{#2}    
+ }
+
+\RenewDocumentCommand\multirow{ O{c} m O{0}m  O{0pt} m} 
+  {
+    \int_compare:nNnTF{#2}<{0}
+     {
+      \prop_get:NeNTF\g__mdpi_multirow_struct_prop
+       {\l__mdpi_table_id_tl-\int_eval:n{#2+1+\l__mdpi_row_int}-\int_use:N\l__mdpi_col_int}
+       \l__mdpi_tmpa_tl
+       {
+        \tagstructbegin{tag=NonStruct,parent=\l__mdpi_tmpa_tl}
+        \tagmcbegin{}
+        \@multirow[#1]{#2}[#3]{#4}[#5]{#6}
+        \tagmcend
+        \tagstructend
+       }
+       {
+         \ClassWarning{mdpi}
+          {multirow~with~negative~argument~has~no~target-cell~container!}
+          {}
+         \@multirow[#1]{#2}[#3]{#4}[#5]{#6}
+       }
+     }
+     {
+      \__mdpi_multirow_store_struct:nn
+        {\int_use:N\l__mdpi_row_int}
+        {\int_use:N\l__mdpi_col_int}
+      \@multirow[#1]{#2}[#3]{#4}[#5]{#6}
+     } 
+  }
+\ExplSyntaxOff
+%    \end{macrocode}
 %    \begin{macrocode}
 \pretocmd\@xmultirow{%
   \UseName{tag_if_active:T}{\ifnum#2>1 \tagpdfsetup{table/multirow={#2}}\fi}%
