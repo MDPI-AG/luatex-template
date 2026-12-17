@@ -776,7 +776,7 @@ Completed box being shipped out [1]
 .....\TU/tg-pagella/b/n/12 1
 .....\TU/tg-pagella/b/n/12 .
 .....\glue(\spaceskip) 3.0 plus 1.5 minus 1.0
-.....\glue 0.0
+.....\latelua0{}
 .....\glue(\spaceskip) 4.0 plus 4.5 minus 0.33333
 .....\TU/tg-pagella/b/n/12 T
 .....\kern-1.08 (font)
