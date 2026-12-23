@@ -590,12 +590,6 @@
 %    \begin{macrocode}
 \ExplSyntaxOn
 %    \end{macrocode}
-% Some journals have a longer DOI
-%    \begin{macrocode}
-\newcommand\@journaldoinum{long}
-\clist_map_inline:nn{molbank,chemproc,engproc,eesp,materproc,blsf,msf,psf,csmf}
- {\tl_if_eq:NnT\@journal{#1}{\def\@journaldoinum{short}}}
-%    \end{macrocode}
 % Some journals have a different licence
 %    \begin{macrocode}
 \newcommand\@journallicence{ccby}
@@ -1726,11 +1720,6 @@ end
 \newcommand{\AuthorNames}[1]{\gdef\@AuthorNames{#1}}
 \newcommand{\firstpage}[1]{\gdef\@firstpage{#1}}
 \newcommand{\doinum}[1]{\gdef\@doinum{#1}}
-\newcommand\mdpi@doinum@short{10.3390/\@articlenumber}
-\newcommand\mdpi@doinum@long
-  {10.3390/\@doiabbr\@pubvolume\mdpi@mintwodigits%
-   \@issuenum\mdpi@minfourdigits\@articlenumber}
-\gdef\@doinum{\UseName{mdpi@doinum@\@journaldoinum}}
 \def\@pubvolume{0}
 \newcommand{\pubvolume}[1]{\gdef\@pubvolume{\inteval{#1}}}
 \def\@pubyear{0000}
@@ -1876,7 +1865,6 @@ end
    } 
  }
 %    \end{macrocode}
-% TODO: check the doi setting!
 %    \begin{macrocode}
 \doinum{10.3390/\@doiabbr\@MSidnumber}
 \ExplSyntaxOff
