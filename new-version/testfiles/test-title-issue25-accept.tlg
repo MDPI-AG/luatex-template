@@ -150,7 +150,7 @@ Completed box being shipped out [1]
 ..........\glue 0.0
 ..........\pdfliteral page <lua data reference ...>
 ..........\pdfliteral page <lua data reference ...>
-..........\pdfstartlink(*+*)x* attr{/Subtype /Link /Border [0 0 0] /H /I /C [0.724708 0.4 0.717646] /A <</Type /Action /S /URI /URI (https://crossmark.crossref.org/dialog?doi=10.3390/acoustics0000000\046domain=pdf\046date_stamp=....-..-..) >>  /LTEX_position /isolated/StructParent 1} action user{}
+..........\pdfstartlink(*+*)x* attr{/Subtype /Link /Border [0 0 0] /H /I /C [0.724708 0.4 0.717646] /A <</Type /Action /S /URI /URI (https://crossmark.crossref.org/dialog?doi=10.3390/acoustics0000000000\046domain=pdf\046date_stamp=....-..-..) >>  /LTEX_position /isolated/StructParent 1} action user{}
 ..........\hbox(17.07182+0.0)x88.53558, direction TLT
 ...........\hbox(17.07193+0.0)x88.53581, direction TLT
 ............\hbox(17.07193+0.0)x88.53581, direction TLT
@@ -1644,7 +1644,7 @@ Completed box being shipped out [1]
 ........\hbox(7.33946+3.14552)x0.0, glue set - 525.23767fil, direction TLT
 .........\glue 0.0 plus 1.0fil minus 1.0fil
 .........\vbox(7.33946+3.14552)x525.23764, direction TLT
-..........\hbox(7.33946+3.14552)x525.23764, glue set 378.10162fil, direction TLT
+..........\hbox(7.33946+3.14552)x525.23764, glue set 366.10162fil, direction TLT
 ...........\glue(\leftskip) 0.0 plus 1.0fil
 ...........\localpar
 ............\localinterlinepenalty=0
@@ -1652,7 +1652,7 @@ Completed box being shipped out [1]
 ............\localleftbox=null
 ............\localrightbox=null
 ...........\hbox(0.0+0.0)x0.0, direction TLT
-...........\pdfstartlink(*+*)x* attr{/Subtype /Link /Border [0 0 0] /H /I /C [0.724708 0.4 0.717646] /A <</Type /Action /S /URI /URI (https://doi.org/10.3390/acoustics0000000) >>  /LTEX_position /isolated/StructParent 7/Contents (artifact)} action user{}
+...........\pdfstartlink(*+*)x* attr{/Subtype /Link /Border [0 0 0] /H /I /C [0.724708 0.4 0.717646] /A <</Type /Action /S /URI /URI (https://doi.org/10.3390/acoustics0000000000) >>  /LTEX_position /isolated/StructParent 7/Contents (artifact)} action user{}
 ...........\mathon
 ...........\pdfliteral direct <lua data reference ...>
 ...........\TU/tg-pagella/m/n/8 h
@@ -1727,6 +1727,15 @@ Completed box being shipped out [1]
 ...........\penalty 700
 ...........\glue(\medmuskip) 0.0
 ...........\TU/tg-pagella/m/n/8 0
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
 ...........\TU/tg-pagella/m/n/8 0
 ...........\mathoff
 ...........\pdfendlink
