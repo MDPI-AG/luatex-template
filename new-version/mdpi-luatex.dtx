@@ -1859,7 +1859,29 @@ end
 %    \begin{macrocode}
 \newcommand{\journalname}{\@journalshort}
 %    \end{macrocode}
-%
+% \subsubsection{doi from manuscript id}
+% In 2027 the doi can be set by a manuscript id:
+% The command removes all non-digit input and pads with zeros to a length of 10 
+% chars (if the input is longer it is not trimmed, see the pdftex implementation).
+%    \begin{macrocode}
+\ExplSyntaxOn
+\newcommand\@MSidnumber{0000000000}
+\newcommand\MSidnumber[1]
+ {
+  \tl_set:Nn\@MSidnumber{#1}
+  \regex_replace_all:nnNTF{[^\d]}{}\@MSidnumber{}{}
+  \int_compare:nNnT{\tl_count:N\@MSidnumber}<{10}
+   {
+    \tl_set:Ne\@MSidnumber{\prg_replicate:nn{10-\tl_count:N\@MSidnumber}{0}\@MSidnumber}
+   } 
+ }
+%    \end{macrocode}
+% TODO: check the doi setting!
+%    \begin{macrocode}
+\doinum{10.3390/\@doiabbr\@MSidnumber}
+\ExplSyntaxOff
+%    \end{macrocode}
+
 % \subsubsection{Orcid}
 %    \begin{macrocode}
 \newcommand{\orcidicon}{\includegraphics[width=0.32cm,actualtext=ORCID]{Definitions/logo-orcid.pdf}}
