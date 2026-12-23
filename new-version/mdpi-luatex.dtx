@@ -2381,13 +2381,13 @@ end
 \newcommand\mdpi@datesblock@long
  {%
   Received:~\@datereceived\\
-  \tl_if_empty:nF{\@datedecision}
+  \tl_if_empty:NF{\@datedecision}
     {First~Decision:~\@datedecision\\}
   Accepted:~\@dateaccepted\\
   Published:~\@datepublished
-  \tl_if_empty:nF{\@datecorrected}
+  \tl_if_empty:NF{\@datecorrected}
     {\\Corrected:~\@datecorrected}
-  \tl_if_empty:nF{\@dateretracted}
+  \tl_if_empty:NF{\@dateretracted}
     {\\Retracted:~\@dateretracted}
  }
 \ExplSyntaxOff
