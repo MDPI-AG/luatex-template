@@ -1763,6 +1763,8 @@ end
 \newcommand{\datereceived}[1]{\gdef\@datereceived{#1}}
 \def\@daterevised{}
 \newcommand{\daterevised}[1]{\gdef\@daterevised{#1}}
+\def\@datedecision{}
+\newcommand{\datedecision}[1]{\gdef\@datedecision{#1}}
 \def\@dateaccepted{}
 \newcommand{\dateaccepted}[1]{\gdef\@dateaccepted{#1}}
 \def\@datepublished{}
@@ -2375,25 +2377,20 @@ end
 % \begin{macro}{\leftcolDates}
 %    \begin{macrocode}
 \newcommand\mdpi@datesblock@short{Published: \@datepublished}
+\ExplSyntaxOn
 \newcommand\mdpi@datesblock@long
  {%
-  Received: \@datereceived\\
-         \ifthenelse
-          {\equal{\@daterevised}{\@empty}}
-          {}
-          {Revised: \@daterevised\\}%
-         Accepted: \@dateaccepted\\
-         Published: \@datepublished
-         \ifthenelse
-          {\equal{\@datecorrected}{\@empty}}
-          {}
-          {\\ Corrected: \@datecorrected}%
-        \ifthenelse
-          {\equal{\@dateretracted}{\@empty}}
-          {}
-          {\\ Retracted: \@dateretracted}%
+  Received:~\@datereceived\\
+  \tl_if_empty:nF{\@datedecision}
+    {First~Decision:~\@datedecision\\}
+  Accepted:~\@dateaccepted\\
+  Published:~\@datepublished
+  \tl_if_empty:nF{\@datecorrected}
+    {\\Corrected:~\@datecorrected}
+  \tl_if_empty:nF{\@dateretracted}
+    {\\Retracted:~\@dateretracted}
  }
-
+\ExplSyntaxOff
 \newcommand{\leftcolDates}
  {%
    \mdpi@isPreprintsF
