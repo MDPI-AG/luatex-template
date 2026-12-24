@@ -4480,7 +4480,7 @@ Completed box being shipped out [2]
 ........\hbox(7.33946+3.14552)x0.0, glue set - 772.77661fil, direction TLT
 .........\glue 0.0 plus 1.0fil minus 1.0fil
 .........\vbox(7.33946+3.14552)x772.77661, direction TLT
-..........\hbox(7.33946+3.14552)x772.77661, glue set 657.62463fil, direction TLT
+..........\hbox(7.33946+3.14552)x772.77661, glue set 645.62463fil, direction TLT
 ...........\glue(\leftskip) 0.0 plus 1.0fil
 ...........\localpar
 ............\localinterlinepenalty=0
@@ -4488,7 +4488,7 @@ Completed box being shipped out [2]
 ............\localleftbox=null
 ............\localrightbox=null
 ...........\hbox(0.0+0.0)x0.0, direction TLT
-...........\pdfstartlink(*+*)x* attr{/Subtype /Link /Border [0 0 0] /H /I /C [0.724708 0.4 0.717646] /A <</Type /Action /S /URI /URI (https://doi.org/10.3390/0000000) >>  /LTEX_position /isolated/StructParent 2/Contents (artifact)} action user{}
+...........\pdfstartlink(*+*)x* attr{/Subtype /Link /Border [0 0 0] /H /I /C [0.724708 0.4 0.717646] /A <</Type /Action /S /URI /URI (https://doi.org/10.3390/0000000000) >>  /LTEX_position /isolated/StructParent 2/Contents (artifact)} action user{}
 ...........\mathon
 ...........\pdfliteral direct <lua data reference ...>
 ...........\TU/tg-pagella/m/n/8 h
@@ -4554,6 +4554,12 @@ Completed box being shipped out [2]
 ...........\TU/tg-pagella/m/n/8 0
 ...........\penalty 700
 ...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
+...........\penalty 700
+...........\glue(\medmuskip) 0.0
+...........\TU/tg-pagella/m/n/8 0
 ...........\TU/tg-pagella/m/n/8 0
 ...........\mathoff
 ...........\pdfendlink

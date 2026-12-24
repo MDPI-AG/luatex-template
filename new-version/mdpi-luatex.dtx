@@ -25,8 +25,8 @@
 %%      v6.0 layout change December 2025
 %%      v7.0: switch to lualatex
 %
-\def\mdpidate{2026-12-23}
-\def\mdpiversion{v7.2b}
+\def\mdpidate{2026-12-24}
+\def\mdpiversion{v7.2c}
 %<*driver>
 \DocumentMetadata{tagging=on}
 \documentclass{l3in2edoc}
@@ -100,6 +100,16 @@
 % and then use later with \cs{useorcid}. This will produce an icon with a link.
 % \end{function}
 %
+% \begin{function}{\MSidnumber}
+% \begin{syntax}
+% \cs{MSidnumber}\Arg{ID}\\
+% \end{syntax}
+% This sets the number part of the DOI suffix. \meta{ID} should consist only of digits,
+% if other chars are detected they are removed and a warning is issued. \meta{ID} is
+% then pad to the left with zeros to get a minimal length of ten chars.
+% \end{function}
+% 
+% 
 % \subsection{Backmatter}
 % \begin{function}{\backnotes}
 % \begin{syntax}
@@ -589,12 +599,6 @@
 % These data should better be set in journalnames, but for now we set them here.
 %    \begin{macrocode}
 \ExplSyntaxOn
-%    \end{macrocode}
-% Some journals have a longer DOI
-%    \begin{macrocode}
-\newcommand\@journaldoinum{long}
-\clist_map_inline:nn{molbank,chemproc,engproc,eesp,materproc,blsf,msf,psf,csmf}
- {\tl_if_eq:NnT\@journal{#1}{\def\@journaldoinum{short}}}
 %    \end{macrocode}
 % Some journals have a different licence
 %    \begin{macrocode}
@@ -1726,11 +1730,6 @@ end
 \newcommand{\AuthorNames}[1]{\gdef\@AuthorNames{#1}}
 \newcommand{\firstpage}[1]{\gdef\@firstpage{#1}}
 \newcommand{\doinum}[1]{\gdef\@doinum{#1}}
-\newcommand\mdpi@doinum@short{10.3390/\@articlenumber}
-\newcommand\mdpi@doinum@long
-  {10.3390/\@doiabbr\@pubvolume\mdpi@mintwodigits%
-   \@issuenum\mdpi@minfourdigits\@articlenumber}
-\gdef\@doinum{\UseName{mdpi@doinum@\@journaldoinum}}
 \def\@pubvolume{0}
 \newcommand{\pubvolume}[1]{\gdef\@pubvolume{\inteval{#1}}}
 \def\@pubyear{0000}
@@ -1763,6 +1762,8 @@ end
 \newcommand{\datereceived}[1]{\gdef\@datereceived{#1}}
 \def\@daterevised{}
 \newcommand{\daterevised}[1]{\gdef\@daterevised{#1}}
+\def\@datedecision{}
+\newcommand{\datedecision}[1]{\gdef\@datedecision{#1}}
 \def\@dateaccepted{}
 \newcommand{\dateaccepted}[1]{\gdef\@dateaccepted{#1}}
 \def\@datepublished{}
@@ -1857,7 +1858,28 @@ end
 %    \begin{macrocode}
 \newcommand{\journalname}{\@journalshort}
 %    \end{macrocode}
-%
+% \subsubsection{doi from manuscript id}
+% In 2027 the doi is set by a manuscript id:
+% The command removes all non-digit input and pads with zeros to a length of 10 
+% chars (if the input is longer it is not trimmed, see the pdftex implementation).
+%    \begin{macrocode}
+\ExplSyntaxOn
+\newcommand\@MSidnumber{0000000000}
+\newcommand\MSidnumber[1]
+ {
+  \tl_set:Nn\@MSidnumber{#1}
+  \regex_replace_all:nnNTF{[^\d]}{}\@MSidnumber{}{}
+  \int_compare:nNnT{\tl_count:N\@MSidnumber}<{10}
+   {
+    \tl_set:Ne\@MSidnumber{\prg_replicate:nn{10-\tl_count:N\@MSidnumber}{0}\@MSidnumber}
+   } 
+ }
+%    \end{macrocode}
+%    \begin{macrocode}
+\doinum{10.3390/\@doiabbr\@MSidnumber}
+\ExplSyntaxOff
+%    \end{macrocode}
+
 % \subsubsection{Orcid}
 %    \begin{macrocode}
 \newcommand{\orcidicon}{\includegraphics[width=0.32cm,actualtext=ORCID]{Definitions/logo-orcid.pdf}}
@@ -2375,25 +2397,20 @@ end
 % \begin{macro}{\leftcolDates}
 %    \begin{macrocode}
 \newcommand\mdpi@datesblock@short{Published: \@datepublished}
+\ExplSyntaxOn
 \newcommand\mdpi@datesblock@long
  {%
-  Received: \@datereceived\\
-         \ifthenelse
-          {\equal{\@daterevised}{\@empty}}
-          {}
-          {Revised: \@daterevised\\}%
-         Accepted: \@dateaccepted\\
-         Published: \@datepublished
-         \ifthenelse
-          {\equal{\@datecorrected}{\@empty}}
-          {}
-          {\\ Corrected: \@datecorrected}%
-        \ifthenelse
-          {\equal{\@dateretracted}{\@empty}}
-          {}
-          {\\ Retracted: \@dateretracted}%
+  Received:~\@datereceived\\
+  \tl_if_empty:NF{\@datedecision}
+    {First~Decision:~\@datedecision\\}
+  Accepted:~\@dateaccepted\\
+  Published:~\@datepublished
+  \tl_if_empty:NF{\@datecorrected}
+    {\\Corrected:~\@datecorrected}
+  \tl_if_empty:NF{\@dateretracted}
+    {\\Retracted:~\@dateretracted}
  }
-
+\ExplSyntaxOff
 \newcommand{\leftcolDates}
  {%
    \mdpi@isPreprintsF
