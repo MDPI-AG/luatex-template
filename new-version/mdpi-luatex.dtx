@@ -25,8 +25,8 @@
 %%      v6.0 layout change December 2025
 %%      v7.0: switch to lualatex
 %
-\def\mdpidate{2026-12-23}
-\def\mdpiversion{v7.2b}
+\def\mdpidate{2026-12-24}
+\def\mdpiversion{v7.2c}
 %<*driver>
 \DocumentMetadata{tagging=on}
 \documentclass{l3in2edoc}
@@ -100,6 +100,16 @@
 % and then use later with \cs{useorcid}. This will produce an icon with a link.
 % \end{function}
 %
+% \begin{function}{\MSidnumber}
+% \begin{syntax}
+% \cs{MSidnumber}\Arg{ID}\\
+% \end{syntax}
+% This sets the number part of the DOI suffix. \meta{ID} should consist only of digits,
+% if other chars are detected they are removed and a warning is issued. \meta{ID} is
+% then pad to the left with zeros to get a minimal length of ten chars.
+% \end{function}
+% 
+% 
 % \subsection{Backmatter}
 % \begin{function}{\backnotes}
 % \begin{syntax}
@@ -1849,7 +1859,7 @@ end
 \newcommand{\journalname}{\@journalshort}
 %    \end{macrocode}
 % \subsubsection{doi from manuscript id}
-% In 2027 the doi can be set by a manuscript id:
+% In 2027 the doi is set by a manuscript id:
 % The command removes all non-digit input and pads with zeros to a length of 10 
 % chars (if the input is longer it is not trimmed, see the pdftex implementation).
 %    \begin{macrocode}

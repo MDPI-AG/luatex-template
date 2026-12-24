@@ -1,0 +1,12 @@
+%!TEX TS-program = LuaLaTeX
+\DocumentMetadata{}
+\input{regression-test}
+\documentclass{mdpi-luatex} 
+\START
+\datedecision{2026-12-24}
+\MSidnumber{123abc456cde!}
+\OMIT
+\begin{document}
+\TIMO\showoutput
+test
+\end{document} 
