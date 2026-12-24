@@ -481,6 +481,7 @@
 \@ifl@t@r\fmtversion{2020-10-01}{%
 	\AddToHook{package/arydshln/after}[mdpi]{%
 		\expandafter\def\csname endtabular*\endcsname{\endtabular}%
+		\def\adl@arrayrule{\@addtopreamble{{\CT@arc@\vline}}}%
 	}%
 }{%
 	\relax
